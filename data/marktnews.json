@@ -169,26 +169,6 @@
   "typ": "etb"
  },
  {
-  "datum": "2026-10-29T18:40:00Z",
-  "id": "ec553365e1762ad8",
-  "kurz": "Pokémon Prismatic Evolutions ETB im Deal – Marktanstieg, begehrt",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04RHpQTjFYeU5OVjVxTWQ2WkR3NHlPUGxqQ0FacTBwMEsyTlhNYzdMS1dRS2hrd2N6V3J3aDI5b2tJbmNBOVdUeEFueFV5NTA1eTJ0TDRVVTM1bDRyZmwyam0xV0xjb2NSdTJZ?oc=5",
-  "markt": {
-   "ch30": -1.2,
-   "ch7": 1.7,
-   "hoch": 152.44,
-   "id": 798930,
-   "low": 84,
-   "name": "Prismatic Evolutions Elite Trainer Box",
-   "trend": 147.68
-  },
-  "quelle": "IGN",
-  "sprache": "en",
-  "titel": "Today’s Top Deals: Phantom Blade Zero, LEGO NASA Artemis Launch System, and Pokémon Prismatic Evolutions ETB",
-  "trend": "steigt",
-  "typ": "etb"
- },
- {
   "datum": "2026-10-31T13:40:30Z",
   "id": "d6084988abaac33b",
   "kurz": "White Flare-Box: Marktpreise steigen, Nachfrage hoch",

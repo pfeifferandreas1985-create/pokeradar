@@ -1776,26 +1776,6 @@
    "typ": "etb"
   },
   {
-   "datum": "2026-10-29T18:40:00Z",
-   "id": "ec553365e1762ad8",
-   "kurz": "Pokémon Prismatic Evolutions ETB im Deal – Marktanstieg, begehrt",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04RHpQTjFYeU5OVjVxTWQ2WkR3NHlPUGxqQ0FacTBwMEsyTlhNYzdMS1dRS2hrd2N6V3J3aDI5b2tJbmNBOVdUeEFueFV5NTA1eTJ0TDRVVTM1bDRyZmwyam0xV0xjb2NSdTJZ?oc=5",
-   "markt": {
-    "ch30": -1.2,
-    "ch7": 1.7,
-    "hoch": 152.44,
-    "id": 798930,
-    "low": 84,
-    "name": "Prismatic Evolutions Elite Trainer Box",
-    "trend": 147.68
-   },
-   "quelle": "IGN",
-   "sprache": "en",
-   "titel": "Today’s Top Deals: Phantom Blade Zero, LEGO NASA Artemis Launch System, and Pokémon Prismatic Evolutions ETB",
-   "trend": "steigt",
-   "typ": "etb"
-  },
-  {
    "datum": "2026-10-31T13:40:30Z",
    "id": "d6084988abaac33b",
    "kurz": "White Flare-Box: Marktpreise steigen, Nachfrage hoch",
@@ -2118,6 +2098,55 @@
    "typ": "display",
    "variante": null,
    "vorverkauf_ab": "2026-11-27"
+  },
+  {
+   "aktualisiert": "2026-11-27T05:30:29Z",
+   "erscheint_am": "2026-12-01",
+   "erstmals": "2026-11-11T06:57:07Z",
+   "gruende": [
+    "Jubiläumsset",
+    "limitiert",
+    "großer Fan-Hype",
+    "30-Jahre-Set, besonderes Ereignis"
+   ],
+   "haendler": "SB Lüning",
+   "hype": 9,
+   "key": "30th-anniversary-set-display-de",
+   "kurz": "30-Jahre-Set ab Samstag im Handel – knapp und begehrt",
+   "liefertermin": "2026-12-01",
+   "name": "30th Anniversary Set Display",
+   "quellen": [
+    {
+     "datum": "2026-11-27T05:30:29Z",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRllESWc5N3p6eHM2Y1lXcEppdUlMRWdfZWpHMy1SdXdPREc0cFdNWUE3T2hNVHRxVXZJdGgwSG1ISTgyR3ZzeXAycC1lYmhrMzhuN08zZThfYUp4TkZHQTFTdGVXeTV4RWdOenBRTEhPd0RnUTF4UVAxVDdJTi10ZWxub0s1UnhZUGVBNk1taGlkZk1TQ1FEZDZaVHVBRjh1SHF5MDFiZ2lPSFktd20tOUFrS3dvNl95WXk0?oc=5",
+     "quelle": "Giga",
+     "status": "angekuendigt",
+     "titel": "Pokémon-Karten mit 30-Jahre-Set ab Samstag bei SB Lüning zu haben"
+    },
+    {
+     "datum": "2026-11-11T06:57:07Z",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRlRsT2JTRWtNTlJjcXc5c2FhUlJKZEp4WW9ZVml5OGpld0c4Y0E5MHFtdjhGaWJjRW96ZW5kQ1Z0WGFLMDh3bERabzE2N0hSdGZOZjVQUWJsTmp3SzRDczJUNDE5MHpORTk2UkZaWDlTdXpyWmRiOGRhZkZpT3BXS3dnY3BjcDJhaGp5VC04MGdrT1E3ODRjczBaM00tN2ZLRDgwc2p1VUZGRVpuM3B4amtaWHlvV3RHRjF5SUt2N2xWS0RIbXJkMk5sSlBsZw?oc=5",
+     "quelle": "Giga",
+     "status": "vorbestellbar",
+     "titel": "Pokémon-Karten: Wer das 30-Jahre-Set sucht, sollte morgen bei Smyths Toys anstehen"
+    }
+   ],
+   "rating": {
+    "gruende": [
+     "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg",
+     "Jubiläumsset",
+     "limitiert",
+     "großer Fan-Hype"
+    ],
+    "sterne": 5,
+    "urteil": "Top-Chance"
+   },
+   "set": "30th Anniversary Set",
+   "sprache": "de",
+   "stage": "vorbestellbar",
+   "typ": "display",
+   "variante": null,
+   "vorverkauf_ab": "2026-11-28"
   },
   {
    "aktualisiert": "2026-11-25T08:09:06Z",
@@ -2708,45 +2737,6 @@
    "typ": "display",
    "variante": "18er",
    "vorverkauf_ab": "2026-11-10"
-  },
-  {
-   "aktualisiert": "2026-11-11T06:57:07Z",
-   "erstmals": "2026-11-11T06:57:07Z",
-   "gruende": [
-    "Jubiläumsset",
-    "limitiert",
-    "großer Fan-Hype"
-   ],
-   "haendler": "Smyths Toys",
-   "hype": 9,
-   "key": "30th-anniversary-set-display-de",
-   "kurz": "30-Jahre-Set vorbestellbar – knapp und begehrt",
-   "name": "30th Anniversary Set Display",
-   "quellen": [
-    {
-     "datum": "2026-11-11T06:57:07Z",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRlRsT2JTRWtNTlJjcXc5c2FhUlJKZEp4WW9ZVml5OGpld0c4Y0E5MHFtdjhGaWJjRW96ZW5kQ1Z0WGFLMDh3bERabzE2N0hSdGZOZjVQUWJsTmp3SzRDczJUNDE5MHpORTk2UkZaWDlTdXpyWmRiOGRhZkZpT3BXS3dnY3BjcDJhaGp5VC04MGdrT1E3ODRjczBaM00tN2ZLRDgwc2p1VUZGRVpuM3B4amtaWHlvV3RHRjF5SUt2N2xWS0RIbXJkMk5sSlBsZw?oc=5",
-     "quelle": "Giga",
-     "status": "vorbestellbar",
-     "titel": "Pokémon-Karten: Wer das 30-Jahre-Set sucht, sollte morgen bei Smyths Toys anstehen"
-    }
-   ],
-   "rating": {
-    "gruende": [
-     "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg",
-     "Jubiläumsset",
-     "limitiert",
-     "großer Fan-Hype"
-    ],
-    "sterne": 5,
-    "urteil": "Top-Chance"
-   },
-   "set": "30th Anniversary Set",
-   "sprache": "de",
-   "stage": "vorbestellbar",
-   "typ": "display",
-   "variante": null,
-   "vorverkauf_ab": "2026-11-12"
   },
   {
    "aktualisiert": "2026-11-09T16:10:08Z",

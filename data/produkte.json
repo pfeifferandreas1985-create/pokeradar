@@ -114,7 +114,8 @@
   "variante": null
  },
  "30th-anniversary-set-display-de": {
-  "aktualisiert": "2026-11-11T06:57:07Z",
+  "aktualisiert": "2026-11-27T05:30:29Z",
+  "erscheint_am": "2026-12-01",
   "erstmals": "2026-11-11T06:57:07Z",
   "gemeldet": [
    "vorbestellbar"
@@ -122,14 +123,23 @@
   "gruende": [
    "Jubiläumsset",
    "limitiert",
-   "großer Fan-Hype"
+   "großer Fan-Hype",
+   "30-Jahre-Set, besonderes Ereignis"
   ],
-  "haendler": "Smyths Toys",
+  "haendler": "SB Lüning",
   "hype": 9,
   "key": "30th-anniversary-set-display-de",
-  "kurz": "30-Jahre-Set vorbestellbar – knapp und begehrt",
+  "kurz": "30-Jahre-Set ab Samstag im Handel – knapp und begehrt",
+  "liefertermin": "2026-12-01",
   "name": "30th Anniversary Set Display",
   "quellen": [
+   {
+    "datum": "2026-11-27T05:30:29Z",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRllESWc5N3p6eHM2Y1lXcEppdUlMRWdfZWpHMy1SdXdPREc0cFdNWUE3T2hNVHRxVXZJdGgwSG1ISTgyR3ZzeXAycC1lYmhrMzhuN08zZThfYUp4TkZHQTFTdGVXeTV4RWdOenBRTEhPd0RnUTF4UVAxVDdJTi10ZWxub0s1UnhZUGVBNk1taGlkZk1TQ1FEZDZaVHVBRjh1SHF5MDFiZ2lPSFktd20tOUFrS3dvNl95WXk0?oc=5",
+    "quelle": "Giga",
+    "status": "angekuendigt",
+    "titel": "Pokémon-Karten mit 30-Jahre-Set ab Samstag bei SB Lüning zu haben"
+   },
    {
     "datum": "2026-11-11T06:57:07Z",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRlRsT2JTRWtNTlJjcXc5c2FhUlJKZEp4WW9ZVml5OGpld0c4Y0E5MHFtdjhGaWJjRW96ZW5kQ1Z0WGFLMDh3bERabzE2N0hSdGZOZjVQUWJsTmp3SzRDczJUNDE5MHpORTk2UkZaWDlTdXpyWmRiOGRhZkZpT3BXS3dnY3BjcDJhaGp5VC04MGdrT1E3ODRjczBaM00tN2ZLRDgwc2p1VUZGRVpuM3B4amtaWHlvV3RHRjF5SUt2N2xWS0RIbXJkMk5sSlBsZw?oc=5",
@@ -153,7 +163,7 @@
   "stage": "vorbestellbar",
   "typ": "display",
   "variante": null,
-  "vorverkauf_ab": "2026-11-12"
+  "vorverkauf_ab": "2026-11-28"
  },
  "30th-celebration-display-de": {
   "aktualisiert": "2026-10-19T11:30:00Z",
