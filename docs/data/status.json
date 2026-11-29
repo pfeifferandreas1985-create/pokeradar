@@ -1,11 +1,11 @@
 {
  "alarme": 0,
  "ki": true,
- "lauf": "2026-11-28T22:37:56Z",
+ "lauf": "2026-11-29T01:58:01Z",
  "markt_stand": "2026-11-27",
  "markt_tage": 49,
  "modell": "Qwen lokal · qwen3-4b-instruct",
- "neu": 4,
+ "neu": 1,
  "quellen": {
   "Google News (de)": "ok",
   "Google News (en)": "ok",
