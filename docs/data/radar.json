@@ -1375,153 +1375,14 @@
    "waehrung": "GBP"
   },
   {
-   "datum": "2026-10-30T17:16:53Z",
-   "fake_risiko": false,
-   "haendler": "Amazon",
-   "hype": 8,
-   "id": "0575e96fd2cba46f",
-   "kurz": "Top-Trainer-Box Delta-Herrschaft für 52,99€ – begehrt, knapp",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "link": "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-top-trainer-box-mega-entwicklung-delta-herrschaft-einladung-2861837",
-   "markt": null,
-   "preis": 52.99,
-   "preis_eur": 52.99,
-   "produkt": "Mega Evolution - Delta Dominance Top-Trainer-Box",
-   "pruefen": null,
-   "quelle": "mydealz",
-   "rabatt": null,
-   "rating": {
-    "gruende": [
-     "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen",
-     "Begehrtes Produkt (Hype 8/10)"
-    ],
-    "sterne": 3,
-    "urteil": "Interessant"
-   },
-   "sprache": "de",
-   "status": "angebot",
-   "titel": "(Prime) Pokémon-Sammelkartenspiel: Top-Trainer-Box Mega-Entwicklung – Delta-Herrschaft Einladung",
-   "typ": "etb",
-   "waehrung": "EUR"
-  },
-  {
-   "datum": "2026-10-30T17:26:34Z",
-   "fake_risiko": false,
-   "haendler": "Amazon",
-   "hype": 4,
-   "id": "f1b3db6cb43beb58",
-   "kurz": "3er-Booster-Pack für 15,99€ – günstig, aber nicht vollständig",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "link": "https://www.mydealz.de/deals/prime-pokemon-sammelkartenspiel-3er-pack-mega-entwicklung-delta-herrschaft-einladung-amazon-2861839",
-   "markt": {
-    "ch30": -15.8,
-    "ch7": -6.9,
-    "hoch": 248.67,
-    "id": 834832,
-    "low": 140,
-    "name": "Mega Evolution Booster Box",
-    "trend": 209.31
-   },
-   "preis": 15.99,
-   "preis_eur": 15.99,
-   "produkt": "Mega Evolution Booster Box",
-   "pruefen": "Prüfen, ob es genau diese Box ist (keine Neuauflage, kein leerer Karton)",
-   "quelle": "mydealz",
-   "rabatt": 92.4,
-   "rating": {
-    "gruende": [
-     "92 % unter Cardmarket-Trend (15,99 € statt 209,31 €)"
-    ],
-    "sterne": 5,
-    "urteil": "Top-Chance"
-   },
-   "sprache": "de",
-   "status": "angebot",
-   "titel": "(Prime) Pokémon-Sammelkartenspiel: 3er-Pack Mega-Entwicklung – Delta-Herrschaft Einladung Amazon",
-   "typ": "display",
-   "waehrung": "EUR"
-  },
-  {
-   "datum": "2026-10-30T17:38:15Z",
-   "fake_risiko": false,
-   "haendler": "Amazon",
-   "hype": 7,
-   "id": "04bcb4241ae4ef11",
-   "kurz": "18er Booster-Display für Delta-Herrschaft ab 89,82€",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "link": "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-boosterpack-display-mega-entwicklung-delta-herrschaft-prime-einladung-2861845",
-   "markt": {
-    "ch30": -19.3,
-    "ch7": -10.6,
-    "hoch": 120.14,
-    "id": 834825,
-    "low": 94,
-    "name": "Mega Evolution Booster Box (18 Boosters)",
-    "trend": 96.93
-   },
-   "preis": 89.82,
-   "preis_eur": 89.82,
-   "produkt": "Mega Evolution Booster Box (18 Boosters)",
-   "pruefen": null,
-   "quelle": "mydealz",
-   "rabatt": 7.3,
-   "rating": {
-    "gruende": [
-     "7 % unter Cardmarket-Trend (89,82 € statt 96,93 €)",
-     "Marktpreis fällt gerade (−11 % in 7 Tagen)"
-    ],
-    "sterne": 1,
-    "urteil": "Eher nicht"
-   },
-   "sprache": "de",
-   "status": "angebot",
-   "titel": "Pokémon-Sammelkartenspiel: Boosterpack-Display Mega-Entwicklung – Delta-Herrschaft (Prime, Einladung)",
-   "typ": "display",
-   "waehrung": "EUR"
-  },
-  {
-   "datum": "2026-10-30T13:56:28Z",
-   "fake_risiko": false,
-   "haendler": "Card-Corner",
-   "hype": 9,
-   "id": "7c837436da6760ef",
-   "kurz": "Exklusive Pokemon Center-Box mit Pikachu-Promos für 349,99€, sehr begehrt",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "link": "https://www.mydealz.de/deals/pokemon-center-special-box-set-3er-set-japanisch-2861743",
-   "markt": null,
-   "preis": 349.99,
-   "preis_eur": 349.99,
-   "produkt": "Pokemon Center Special Box Set",
-   "pruefen": null,
-   "quelle": "mydealz",
-   "rabatt": null,
-   "rating": {
-    "gruende": [
-     "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen",
-     "Begehrtes Produkt (Hype 9/10)"
-    ],
-    "sterne": 3,
-    "urteil": "Interessant"
-   },
-   "sprache": "jp",
-   "status": "angebot",
-   "titel": "Pokemon Center Special Box Set 3er Set (Japanisch)",
-   "typ": "etb",
-   "waehrung": "EUR"
-  },
-  {
-   "datum": "2026-11-23T10:57:34Z",
+   "datum": "2026-11-29T18:44:37Z",
    "haendler": "Amazon",
    "hype": 10,
    "id": "a13d95c2a26ff0f3",
    "kurz": "30. Jubiläum-ETB für 59,99 USD im Angebot – knapp und begehrt",
    "liefertermin": null,
    "lieferwelle": null,
-   "link": "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-top-trainer-box-30-jahre-fur-5299-euro-bei-amazon-auf-einladung-erhaltlich-2879410",
+   "link": "https://www.hotukdeals.com/deals/pokemon-tcg-30th-celebration-elite-trainer-box-5051827",
    "markt": {
     "ch30": null,
     "ch7": -0.1,
@@ -1534,7 +1395,7 @@
    "preis": 59.99,
    "preis_eur": 53.4,
    "produkt": "30th Celebration Elite Trainer Box",
-   "quelle": "mydealz",
+   "quelle": "hotukdeals",
    "rabatt": 59.4,
    "rating": {
     "gruende": [
@@ -1547,7 +1408,7 @@
    },
    "sprache": "en",
    "status": "angebot",
-   "titel": "Pokémon-Sammelkartenspiel: Top-Trainer-Box 30 Jahre für 52,99 Euro bei Amazon (auf Einladung erhältlich)",
+   "titel": "Pokémon TCG: 30th Celebration Elite Trainer Box",
    "typ": "etb",
    "waehrung": "USD"
   }
@@ -1759,6 +1620,42 @@
  ],
  "produkte": [
   {
+   "aktualisiert": "2026-11-29T10:18:00Z",
+   "erstmals": "2026-11-29T10:18:00Z",
+   "gruende": [
+    "Limitiertes Set",
+    "Schneller Verkauf",
+    "Fan-Begehren"
+   ],
+   "hype": 10,
+   "key": "prismatische-entwicklung-etb-de",
+   "kurz": "Prismatische Entwicklung-ETB komplett ausverkauft.",
+   "name": "Prismatische Entwicklung Elite-Trainer-Box",
+   "quellen": [
+    {
+     "datum": "2026-11-29T10:18:00Z",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUHctUjRGUm9Qd19aY0F0THFTR1JVRVRwMGlaTGhYLW4tWVFON0lERWNwZktDVzYzTkVrTmdUbzJGVHBFX2VhVmZFWXF5RUVBNHp0NFlxQWdJWmFOSmZuZFJJZ3J4Y2lQQk9QZURiOEZUTHludUh4WG45Qk9HUEZBbU56SEdFLTl4d1ZRdzBBTTVHM1hMN0ZHNUU2QklYUC1lcHo3aHF5N0pVZG1QUFN0LV9WZTJNb2toYUpQbjRES0hDQ3M?oc=5",
+     "quelle": "Giga",
+     "status": "ausverkauft",
+     "titel": "Pokémon-Karten: Netto verkauft „Prismatische Entwicklung“ Elite-Trainer-Box"
+    }
+   ],
+   "rating": {
+    "gruende": [
+     "Limitiertes Set",
+     "Schneller Verkauf",
+     "Fan-Begehren"
+    ],
+    "sterne": 5,
+    "urteil": "Top-Chance"
+   },
+   "set": "Prismatische Entwicklung",
+   "sprache": "de",
+   "stage": "ausverkauft",
+   "typ": "etb",
+   "variante": null
+  },
+  {
    "aktualisiert": "2026-11-28T10:12:37Z",
    "erscheint_am": "2026-11-30",
    "erstmals": "2026-10-14T00:41:32Z",
@@ -1771,12 +1668,19 @@
    "haendler": "Amazon",
    "hype": 9,
    "key": "30th-upc-upc-en",
-   "kurz": "30. Jubiläum-UPC wieder erhältlich – Nachschub",
+   "kurz": "30. Jubiläum-UPC wieder auf Amazon erhältlich.",
    "liefertermin": null,
    "lieferwelle": null,
    "name": "30th UPC Ultra Premium Collection",
    "preis_eur": null,
    "quellen": [
+    {
+     "datum": "2026-11-28T10:12:37Z",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdENJdlVoRndJbDhxUE5IZXREbFNwR3FlaTVuczZ6b0lHMUZyNWxHX0tGc2NQM01peHlINVhjWEJyOXZXM0QxcEJQSlI1Y2xFcnVxLXR0WWVfUjJUUHdPYkYyTW9oNWtzTVJQM2pPN2hyOXdZNFFsdzVFNzR4Tno0d3RBaFZsTFBsRGIzLUdB?oc=5",
+     "quelle": "Yahoo",
+     "status": "nachschub",
+     "titel": "The Pokémon TCG 30th Celebration Ultra-Premium Collection is finally back in stock at Amazon: Shop this weekend"
+    },
     {
      "datum": "2026-11-28T10:12:37Z",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTjljZHhNdzdoMXpQTi1tTm1hbC1uenhYYkl2NmwzbzM5ZGlNOFo4NkpsZTNwU1lzV0xDYTJacm9ZakdMRHZaWkpvSU9JYngyYldrSmlHZHItNXRkWGUtbXc4U0lyelhRWUpTVXA3dVkzVjNNM1FsUHJiYWxuNTV6Tk1HQ1ZxRG5xVkRNUlVXcHBaaEFlT3FiTVVrZ3pUbjRy?oc=5",
@@ -1825,13 +1729,6 @@
      "quelle": "Yahoo",
      "status": "nachschub",
      "titel": "Pokémon TCG 30th Celebration Ultra-Premium Collections: Live restock updates at Amazon, Walmart, and Target (Nov. 13)"
-    },
-    {
-     "datum": "2026-11-12T12:59:01Z",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN095TzJyR2FUY3M3VlRCSEpLSEczNjlpV1VXenp0eWJCa3lrX0swQVYtVEp2UndzNVdWa2JmWFktSEJ6bXdUUi10c1IwNVpYOUhSSTExcWt1WjBlUmh0TVRnelJxWFhlaXM3ZWNoNHpYX083dGJQdHRCcmoyUDFpd0JBNUhXV3hiUThuV0VFLXctWXFrY1EwRjFhM1o?oc=5",
-     "quelle": "Mashable",
-     "status": "nachschub",
-     "titel": "Pokémon TCG 30th Celebration Ultra-Premium Collections restock retailers: Where to buy"
     }
    ],
    "rating": {
