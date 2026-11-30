@@ -288,7 +288,7 @@
   "vorverkauf_ab": "2026-10-01"
  },
  "30th-celebration-display-jp-18er": {
-  "aktualisiert": "2026-11-27T07:40:02Z",
+  "aktualisiert": "2026-11-27T08:55:59Z",
   "erscheint_am": null,
   "erstmals": "2026-09-28T10:45:03Z",
   "gemeldet": [],
@@ -301,21 +301,28 @@
   "haendler": "ポケセンオンライン",
   "hype": 10,
   "key": "30th-celebration-display-jp-18er",
-  "kurz": "30. Jubiläum-Boxen via PokéCenter-Online-Draw verfügbar.",
+  "kurz": "30. Jubiläum: Erweiterungspack via Ziehverkauf vorbestellbar",
   "liefertermin": null,
   "lieferwelle": null,
   "markt": {
-   "ch30": -33.9,
-   "ch7": -4.7,
+   "ch30": -34.5,
+   "ch7": -5.0,
    "hoch": 165.74,
    "id": 891464,
-   "low": 75,
+   "low": 75.37,
    "name": "30th Celebration JP Booster Box",
-   "trend": 108.7
+   "trend": 107.09
   },
   "name": "30th Celebration JP Booster Box",
   "preis_eur": 125.02,
   "quellen": [
+   {
+    "datum": "2026-11-27T08:55:59Z",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5STFKSWNJZ2wwOE1yblA5eVhmaXB2bXYwYi1BRVRnR3B0MFlBVnROclMyVklSdF9UQUtBNV9lTG1jTm1xVEpzakJrVUhyMlRRcGI1Z0hUN2dBNG51V1BVWQ?oc=5",
+    "quelle": "Excite エキサイト",
+    "status": "vorbestellbar",
+    "titel": "『ポケカ』30周年記念商品がポケセンオンラインで抽選販売！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象"
+   },
    {
     "datum": "2026-11-27T07:40:02Z",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRUE8xbHFSYVFfQlFJcE4yblBSWjF4TnFhUkFueEEzSk40WnkydjV2OUI3NXFnUjRwZTJnUllqUzBtRFVtemNHZjBST3F3dTdOazE2aWJFREkzTEpUbVFTNjBKakVhZlo3bkk4RnQwR2Q0aEc4UWxSNG90bEl6MGs?oc=5",
@@ -364,13 +371,6 @@
     "quelle": "インサイド",
     "status": "vorbestellbar",
     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで追加抽選！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象 2枚目の写真・画像"
-   },
-   {
-    "datum": "2026-09-29T06:35:02Z",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KN01kcHRCWFdTRTIwamlxWC1GZXdnczViY3NQRjJFTVF1cXBjZFgwSFRXNENXUWlSVGQzazVpVHVsYUdONlE2MGwtMk5TZzNfc21DWEY0dUhXZFM1ZU14ckpCOVdMSmN5X09Wd2lITkVGWDNCbld3?oc=5",
-    "quelle": "インサイド",
-    "status": "vorbestellbar",
-    "titel": "『ポケカ』30周年記念商品がポケセンオンラインで追加抽選！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象 14枚目の写真・画像"
    }
   ],
   "rating": {
@@ -859,7 +859,7 @@
   "vorverkauf_ab": "2026-11-13"
  },
  "30th-upc-upc-en": {
-  "aktualisiert": "2026-11-28T10:12:37Z",
+  "aktualisiert": "2026-11-29T23:14:42Z",
   "erscheint_am": "2026-11-30",
   "erstmals": "2026-10-14T00:41:32Z",
   "gemeldet": [
@@ -876,12 +876,19 @@
   "haendler": "Amazon",
   "hype": 9,
   "key": "30th-upc-upc-en",
-  "kurz": "30. Jubiläum-UPC wieder auf Amazon erhältlich.",
+  "kurz": "30. Jubiläum: Ultra-Premium-Kollektion angekündigt mit Zufallskarte",
   "liefertermin": null,
   "lieferwelle": null,
   "name": "30th UPC Ultra Premium Collection",
   "preis_eur": null,
   "quellen": [
+   {
+    "datum": "2026-11-29T23:14:42Z",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QOFhjYUg5RUlpbjFyWDJ6dXVBZ3RjWGR6eGl2ODVyY2FhYkhuZFJBNWV6bGhEUWpPVXdj?oc=5",
+    "quelle": "Howl.Link",
+    "status": "angekuendigt",
+    "titel": "Pokémon TCG: 30th Celebration Ultra-Premium Collection-Day and Night - Receive 1 at Random!"
+   },
    {
     "datum": "2026-11-28T10:12:37Z",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdENJdlVoRndJbDhxUE5IZXREbFNwR3FlaTVuczZ6b0lHMUZyNWxHX0tGc2NQM01peHlINVhjWEJyOXZXM0QxcEJQSlI1Y2xFcnVxLXR0WWVfUjJUUHdPYkYyTW9oNWtzTVJQM2pPN2hyOXdZNFFsdzVFNzR4Tno0d3RBaFZsTFBsRGIzLUdB?oc=5",
@@ -930,13 +937,6 @@
     "quelle": "IGN",
     "status": "nachschub",
     "titel": "Pokémon TCG: 30th Celebration Ultra-Premium Collection Back in Stock at Amazon, But There's a Catch"
-   },
-   {
-    "datum": "2026-11-13T09:36:50Z",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTkZHMTc3d0pjVVl5dzJBVGtocXBfeHZXUzg5cThBa1Y3a0VYNjhuYU9WeTByR2JLVWRuZjVZLW13c3RjVVdtTmswekdwWFFOeWlLd0dOYmR1eEVvLUNfWHFJYXl1WHUwcVFkdDljeTZhU3hoZ28zS0wwZk5ndk9fbWV3UmYwQVJrOWNSMnlJbzVObDlP?oc=5",
-    "quelle": "Yahoo",
-    "status": "nachschub",
-    "titel": "Pokémon TCG 30th Celebration Ultra-Premium Collections: Live restock updates at Amazon, Walmart, and Target (Nov. 13)"
    }
   ],
   "rating": {

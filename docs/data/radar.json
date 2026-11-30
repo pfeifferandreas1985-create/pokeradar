@@ -1344,37 +1344,6 @@
    "waehrung": "EUR"
   },
   {
-   "datum": "2026-10-31T06:57:33Z",
-   "fake_risiko": false,
-   "haendler": "Amazon",
-   "hype": 6,
-   "id": "c6963d4b32abaf23",
-   "kurz": "Mega Zygarde ex-UPC für 39,99 GBP bei Amazon erhältlich",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "link": "https://www.hotukdeals.com/deals/pokemon-tcg-mega-zygarde-ex-premium-collection-1-promo-card-1-oversize-lenticular-card-1-tech-sticker-8-boosters-request-invite-5018533",
-   "markt": null,
-   "preis": 39.99,
-   "preis_eur": 47.96,
-   "produkt": "Mega Zygarde ex Ultra-Premium-Kollektion",
-   "pruefen": null,
-   "quelle": "hotukdeals",
-   "rabatt": null,
-   "rating": {
-    "gruende": [
-     "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen",
-     "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
-    ],
-    "sterne": 1,
-    "urteil": "Eher nicht"
-   },
-   "sprache": "en",
-   "status": "angebot",
-   "titel": "Pokémon TCG: Mega Zygarde ex Premium Collection (1 Promo Card, 1 Oversize Lenticular Card, 1 Tech Sticker, 8 Boosters) Request Invite",
-   "typ": "upc",
-   "waehrung": "GBP"
-  },
-  {
    "datum": "2026-11-29T18:44:37Z",
    "haendler": "Amazon",
    "hype": 10,
@@ -1428,6 +1397,30 @@
   ]
  },
  "marktnews": [
+  {
+   "datum": "2026-11-23T11:44:28Z",
+   "id": "629f47113d69856a",
+   "kurz": "Ultra-Premium-Kollektion bei Black Friday zu marktnahem Preis erhältlich",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb3I1RktLei1tdFAxMlN5M3RHV2c4RWtyQ1dZdzBHV1lpMkNYczVNajVreEFNdzBSRUkxdThBeGdVcnhxbXFhdURoTFc1Y2dlbVd2N0owUzZHR1FsY2pZVk5kOFJQcmtPY2JRNWpCb016YVlydjh0ZWlrcDVLbVhOdXp0dmowemlaN18tb0RR?oc=5",
+   "markt": null,
+   "quelle": "Yahoo",
+   "sprache": "en",
+   "titel": "Pokémon TCG 30th Anniversary Ultra-Premium Collections are live for Black Friday: Shop for close to market price",
+   "trend": "steigt",
+   "typ": "upc"
+  },
+  {
+   "datum": "2026-11-30T06:33:43Z",
+   "id": "474d0d436b8275df",
+   "kurz": "ETB-Preis bei Walmart gesunken, Markt sinkt",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uS253Q2ZOMmc1bV9YOWpzemwwemJiWUZiMzQ0Mkp1M0xkdDd5YVg2UDhxNXlMWU9yWFlfWkhFUFoyd2hfSFR3SWVnTE1Fa3FGcUlvOHNnRnZ1cTdSdFJjLVJlYUs?oc=5",
+   "markt": null,
+   "quelle": "bsinews.id",
+   "sprache": "de",
+   "titel": "Walmart Cuts Pokemon Elite Trainer Box Price to $115.96",
+   "trend": "faellt",
+   "typ": "etb"
+  },
   {
    "datum": "2026-11-27T13:10:02Z",
    "id": "60b599a7df95de36",
@@ -1620,43 +1613,7 @@
  ],
  "produkte": [
   {
-   "aktualisiert": "2026-11-29T10:18:00Z",
-   "erstmals": "2026-11-29T10:18:00Z",
-   "gruende": [
-    "Limitiertes Set",
-    "Schneller Verkauf",
-    "Fan-Begehren"
-   ],
-   "hype": 10,
-   "key": "prismatische-entwicklung-etb-de",
-   "kurz": "Prismatische Entwicklung-ETB komplett ausverkauft.",
-   "name": "Prismatische Entwicklung Elite-Trainer-Box",
-   "quellen": [
-    {
-     "datum": "2026-11-29T10:18:00Z",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUHctUjRGUm9Qd19aY0F0THFTR1JVRVRwMGlaTGhYLW4tWVFON0lERWNwZktDVzYzTkVrTmdUbzJGVHBFX2VhVmZFWXF5RUVBNHp0NFlxQWdJWmFOSmZuZFJJZ3J4Y2lQQk9QZURiOEZUTHludUh4WG45Qk9HUEZBbU56SEdFLTl4d1ZRdzBBTTVHM1hMN0ZHNUU2QklYUC1lcHo3aHF5N0pVZG1QUFN0LV9WZTJNb2toYUpQbjRES0hDQ3M?oc=5",
-     "quelle": "Giga",
-     "status": "ausverkauft",
-     "titel": "Pokémon-Karten: Netto verkauft „Prismatische Entwicklung“ Elite-Trainer-Box"
-    }
-   ],
-   "rating": {
-    "gruende": [
-     "Limitiertes Set",
-     "Schneller Verkauf",
-     "Fan-Begehren"
-    ],
-    "sterne": 5,
-    "urteil": "Top-Chance"
-   },
-   "set": "Prismatische Entwicklung",
-   "sprache": "de",
-   "stage": "ausverkauft",
-   "typ": "etb",
-   "variante": null
-  },
-  {
-   "aktualisiert": "2026-11-28T10:12:37Z",
+   "aktualisiert": "2026-11-29T23:14:42Z",
    "erscheint_am": "2026-11-30",
    "erstmals": "2026-10-14T00:41:32Z",
    "gruende": [
@@ -1668,12 +1625,19 @@
    "haendler": "Amazon",
    "hype": 9,
    "key": "30th-upc-upc-en",
-   "kurz": "30. Jubiläum-UPC wieder auf Amazon erhältlich.",
+   "kurz": "30. Jubiläum: Ultra-Premium-Kollektion angekündigt mit Zufallskarte",
    "liefertermin": null,
    "lieferwelle": null,
    "name": "30th UPC Ultra Premium Collection",
    "preis_eur": null,
    "quellen": [
+    {
+     "datum": "2026-11-29T23:14:42Z",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QOFhjYUg5RUlpbjFyWDJ6dXVBZ3RjWGR6eGl2ODVyY2FhYkhuZFJBNWV6bGhEUWpPVXdj?oc=5",
+     "quelle": "Howl.Link",
+     "status": "angekuendigt",
+     "titel": "Pokémon TCG: 30th Celebration Ultra-Premium Collection-Day and Night - Receive 1 at Random!"
+    },
     {
      "datum": "2026-11-28T10:12:37Z",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdENJdlVoRndJbDhxUE5IZXREbFNwR3FlaTVuczZ6b0lHMUZyNWxHX0tGc2NQM01peHlINVhjWEJyOXZXM0QxcEJQSlI1Y2xFcnVxLXR0WWVfUjJUUHdPYkYyTW9oNWtzTVJQM2pPN2hyOXdZNFFsdzVFNzR4Tno0d3RBaFZsTFBsRGIzLUdB?oc=5",
@@ -1722,13 +1686,6 @@
      "quelle": "IGN",
      "status": "nachschub",
      "titel": "Pokémon TCG: 30th Celebration Ultra-Premium Collection Back in Stock at Amazon, But There's a Catch"
-    },
-    {
-     "datum": "2026-11-13T09:36:50Z",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTkZHMTc3d0pjVVl5dzJBVGtocXBfeHZXUzg5cThBa1Y3a0VYNjhuYU9WeTByR2JLVWRuZjVZLW13c3RjVVdtTmswekdwWFFOeWlLd0dOYmR1eEVvLUNfWHFJYXl1WHUwcVFkdDljeTZhU3hoZ28zS0wwZk5ndk9fbWV3UmYwQVJrOWNSMnlJbzVObDlP?oc=5",
-     "quelle": "Yahoo",
-     "status": "nachschub",
-     "titel": "Pokémon TCG 30th Celebration Ultra-Premium Collections: Live restock updates at Amazon, Walmart, and Target (Nov. 13)"
     }
    ],
    "rating": {
@@ -1747,6 +1704,42 @@
    "typ": "upc",
    "variante": null,
    "vorverkauf_ab": "2026-11-05"
+  },
+  {
+   "aktualisiert": "2026-11-29T10:18:00Z",
+   "erstmals": "2026-11-29T10:18:00Z",
+   "gruende": [
+    "Limitiertes Set",
+    "Schneller Verkauf",
+    "Fan-Begehren"
+   ],
+   "hype": 10,
+   "key": "prismatische-entwicklung-etb-de",
+   "kurz": "Prismatische Entwicklung-ETB komplett ausverkauft.",
+   "name": "Prismatische Entwicklung Elite-Trainer-Box",
+   "quellen": [
+    {
+     "datum": "2026-11-29T10:18:00Z",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUHctUjRGUm9Qd19aY0F0THFTR1JVRVRwMGlaTGhYLW4tWVFON0lERWNwZktDVzYzTkVrTmdUbzJGVHBFX2VhVmZFWXF5RUVBNHp0NFlxQWdJWmFOSmZuZFJJZ3J4Y2lQQk9QZURiOEZUTHludUh4WG45Qk9HUEZBbU56SEdFLTl4d1ZRdzBBTTVHM1hMN0ZHNUU2QklYUC1lcHo3aHF5N0pVZG1QUFN0LV9WZTJNb2toYUpQbjRES0hDQ3M?oc=5",
+     "quelle": "Giga",
+     "status": "ausverkauft",
+     "titel": "Pokémon-Karten: Netto verkauft „Prismatische Entwicklung“ Elite-Trainer-Box"
+    }
+   ],
+   "rating": {
+    "gruende": [
+     "Limitiertes Set",
+     "Schneller Verkauf",
+     "Fan-Begehren"
+    ],
+    "sterne": 5,
+    "urteil": "Top-Chance"
+   },
+   "set": "Prismatische Entwicklung",
+   "sprache": "de",
+   "stage": "ausverkauft",
+   "typ": "etb",
+   "variante": null
   },
   {
    "aktualisiert": "2026-11-27T11:26:27Z",
@@ -1817,7 +1810,7 @@
    "variante": "pokemon-center"
   },
   {
-   "aktualisiert": "2026-11-27T07:40:02Z",
+   "aktualisiert": "2026-11-27T08:55:59Z",
    "erscheint_am": null,
    "erstmals": "2026-09-28T10:45:03Z",
    "gruende": [
@@ -1829,21 +1822,28 @@
    "haendler": "ポケセンオンライン",
    "hype": 10,
    "key": "30th-celebration-display-jp-18er",
-   "kurz": "30. Jubiläum-Boxen via PokéCenter-Online-Draw verfügbar.",
+   "kurz": "30. Jubiläum: Erweiterungspack via Ziehverkauf vorbestellbar",
    "liefertermin": null,
    "lieferwelle": null,
    "markt": {
-    "ch30": -33.9,
-    "ch7": -4.7,
+    "ch30": -34.5,
+    "ch7": -5.0,
     "hoch": 165.74,
     "id": 891464,
-    "low": 75,
+    "low": 75.37,
     "name": "30th Celebration JP Booster Box",
-    "trend": 108.7
+    "trend": 107.09
    },
    "name": "30th Celebration JP Booster Box",
    "preis_eur": 125.02,
    "quellen": [
+    {
+     "datum": "2026-11-27T08:55:59Z",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5STFKSWNJZ2wwOE1yblA5eVhmaXB2bXYwYi1BRVRnR3B0MFlBVnROclMyVklSdF9UQUtBNV9lTG1jTm1xVEpzakJrVUhyMlRRcGI1Z0hUN2dBNG51V1BVWQ?oc=5",
+     "quelle": "Excite エキサイト",
+     "status": "vorbestellbar",
+     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで抽選販売！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象"
+    },
     {
      "datum": "2026-11-27T07:40:02Z",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRUE8xbHFSYVFfQlFJcE4yblBSWjF4TnFhUkFueEEzSk40WnkydjV2OUI3NXFnUjRwZTJnUllqUzBtRFVtemNHZjBST3F3dTdOazE2aWJFREkzTEpUbVFTNjBKakVhZlo3bkk4RnQwR2Q0aEc4UWxSNG90bEl6MGs?oc=5",
@@ -1892,13 +1892,6 @@
      "quelle": "インサイド",
      "status": "vorbestellbar",
      "titel": "『ポケカ』30周年記念商品がポケセンオンラインで追加抽選！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象 2枚目の写真・画像"
-    },
-    {
-     "datum": "2026-09-29T06:35:02Z",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5KN01kcHRCWFdTRTIwamlxWC1GZXdnczViY3NQRjJFTVF1cXBjZFgwSFRXNENXUWlSVGQzazVpVHVsYUdONlE2MGwtMk5TZzNfc21DWEY0dUhXZFM1ZU14ckpCOVdMSmN5X09Wd2lITkVGWDNCbld3?oc=5",
-     "quelle": "インサイド",
-     "status": "vorbestellbar",
-     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで追加抽選！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象 14枚目の写真・画像"
     }
    ],
    "rating": {
