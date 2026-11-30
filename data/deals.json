@@ -1,5 +1,45 @@
 [
  {
+  "datum": "2026-11-28T11:36:23Z",
+  "fake_risiko": false,
+  "haendler": null,
+  "hype": 7,
+  "id": "a361820079970748",
+  "kurz": "Ascended Heroes-ETB mit Rekordpreis, aber nicht vorbestellbar",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdHVneHE4cHI2VUFLZ1JBSHE5NGVtblZPcDhNbUFLSExoaXpxcVRCbTR6RlRjaDhORGhMWi1xbUZnQUVkMlpsUUs4Qk9uYXVQZzJwWjdmWm4tS2tfYjJ0QWY5NnQ0bjJhaXFPTzc2bDhvakYzdTBuS2huNVl4SkIzQVFlZ1YtamNUTmc?oc=5",
+  "markt": {
+   "ch30": 18.4,
+   "ch7": 22.3,
+   "hoch": 200.04,
+   "id": 860575,
+   "low": 133,
+   "name": "Ascended Heroes Pokémon Center Elite Trainer Box",
+   "trend": 193.24
+  },
+  "preis": 75.0,
+  "preis_eur": 68.45,
+  "produkt": "Ascended Heroes Pokémon Center Elite Trainer Box",
+  "pruefen": null,
+  "quelle": "Yahoo",
+  "rabatt": 64.6,
+  "rating": {
+   "gruende": [
+    "65 % unter Cardmarket-Trend (68,45 € statt 193,24 €)",
+    "Marktpreis steigt (+18 % in 30 Tagen)",
+    "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
+   ],
+   "sterne": 5,
+   "urteil": "Top-Chance"
+  },
+  "sprache": "en",
+  "status": "angebot",
+  "titel": "The rare Pokémon TCG Ascended Heroes Elite Trainer Box is at a record-low Black Friday price — save $75",
+  "typ": "etb",
+  "waehrung": "USD"
+ },
+ {
   "datum": "2026-11-27T14:03:10Z",
   "fake_risiko": false,
   "haendler": "Amazon",
