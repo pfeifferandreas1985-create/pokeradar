@@ -1,6 +1,45 @@
 {
  "deals": [
   {
+   "datum": "2026-12-01T14:06:05Z",
+   "fake_risiko": false,
+   "haendler": "Amazon",
+   "hype": 5,
+   "id": "1b162806e488bf48",
+   "kurz": "Boosterbundle für Prismatische Entwicklungen ab 29,94€ bei Amazon erhältlich",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "link": "https://www.mydealz.de/deals/pokemon-prismatische-entwickungen-boosterbundle-2886989",
+   "markt": {
+    "ch30": 64.8,
+    "ch7": 2.1,
+    "hoch": 4253.08,
+    "id": 293332,
+    "low": 3100,
+    "name": "Evolutions Booster Box",
+    "trend": 4155.64
+   },
+   "preis": 29.94,
+   "preis_eur": 29.94,
+   "produkt": "Evolutions Booster Box",
+   "pruefen": "Prüfen, ob es genau diese Box ist (keine Neuauflage, kein leerer Karton)",
+   "quelle": "mydealz",
+   "rabatt": 99.3,
+   "rating": {
+    "gruende": [
+     "99 % unter Cardmarket-Trend (29,94 € statt 4.155,64 €)",
+     "Marktpreis steigt (+65 % in 30 Tagen)"
+    ],
+    "sterne": 5,
+    "urteil": "Top-Chance"
+   },
+   "sprache": "de",
+   "status": "angebot",
+   "titel": "Pokemon Prismatische Entwickungen Boosterbundle (Prime, Einladung)",
+   "typ": "display",
+   "waehrung": "EUR"
+  },
+  {
    "datum": "2026-11-28T11:36:23Z",
    "fake_risiko": false,
    "haendler": null,
@@ -1304,45 +1343,6 @@
    "status": "angebot",
    "titel": "[Mäc Geiz] Pokémon TCG: 30 Jahre Boosterbundle (29,99€) / Delta Herrschaft Booster und Top Trainer Box (55€)",
    "typ": "display",
-   "waehrung": "EUR"
-  },
-  {
-   "datum": "2026-11-02T07:25:04Z",
-   "fake_risiko": false,
-   "haendler": "Netto",
-   "hype": 5,
-   "id": "4dc2bfc42091b9f1",
-   "kurz": "Top-Trainer-Box Karmesin & Purpur ab 9. Nov. bei Netto für 49,99€.",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "link": "https://www.mydealz.de/deals/netto-mit-scottie-pokemon-tcg-top-trainer-box-karmesin-purpur-maskerade-im-zwielicht-9-booster-ab-9-november-im-markt-2863194",
-   "markt": {
-    "ch30": 11.7,
-    "ch7": 10.8,
-    "hoch": 79.71,
-    "id": 761229,
-    "low": 45,
-    "name": "Twilight Masquerade Elite Trainer Box",
-    "trend": 77.75
-   },
-   "preis": 49.99,
-   "preis_eur": 49.99,
-   "produkt": "Twilight Masquerade Elite Trainer Box",
-   "pruefen": null,
-   "quelle": "mydealz",
-   "rabatt": 35.7,
-   "rating": {
-    "gruende": [
-     "36 % unter Cardmarket-Trend (49,99 € statt 77,75 €)",
-     "Marktpreis steigt (+12 % in 30 Tagen)"
-    ],
-    "sterne": 5,
-    "urteil": "Top-Chance"
-   },
-   "sprache": "de",
-   "status": "angebot",
-   "titel": "[Netto mit Scottie] Pokemon TCG: Top-Trainer-Box Karmesin & Purpur – Maskerade im Zwielicht | 9 Booster | ab 9. November im Markt",
-   "typ": "etb",
    "waehrung": "EUR"
   },
   {
