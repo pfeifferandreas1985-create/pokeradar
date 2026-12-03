@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "datum": "2026-12-02T18:54:23Z",
+   "fake_risiko": false,
+   "haendler": "Amazon",
+   "hype": 5,
+   "id": "94076fc89cb816c1",
+   "kurz": "Ditto-Display mit 8 Boosterpacks für 49,99€ auf Amazon",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "link": "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-premium-kollektion-30-jahre-ditto-1-holografische-promokarte-1-kartendisplay-8-boosterpacks-einladung-2887926",
+   "markt": null,
+   "preis": 49.99,
+   "preis_eur": 49.99,
+   "produkt": "30 Years Ditto-Display mit 8 Boosterpacks",
+   "pruefen": null,
+   "quelle": "mydealz",
+   "rabatt": null,
+   "rating": {
+    "gruende": [
+     "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen"
+    ],
+    "sterne": 2,
+    "urteil": "Abwarten"
+   },
+   "sprache": "de",
+   "status": "angebot",
+   "titel": "Pokémon-Sammelkartenspiel: Premium-Kollektion 30 Jahre: Ditto (1 holografische Promokarte, 1 Kartendisplay & 8 Boosterpacks) (Einladung)",
+   "typ": "display",
+   "waehrung": "EUR"
+  },
+  {
    "datum": "2026-12-01T14:06:05Z",
    "fake_risiko": false,
    "haendler": "Amazon",
@@ -1270,44 +1300,6 @@
    "waehrung": "USD"
   },
   {
-   "datum": "2026-11-03T11:44:05Z",
-   "fake_risiko": true,
-   "haendler": "HIT",
-   "hype": 5,
-   "id": "b5cea62e8463bdba",
-   "kurz": "Delta Herrschaft-Booster ab 9.11. bei HIT zu 4,44€ pro Stück",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "link": "https://www.mydealz.de/deals/hit-pokemon-booster-delta-herrschaft-neues-set-mit-release-am-611-bei-hit-ab-911-verfugbar-und-unter-uvp-2864112",
-   "markt": {
-    "ch30": -9.9,
-    "ch7": -2.3,
-    "hoch": 234.3,
-    "id": 903956,
-    "low": 177.97,
-    "name": "Delta Reign Booster Box",
-    "trend": 206.7
-   },
-   "preis": 4.44,
-   "preis_eur": 4.44,
-   "produkt": "Delta Reign Booster Box",
-   "pruefen": "Unbekannter Shop – Fake-Shop-Risiko: Impressum, Bewertungen und Zahlart prüfen",
-   "quelle": "mydealz",
-   "rabatt": 97.9,
-   "rating": {
-    "gruende": [
-     "98 % unter Cardmarket-Trend (4,44 € statt 206,70 €)"
-    ],
-    "sterne": 5,
-    "urteil": "Top-Chance"
-   },
-   "sprache": "de",
-   "status": "angebot",
-   "titel": "[HIT] Pokemon Booster Delta Herrschaft | neues Set mit Release am 6.11., bei HIT ab 9.11. verfügbar und unter UVP",
-   "typ": "display",
-   "waehrung": "EUR"
-  },
-  {
    "datum": "2026-11-23T22:21:31Z",
    "fake_risiko": false,
    "haendler": "Amazon",
@@ -1384,7 +1376,19 @@
    "waehrung": "USD"
   }
  ],
- "hinweise": [],
+ "hinweise": [
+  {
+   "datum": "2026-12-02T22:45:31Z",
+   "id": "da5bf5a214a77364",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa3RUMjNOQkhPLXhVWWdVNFpRNHphNW56bWRDUS01ODdVU2E4UFF2N0pBN19UQ1dDRUg5YTZ1TVJ2Tzl1OUU3WENweEROazNzbGlUMnF1cG1NMkVDSTl0ODNza3ktTzJRQ2ZQcDJjRlg0UzdSNXZob3M3eUlFVzJNbEQ4NW9lMHgwSjh0SERHZw?oc=5",
+   "produkt": "Prismatic Evolutions Elite Trainer Box",
+   "quelle": "The Game Haus",
+   "sprache": "en",
+   "status": "angekuendigt",
+   "titel": "Pokémon Prismatic Evolutions ETB vs. 30th Celebration ETB: Which Should You Buy?",
+   "typ": "etb"
+  }
+ ],
  "konfig": {
   "alarm_prozent": 15.0,
   "mindestpreis": 40.0,
@@ -1595,7 +1599,7 @@
  ],
  "produkte": [
   {
-   "aktualisiert": "2026-11-29T23:14:42Z",
+   "aktualisiert": "2026-12-03T11:29:11Z",
    "erscheint_am": "2026-11-30",
    "erstmals": "2026-10-14T00:41:32Z",
    "gruende": [
@@ -1605,14 +1609,35 @@
     "30. Jubiläum, exklusiv, limitiert"
    ],
    "haendler": "Amazon",
-   "hype": 9,
+   "hype": 10,
    "key": "30th-upc-upc-en",
-   "kurz": "30. Jubiläum: Ultra-Premium-Kollektion angekündigt mit Zufallskarte",
+   "kurz": "Pokémon Center sendet Einladungen für 30. Jubiläum UPC – Vorbestellung möglich.",
    "liefertermin": null,
    "lieferwelle": null,
    "name": "30th UPC Ultra Premium Collection",
    "preis_eur": null,
    "quellen": [
+    {
+     "datum": "2026-12-02T19:11:16Z",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNzZtRDdSUW9lTFdHZG9yVGVJTXR6OXphYW5zWlZIMlJPa2FnTjdYd0JLd28yVVRSdE9GV1FMVXM2UUdfQmdGWG9VZ0FnSW5lMHVTeWhKd2puWWJvQmF3d1RYdFNiYmIxZXY0YW1WTnF3V1RKRkUyRWhGS2FpOHVkQlJndm9VT01jMGYxbDlDTi1TemQ3ZDAwR0Utekdob1h5RE1MRmkzczhFTlhEVUZPUzFMelluX05KZ1BYbjBTME0waHVvcUE?oc=5",
+     "quelle": "PokeBeach",
+     "status": "vorbestellbar",
+     "titel": "Pokemon Center Sending Out Invitations to Purchase \"30th Celebration\" Ultra-Premium Collections!"
+    },
+    {
+     "datum": "2026-12-02T20:43:38Z",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OOEtCeWtZdW5ORGpZbzZCbS1EMDhkWW84bV9CZU9qaGFtNnVrU0F3ZWdmTURNSklsMGhLSmw4Sm1XOHNnSnpqQ1dCcUdET0hXY0ZCX051RzBuUHM2d3k0X244Zlg3QUNubWFJVmdOZW1IWHM?oc=5",
+     "quelle": "Kanto Post",
+     "status": "vorbestellbar",
+     "titel": "Pokémon Center is locking a 30th Celebration UPC bundle behind invitations"
+    },
+    {
+     "datum": "2026-12-03T11:29:11Z",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSjFiOHpsWFc2Qm02eTN3MkszQUpSZExwakp6ZE1BYllZeUNraC1MRzBldHpGRmhSSGFlcVZ5VHpzMXRrRzBlU293SFlmNVVlN1lTUjhSRm5nRXBPQ1V1N19oU2IzQTA1Z0hlWC1HTmlnZ0N5ZTM4RDB6MExhZ1MzZ2tSTUdMeUxNdWVLM0RWWWRxaThX?oc=5",
+     "quelle": "Mashable",
+     "status": "nachschub",
+     "titel": "Best Pokémon TCG deal: 30th Celebration Ultra Premium Collection back in stock and under market price"
+    },
     {
      "datum": "2026-11-29T23:14:42Z",
      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QOFhjYUg5RUlpbjFyWDJ6dXVBZ3RjWGR6eGl2ODVyY2FhYkhuZFJBNWV6bGhEUWpPVXdj?oc=5",
@@ -1647,27 +1672,6 @@
      "quelle": "Yahoo",
      "status": "nachschub",
      "titel": "Pokémon TCG 30th Celebration Ultra-Premium Collections: Live restock updates at Amazon, Walmart, and Target (Nov. 21)"
-    },
-    {
-     "datum": "2026-11-16T10:13:10Z",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWtCQXVuSHRmSnZqbkl3ZXpmX0dNSnNBWTdoM2xsNWdmVXRHTlhnRHVmU0xrQ2ZPNmc0ZlQxaUwzZGlrZWU3bnJEcUlhc0w2Zjc2REwtVHJXYnRtY0NkSmltT1JrczgwSkVaQW5DbjZjZk5uTG83WHJfNkoxRWdWV1cxQXAzVy14djZHbEZB?oc=5",
-     "quelle": "Yahoo",
-     "status": "erschienen",
-     "titel": "The Pokémon TCG 30th Anniversary Ultra-Premium Collection is live on Amazon: Buy at market price"
-    },
-    {
-     "datum": "2026-11-16T10:13:10Z",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcWo1dGtyelpPSnNXNGt3d01xa2VfNmFvV2ljN1djU2dubDhpNTU4cFZJWHExMi1MZ254RUt4djBTRzZaNXc2dnZmWjdSZTJiclp1SDIwbWNaUGtfQUFuTE5Ia0xoSnZuaVBqd2hzQ0ZNenZLVHN0aV84VThhakZoRE1fRnlaS283RmU3cw?oc=5",
-     "quelle": "Mashable",
-     "status": "erschienen",
-     "titel": "Pokémon TCG 30th Anniversary Ultra-Premium Collection is live on Amazon: Buy at market price"
-    },
-    {
-     "datum": "2026-11-16T15:40:11Z",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUXBXTEV0LXBBTF94M2FvWU1YZ190OTFXWERPUnluSVJsQUZxb2NuY3FicXF2UV9zTWRjX1VScC1LZHlRdVZSMG9mdW9KaFp0SEZBQTVNYXltd0VmWmN0aWxzaU00MXpvYmRwTk83MmJyRjdDNjlfSEtSaFY4NG9uV2FFYzBqOHJOVnBHTVZhek1HR2FrZjNraHJCQm00aVNiblFQMU5TQQ?oc=5",
-     "quelle": "IGN",
-     "status": "nachschub",
-     "titel": "Pokémon TCG: 30th Celebration Ultra-Premium Collection Back in Stock at Amazon, But There's a Catch"
     }
    ],
    "rating": {

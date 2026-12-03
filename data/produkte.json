@@ -859,7 +859,7 @@
   "vorverkauf_ab": "2026-11-13"
  },
  "30th-upc-upc-en": {
-  "aktualisiert": "2026-11-29T23:14:42Z",
+  "aktualisiert": "2026-12-03T11:29:11Z",
   "erscheint_am": "2026-11-30",
   "erstmals": "2026-10-14T00:41:32Z",
   "gemeldet": [
@@ -874,14 +874,35 @@
    "30. Jubiläum, exklusiv, limitiert"
   ],
   "haendler": "Amazon",
-  "hype": 9,
+  "hype": 10,
   "key": "30th-upc-upc-en",
-  "kurz": "30. Jubiläum: Ultra-Premium-Kollektion angekündigt mit Zufallskarte",
+  "kurz": "Pokémon Center sendet Einladungen für 30. Jubiläum UPC – Vorbestellung möglich.",
   "liefertermin": null,
   "lieferwelle": null,
   "name": "30th UPC Ultra Premium Collection",
   "preis_eur": null,
   "quellen": [
+   {
+    "datum": "2026-12-02T19:11:16Z",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNzZtRDdSUW9lTFdHZG9yVGVJTXR6OXphYW5zWlZIMlJPa2FnTjdYd0JLd28yVVRSdE9GV1FMVXM2UUdfQmdGWG9VZ0FnSW5lMHVTeWhKd2puWWJvQmF3d1RYdFNiYmIxZXY0YW1WTnF3V1RKRkUyRWhGS2FpOHVkQlJndm9VT01jMGYxbDlDTi1TemQ3ZDAwR0Utekdob1h5RE1MRmkzczhFTlhEVUZPUzFMelluX05KZ1BYbjBTME0waHVvcUE?oc=5",
+    "quelle": "PokeBeach",
+    "status": "vorbestellbar",
+    "titel": "Pokemon Center Sending Out Invitations to Purchase \"30th Celebration\" Ultra-Premium Collections!"
+   },
+   {
+    "datum": "2026-12-02T20:43:38Z",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5OOEtCeWtZdW5ORGpZbzZCbS1EMDhkWW84bV9CZU9qaGFtNnVrU0F3ZWdmTURNSklsMGhLSmw4Sm1XOHNnSnpqQ1dCcUdET0hXY0ZCX051RzBuUHM2d3k0X244Zlg3QUNubWFJVmdOZW1IWHM?oc=5",
+    "quelle": "Kanto Post",
+    "status": "vorbestellbar",
+    "titel": "Pokémon Center is locking a 30th Celebration UPC bundle behind invitations"
+   },
+   {
+    "datum": "2026-12-03T11:29:11Z",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSjFiOHpsWFc2Qm02eTN3MkszQUpSZExwakp6ZE1BYllZeUNraC1MRzBldHpGRmhSSGFlcVZ5VHpzMXRrRzBlU293SFlmNVVlN1lTUjhSRm5nRXBPQ1V1N19oU2IzQTA1Z0hlWC1HTmlnZ0N5ZTM4RDB6MExhZ1MzZ2tSTUdMeUxNdWVLM0RWWWRxaThX?oc=5",
+    "quelle": "Mashable",
+    "status": "nachschub",
+    "titel": "Best Pokémon TCG deal: 30th Celebration Ultra Premium Collection back in stock and under market price"
+   },
    {
     "datum": "2026-11-29T23:14:42Z",
     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QOFhjYUg5RUlpbjFyWDJ6dXVBZ3RjWGR6eGl2ODVyY2FhYkhuZFJBNWV6bGhEUWpPVXdj?oc=5",
@@ -916,27 +937,6 @@
     "quelle": "Yahoo",
     "status": "nachschub",
     "titel": "Pokémon TCG 30th Celebration Ultra-Premium Collections: Live restock updates at Amazon, Walmart, and Target (Nov. 21)"
-   },
-   {
-    "datum": "2026-11-16T10:13:10Z",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWtCQXVuSHRmSnZqbkl3ZXpmX0dNSnNBWTdoM2xsNWdmVXRHTlhnRHVmU0xrQ2ZPNmc0ZlQxaUwzZGlrZWU3bnJEcUlhc0w2Zjc2REwtVHJXYnRtY0NkSmltT1JrczgwSkVaQW5DbjZjZk5uTG83WHJfNkoxRWdWV1cxQXAzVy14djZHbEZB?oc=5",
-    "quelle": "Yahoo",
-    "status": "erschienen",
-    "titel": "The Pokémon TCG 30th Anniversary Ultra-Premium Collection is live on Amazon: Buy at market price"
-   },
-   {
-    "datum": "2026-11-16T10:13:10Z",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcWo1dGtyelpPSnNXNGt3d01xa2VfNmFvV2ljN1djU2dubDhpNTU4cFZJWHExMi1MZ254RUt4djBTRzZaNXc2dnZmWjdSZTJiclp1SDIwbWNaUGtfQUFuTE5Ia0xoSnZuaVBqd2hzQ0ZNenZLVHN0aV84VThhakZoRE1fRnlaS283RmU3cw?oc=5",
-    "quelle": "Mashable",
-    "status": "erschienen",
-    "titel": "Pokémon TCG 30th Anniversary Ultra-Premium Collection is live on Amazon: Buy at market price"
-   },
-   {
-    "datum": "2026-11-16T15:40:11Z",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUXBXTEV0LXBBTF94M2FvWU1YZ190OTFXWERPUnluSVJsQUZxb2NuY3FicXF2UV9zTWRjX1VScC1LZHlRdVZSMG9mdW9KaFp0SEZBQTVNYXltd0VmWmN0aWxzaU00MXpvYmRwTk83MmJyRjdDNjlfSEtSaFY4NG9uV2FFYzBqOHJOVnBHTVZhek1HR2FrZjNraHJCQm00aVNiblFQMU5TQQ?oc=5",
-    "quelle": "IGN",
-    "status": "nachschub",
-    "titel": "Pokémon TCG: 30th Celebration Ultra-Premium Collection Back in Stock at Amazon, But There's a Catch"
    }
   ],
   "rating": {
