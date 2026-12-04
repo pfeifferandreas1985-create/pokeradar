@@ -654,7 +654,7 @@
   "waehrung": "USD"
  },
  {
-  "datum": "2026-11-20T00:36:28Z",
+  "datum": "2026-12-04T03:18:11Z",
   "fake_risiko": false,
   "haendler": "EDEKA",
   "hype": 7,
@@ -662,7 +662,7 @@
   "kurz": "30-Jahres-UPC-Box wird ab 21.11.2026 für 200€ im Handel angeboten",
   "liefertermin": null,
   "lieferwelle": null,
-  "link": "https://www.mydealz.de/deals/edeka-pokemon-30-jahre-ultra-premium-kollektion-2876592",
+  "link": "https://www.mydealz.de/deals/smyths-wiesbaden-pokemon-30-jahre-ultra-premium-kollektion-2888753",
   "markt": null,
   "preis": 200.0,
   "preis_eur": 200.0,
@@ -679,7 +679,7 @@
   },
   "sprache": "de",
   "status": "angebot",
-  "titel": "Edeka Gebauer - Pokemon 30 Jahre Ultra Premium Kollektion",
+  "titel": "Smyths Wiesbaden Pokemon 30 Jahre Ultra Premium Kollektion",
   "typ": "upc",
   "waehrung": "EUR"
  },
