@@ -1,5 +1,17 @@
 [
  {
+  "datum": "2026-12-04T14:21:00Z",
+  "id": "ca759e1361e1963f",
+  "kurz": "30-Jahre-Ultra-Premium-Set: Marktpreis steigt, knapp",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX2ZxaHdWNDB4M0ZPX3dQaXp2NFpiYzMyLWFJcWVublNlUXlNVjV6dzZpZ2FlRnRwWXUyS1hlWjNLVG56QU04YWdZaWpRbVZwYlhOLXk0UEVwaXR3UlpSb0wzMEcxNU5SVzZpWGlnOVlMZUhBUlBrQURPWnhVVENmSEZGU0ktc0dkNVVrd2hJN0V0TWFNVElLSDh3VzdfQXpHaXhFVTRHdy0tYVpkVG9SUGt1cHhVRWlVM09GUW5QMXNVaExSbmI5cnFNSUQ2WEFIWFoxT2dwQXNLdUE?oc=5",
+  "markt": null,
+  "quelle": "Giga",
+  "sprache": "de",
+  "titel": "Pokémon-Karten: Hier habt ihr die nächste Chance auf die 30-Jahre-Ultra-Premium-Kollektion",
+  "trend": "steigt",
+  "typ": "upc"
+ },
+ {
   "datum": "2026-11-23T11:44:28Z",
   "id": "629f47113d69856a",
   "kurz": "Ultra-Premium-Kollektion bei Black Friday zu marktnahem Preis erhältlich",
@@ -170,26 +182,6 @@
   "sprache": "en",
   "titel": "Best Pokémon TCG deal: Delta Reign Elite Trainer Box down to market price",
   "trend": "faellt",
-  "typ": "etb"
- },
- {
-  "datum": "2026-11-04T14:02:50Z",
-  "id": "5f2eb10b8a791a5a",
-  "kurz": "Prismatic Evolutions-ETB unter 150 USD – hoher Marktwert und Hype",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2dfMnRFeExqeFdzdnctQWxUX0t0MTZDWURsQjZhMkVBZkExUm5iendOQ2RBUjd6OG8tQmE1WjFVempsRlRQR19QUTd5TWRsN3FBdDM3NXRjMGNmMEozM0ozQzVScHB4TmlaWGtvbEMzSTA4NmVfR180X0RQNWNlRDQ3WFFaRTk2ZFZ2Z3ZVRFA?oc=5",
-  "markt": {
-   "ch30": -1.0,
-   "ch7": 1.8,
-   "hoch": 152.44,
-   "id": 798930,
-   "low": 75,
-   "name": "Prismatic Evolutions Elite Trainer Box",
-   "trend": 148.05
-  },
-  "quelle": "Mashable",
-  "sprache": "en",
-  "titel": "The Pokémon TCG Prismatic Evolutions Elite Trainer Box is under $150 at Amazon ahead of Black Friday",
-  "trend": "steigt",
   "typ": "etb"
  }
 ]

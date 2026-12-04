@@ -655,7 +655,7 @@
    "waehrung": "USD"
   },
   {
-   "datum": "2026-12-04T03:18:11Z",
+   "datum": "2026-12-04T11:59:55Z",
    "fake_risiko": false,
    "haendler": "EDEKA",
    "hype": 7,
@@ -663,7 +663,7 @@
    "kurz": "30-Jahres-UPC-Box wird ab 21.11.2026 für 200€ im Handel angeboten",
    "liefertermin": null,
    "lieferwelle": null,
-   "link": "https://www.mydealz.de/deals/smyths-wiesbaden-pokemon-30-jahre-ultra-premium-kollektion-2888753",
+   "link": "https://www.mydealz.de/deals/sb-luning-pokemon-ultra-premium-kollektion-tag-oder-nacht-ordner-kollention-30-jahre-2889036",
    "markt": null,
    "preis": 200.0,
    "preis_eur": 200.0,
@@ -680,7 +680,7 @@
    },
    "sprache": "de",
    "status": "angebot",
-   "titel": "Smyths Wiesbaden Pokemon 30 Jahre Ultra Premium Kollektion",
+   "titel": "[sb LÜNING] Pokémon - Ultra Premium Kollektion Tag oder Nacht / Ordner Kollention (30 Jahre)",
    "typ": "upc",
    "waehrung": "EUR"
   },
@@ -1261,45 +1261,6 @@
    "waehrung": "EUR"
   },
   {
-   "datum": "2026-11-04T14:02:50Z",
-   "fake_risiko": false,
-   "haendler": "Amazon",
-   "hype": 6,
-   "id": "6f67735ad1aa9478",
-   "kurz": "Prismatische Evolution-Box unter $150 bei Amazon",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR2lqUi15N0xkbEZIa2hNVXFTVmhiZkxCZzJZS0swSjkyOG5RN09JM0liRElTTHN0UGdIaU5TVHVoSHp1VXRHbVNWNzZtbnVWVmdWU3BiQTV3cS1td0pHTEpkbUUwQTlubnh2eTRSYVpHbFVmX1Z0Z25ZNDdTRVJuWjJfWDJ2dzItVlV0LWQ4d29ISXM?oc=5",
-   "markt": {
-    "ch30": -1.0,
-    "ch7": 1.8,
-    "hoch": 152.44,
-    "id": 798930,
-    "low": 75,
-    "name": "Prismatic Evolutions Elite Trainer Box",
-    "trend": 148.05
-   },
-   "preis": 149.0,
-   "preis_eur": 132.24,
-   "produkt": "Prismatic Evolutions Elite Trainer Box",
-   "pruefen": null,
-   "quelle": "Yahoo",
-   "rabatt": 10.7,
-   "rating": {
-    "gruende": [
-     "11 % unter Cardmarket-Trend (132,24 € statt 148,05 €)",
-     "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
-    ],
-    "sterne": 1,
-    "urteil": "Eher nicht"
-   },
-   "sprache": "en",
-   "status": "angebot",
-   "titel": "The Pokémon TCG Prismatic Evolutions Elite Trainer Box is under $150 at Amazon ahead of Black Friday",
-   "typ": "etb",
-   "waehrung": "USD"
-  },
-  {
    "datum": "2026-11-23T22:21:31Z",
    "fake_risiko": false,
    "haendler": "Amazon",
@@ -1403,6 +1364,18 @@
   ]
  },
  "marktnews": [
+  {
+   "datum": "2026-12-04T14:21:00Z",
+   "id": "ca759e1361e1963f",
+   "kurz": "30-Jahre-Ultra-Premium-Set: Marktpreis steigt, knapp",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX2ZxaHdWNDB4M0ZPX3dQaXp2NFpiYzMyLWFJcWVublNlUXlNVjV6dzZpZ2FlRnRwWXUyS1hlWjNLVG56QU04YWdZaWpRbVZwYlhOLXk0UEVwaXR3UlpSb0wzMEcxNU5SVzZpWGlnOVlMZUhBUlBrQURPWnhVVENmSEZGU0ktc0dkNVVrd2hJN0V0TWFNVElLSDh3VzdfQXpHaXhFVTRHdy0tYVpkVG9SUGt1cHhVRWlVM09GUW5QMXNVaExSbmI5cnFNSUQ2WEFIWFoxT2dwQXNLdUE?oc=5",
+   "markt": null,
+   "quelle": "Giga",
+   "sprache": "de",
+   "titel": "Pokémon-Karten: Hier habt ihr die nächste Chance auf die 30-Jahre-Ultra-Premium-Kollektion",
+   "trend": "steigt",
+   "typ": "upc"
+  },
   {
    "datum": "2026-11-23T11:44:28Z",
    "id": "629f47113d69856a",
@@ -1575,26 +1548,6 @@
    "titel": "Best Pokémon TCG deal: Delta Reign Elite Trainer Box down to market price",
    "trend": "faellt",
    "typ": "etb"
-  },
-  {
-   "datum": "2026-11-04T14:02:50Z",
-   "id": "5f2eb10b8a791a5a",
-   "kurz": "Prismatic Evolutions-ETB unter 150 USD – hoher Marktwert und Hype",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2dfMnRFeExqeFdzdnctQWxUX0t0MTZDWURsQjZhMkVBZkExUm5iendOQ2RBUjd6OG8tQmE1WjFVempsRlRQR19QUTd5TWRsN3FBdDM3NXRjMGNmMEozM0ozQzVScHB4TmlaWGtvbEMzSTA4NmVfR180X0RQNWNlRDQ3WFFaRTk2ZFZ2Z3ZVRFA?oc=5",
-   "markt": {
-    "ch30": -1.0,
-    "ch7": 1.8,
-    "hoch": 152.44,
-    "id": 798930,
-    "low": 75,
-    "name": "Prismatic Evolutions Elite Trainer Box",
-    "trend": 148.05
-   },
-   "quelle": "Mashable",
-   "sprache": "en",
-   "titel": "The Pokémon TCG Prismatic Evolutions Elite Trainer Box is under $150 at Amazon ahead of Black Friday",
-   "trend": "steigt",
-   "typ": "etb"
   }
  ],
  "produkte": [
@@ -1608,15 +1561,22 @@
     "Hype um Evolutions-Entwicklungen",
     "30. Jubiläum, exklusiv, limitiert"
    ],
-   "haendler": "Amazon",
+   "haendler": "Walmart",
    "hype": 10,
    "key": "30th-upc-upc-en",
-   "kurz": "Pokémon Center sendet Einladungen für 30. Jubiläum UPC – Vorbestellung möglich.",
+   "kurz": "UPC Jubiläumsset wieder verfügbar und günstiger",
    "liefertermin": null,
    "lieferwelle": null,
    "name": "30th UPC Ultra Premium Collection",
    "preis_eur": null,
    "quellen": [
+    {
+     "datum": "2026-12-03T11:21:36Z",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRW9NSldlLUZURURQTWgxcER3blVSOGVfMm1wLVNfNHBJZjRsaEo1eVRqaUlFSzlMVlpRVU5ycFdjNl9zVHNveFoyR1FOYi1HRG9xV1gtV0wxMHFCdzRmSVFvS28xVklrX0NNSkJyeGNTYmUwcUtpQVlxX3E5VDN2OUg5NHlNN0RxWWI0OHl3TlFKOUtF?oc=5",
+     "quelle": "Yahoo",
+     "status": "nachschub",
+     "titel": "The Pokémon TCG 30th Celebration Ultra Premium Collection is back in stock and under market price at Walmart — save over $100"
+    },
     {
      "datum": "2026-12-02T19:11:16Z",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNzZtRDdSUW9lTFdHZG9yVGVJTXR6OXphYW5zWlZIMlJPa2FnTjdYd0JLd28yVVRSdE9GV1FMVXM2UUdfQmdGWG9VZ0FnSW5lMHVTeWhKd2puWWJvQmF3d1RYdFNiYmIxZXY0YW1WTnF3V1RKRkUyRWhGS2FpOHVkQlJndm9VT01jMGYxbDlDTi1TemQ3ZDAwR0Utekdob1h5RE1MRmkzczhFTlhEVUZPUzFMelluX05KZ1BYbjBTME0waHVvcUE?oc=5",
@@ -1665,13 +1625,6 @@
      "quelle": "Mashable",
      "status": "nachschub",
      "titel": "Pokémon TCG 30th Celebration Ultra-Premium Collections restock retailers: Where to buy"
-    },
-    {
-     "datum": "2026-11-21T10:32:51Z",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMDNfamhvaGhDa2swSkU4RWJ6VWdYRnNfSWRWY0FRV1lxYlV6M0JpUEhBTkJJdTJkS0RKQl95aDNBd3B6S053VDVtS1BDekhDdkxHZEJQR3pDOFE3emhIejJlTENCY1U1VmRGOUNyZ2laNzFqcDJORU12SFVqZjNiUnN5VEl1YkFDZmtGaTdhTzYwUTM2?oc=5",
-     "quelle": "Yahoo",
-     "status": "nachschub",
-     "titel": "Pokémon TCG 30th Celebration Ultra-Premium Collections: Live restock updates at Amazon, Walmart, and Target (Nov. 21)"
     }
    ],
    "rating": {
@@ -1690,6 +1643,108 @@
    "typ": "upc",
    "variante": null,
    "vorverkauf_ab": "2026-11-05"
+  },
+  {
+   "aktualisiert": "2026-12-02T01:43:36Z",
+   "erscheint_am": null,
+   "erstmals": "2026-09-28T10:45:03Z",
+   "gruende": [
+    "30. Jubiläum",
+    "1BOX-Only",
+    "Ziehungsverkauf",
+    "limitiert"
+   ],
+   "haendler": "ポケセンオンライン",
+   "hype": 10,
+   "key": "30th-celebration-display-jp-18er",
+   "kurz": "MEGA-Box Jubiläum: Zusätzliche Ziehungen ab 12. Dez.",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "markt": {
+    "ch30": -33.3,
+    "ch7": -4.6,
+    "hoch": 165.74,
+    "id": 891464,
+    "low": 75,
+    "name": "30th Celebration JP Booster Box",
+    "trend": 104.61
+   },
+   "name": "30th Celebration JP Booster Box",
+   "preis_eur": 125.02,
+   "quellen": [
+    {
+     "datum": "2026-12-02T01:43:36Z",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vdGxjdm4tdUdvWW5pVUhtS3dEa0ZhbV91d0FKaU50V1NYNU5iSUNDQjJvb05XOWNadmw2eERvYjlWYUpXMnFMZ3BwSVd5eUlkOG1tZ2trVjZVSnVPTHg4M2R2QWRFOWF1QS1aVWlwOWJXWkNxNVZxVlVKZ0REZ3c?oc=5",
+     "quelle": "Yahoo!ニュース",
+     "status": "vorbestellbar",
+     "titel": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで（リアルサウンド）"
+    },
+    {
+     "datum": "2026-11-27T08:55:59Z",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5STFKSWNJZ2wwOE1yblA5eVhmaXB2bXYwYi1BRVRnR3B0MFlBVnROclMyVklSdF9UQUtBNV9lTG1jTm1xVEpzakJrVUhyMlRRcGI1Z0hUN2dBNG51V1BVWQ?oc=5",
+     "quelle": "Excite エキサイト",
+     "status": "vorbestellbar",
+     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで抽選販売！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象"
+    },
+    {
+     "datum": "2026-11-27T07:40:02Z",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRUE8xbHFSYVFfQlFJcE4yblBSWjF4TnFhUkFueEEzSk40WnkydjV2OUI3NXFnUjRwZTJnUllqUzBtRFVtemNHZjBST3F3dTdOazE2aWJFREkzTEpUbVFTNjBKakVhZlo3bkk4RnQwR2Q0aEc4UWxSNG90bEl6MGs?oc=5",
+     "quelle": "Yahoo!ニュース",
+     "status": "vorbestellbar",
+     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで抽選販売！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象（インサイド）"
+    },
+    {
+     "datum": "2026-11-14T09:35:35Z",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hMW53cGE2X2J5UDNaLWRXTkIwaGV0UzZNaC1wYUVSZVNtTWZqenpFMWUyYUpuZDZsZFlkXzFNOXpnMnd3VXB2RElJQU0?oc=5",
+     "quelle": "SNKRDUNK",
+     "status": "vorbestellbar",
+     "titel": "【ポケカ】30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキーの収録カード・再販抽選情報まとめ"
+    },
+    {
+     "datum": "2026-11-13T00:00:00Z",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJWlBMVG1adlVTWk5KY3plaTdKeWI1aXhLbC0xajgzbldxZi1fQjVHaExUWkE3RlNUNDdzOEkzWV9POWd6aUo0elA2dXVFRjdxYVJjMkR1bw?oc=5",
+     "quelle": "ファミ通",
+     "status": "vorbestellbar",
+     "titel": "【ポケカ】楽天で抽選販売。ハドウシーカーやスペシャルデッキセットMEGA、30周年パックなど。応募期間は11月18日まで"
+    },
+    {
+     "datum": "2026-10-28T04:16:17Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zOVJSUFIxQU9vdm1QMUw3czM0VFR2akRvSzZrRVM1dHd3MFZsaWdqcUFDVXlyRzkwanB4MmIwSjlDdjBYRmxBQTkyUWxhR2NER1paUjZDbUNMbGs?oc=5",
+     "quelle": "朝日新聞",
+     "status": "vorbestellbar",
+     "titel": "【速報】ポケカ30周年ボックス発売開始！買取価格は発売初日で最高2.2万円！トレゲトが情報を公開"
+    },
+    {
+     "datum": "2026-10-05T19:19:36Z",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wZVNnNndBaHItdk1qSjRzUEpWSGlYU2RqU3ZBWFFMY0duRHFDWFZwbTVtR3RlQnVyOVlaUDRJTmlYbWFTdUZCclF3?oc=5",
+     "quelle": "カードラボ",
+     "status": "nachschub",
+     "titel": "【ポケモンカードゲーム】『30thセレブレーション』再販抽選販売のお知らせ / 小倉店の店舗ブログ"
+    },
+    {
+     "datum": "2026-09-29T06:35:02Z",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdHpzSGZjSTZ5UDJvd1FrY2NvZ3pyN1Bib2F0a2xNc2ZpOXhCOE9zaU5TRHFqUjBiU0ZMa1NpUHVWUU5DVjhDdElIaHV1M1B5RE5haGU1ZUJQa2h2RFZxQ0ZZQkNubGgyamI0cFVOTHJiTGZ2cGxxc1g3Y2tOalNrZTQxWFc?oc=5",
+     "quelle": "インサイド",
+     "status": "vorbestellbar",
+     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで追加抽選！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象"
+    }
+   ],
+   "rating": {
+    "gruende": [
+     "Nachschub – kurze Gelegenheit zum Originalpreis",
+     "30. Jubiläum",
+     "1BOX-Only",
+     "Ziehungsverkauf"
+    ],
+    "sterne": 5,
+    "urteil": "Top-Chance"
+   },
+   "set": "30th Celebration",
+   "sprache": "jp",
+   "stage": "nachschub",
+   "typ": "display",
+   "variante": null,
+   "vorverkauf_ab": "2026-12-07"
   },
   {
    "aktualisiert": "2026-11-29T10:18:00Z",
@@ -1794,108 +1849,6 @@
    "stage": "nachschub",
    "typ": "etb",
    "variante": "pokemon-center"
-  },
-  {
-   "aktualisiert": "2026-11-27T08:55:59Z",
-   "erscheint_am": null,
-   "erstmals": "2026-09-28T10:45:03Z",
-   "gruende": [
-    "30. Jubiläum",
-    "1BOX-Only",
-    "Ziehungsverkauf",
-    "limitiert"
-   ],
-   "haendler": "ポケセンオンライン",
-   "hype": 10,
-   "key": "30th-celebration-display-jp-18er",
-   "kurz": "30. Jubiläum: Erweiterungspack via Ziehverkauf vorbestellbar",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "markt": {
-    "ch30": -34.5,
-    "ch7": -5.0,
-    "hoch": 165.74,
-    "id": 891464,
-    "low": 75.37,
-    "name": "30th Celebration JP Booster Box",
-    "trend": 107.09
-   },
-   "name": "30th Celebration JP Booster Box",
-   "preis_eur": 125.02,
-   "quellen": [
-    {
-     "datum": "2026-11-27T08:55:59Z",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5STFKSWNJZ2wwOE1yblA5eVhmaXB2bXYwYi1BRVRnR3B0MFlBVnROclMyVklSdF9UQUtBNV9lTG1jTm1xVEpzakJrVUhyMlRRcGI1Z0hUN2dBNG51V1BVWQ?oc=5",
-     "quelle": "Excite エキサイト",
-     "status": "vorbestellbar",
-     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで抽選販売！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象"
-    },
-    {
-     "datum": "2026-11-27T07:40:02Z",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRUE8xbHFSYVFfQlFJcE4yblBSWjF4TnFhUkFueEEzSk40WnkydjV2OUI3NXFnUjRwZTJnUllqUzBtRFVtemNHZjBST3F3dTdOazE2aWJFREkzTEpUbVFTNjBKakVhZlo3bkk4RnQwR2Q0aEc4UWxSNG90bEl6MGs?oc=5",
-     "quelle": "Yahoo!ニュース",
-     "status": "vorbestellbar",
-     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで抽選販売！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象（インサイド）"
-    },
-    {
-     "datum": "2026-11-14T09:35:35Z",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hMW53cGE2X2J5UDNaLWRXTkIwaGV0UzZNaC1wYUVSZVNtTWZqenpFMWUyYUpuZDZsZFlkXzFNOXpnMnd3VXB2RElJQU0?oc=5",
-     "quelle": "SNKRDUNK",
-     "status": "vorbestellbar",
-     "titel": "【ポケカ】30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキーの収録カード・再販抽選情報まとめ"
-    },
-    {
-     "datum": "2026-11-13T00:00:00Z",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJWlBMVG1adlVTWk5KY3plaTdKeWI1aXhLbC0xajgzbldxZi1fQjVHaExUWkE3RlNUNDdzOEkzWV9POWd6aUo0elA2dXVFRjdxYVJjMkR1bw?oc=5",
-     "quelle": "ファミ通",
-     "status": "vorbestellbar",
-     "titel": "【ポケカ】楽天で抽選販売。ハドウシーカーやスペシャルデッキセットMEGA、30周年パックなど。応募期間は11月18日まで"
-    },
-    {
-     "datum": "2026-10-28T04:16:17Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zOVJSUFIxQU9vdm1QMUw3czM0VFR2akRvSzZrRVM1dHd3MFZsaWdqcUFDVXlyRzkwanB4MmIwSjlDdjBYRmxBQTkyUWxhR2NER1paUjZDbUNMbGs?oc=5",
-     "quelle": "朝日新聞",
-     "status": "vorbestellbar",
-     "titel": "【速報】ポケカ30周年ボックス発売開始！買取価格は発売初日で最高2.2万円！トレゲトが情報を公開"
-    },
-    {
-     "datum": "2026-10-05T19:19:36Z",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wZVNnNndBaHItdk1qSjRzUEpWSGlYU2RqU3ZBWFFMY0duRHFDWFZwbTVtR3RlQnVyOVlaUDRJTmlYbWFTdUZCclF3?oc=5",
-     "quelle": "カードラボ",
-     "status": "nachschub",
-     "titel": "【ポケモンカードゲーム】『30thセレブレーション』再販抽選販売のお知らせ / 小倉店の店舗ブログ"
-    },
-    {
-     "datum": "2026-09-29T06:35:02Z",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdHpzSGZjSTZ5UDJvd1FrY2NvZ3pyN1Bib2F0a2xNc2ZpOXhCOE9zaU5TRHFqUjBiU0ZMa1NpUHVWUU5DVjhDdElIaHV1M1B5RE5haGU1ZUJQa2h2RFZxQ0ZZQkNubGgyamI0cFVOTHJiTGZ2cGxxc1g3Y2tOalNrZTQxWFc?oc=5",
-     "quelle": "インサイド",
-     "status": "vorbestellbar",
-     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで追加抽選！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象"
-    },
-    {
-     "datum": "2026-09-29T06:35:02Z",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TUFUwOFBzc2d2MklQSzI0Y20waDdpc1k4LVUweFA1QXZ2M3k4aXIwbGdPa2x2TC10M04tcWVpaFlHLTVIS1ZFT2l1VnBTZTB3NUM1T1ZkeS1rdmhxUjJOanNQQVdodHJRVGJEOEZ5dnN6dzBTelpz?oc=5",
-     "quelle": "インサイド",
-     "status": "vorbestellbar",
-     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで追加抽選！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象 2枚目の写真・画像"
-    }
-   ],
-   "rating": {
-    "gruende": [
-     "Nachschub – kurze Gelegenheit zum Originalpreis",
-     "30. Jubiläum",
-     "1BOX-Only",
-     "Ziehungsverkauf"
-    ],
-    "sterne": 5,
-    "urteil": "Top-Chance"
-   },
-   "set": "30th Celebration",
-   "sprache": "jp",
-   "stage": "nachschub",
-   "typ": "display",
-   "variante": null,
-   "vorverkauf_ab": "2026-11-27"
   },
   {
    "aktualisiert": "2026-11-27T07:40:02Z",

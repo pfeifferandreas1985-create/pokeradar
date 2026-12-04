@@ -288,7 +288,7 @@
   "vorverkauf_ab": "2026-10-01"
  },
  "30th-celebration-display-jp-18er": {
-  "aktualisiert": "2026-11-27T08:55:59Z",
+  "aktualisiert": "2026-12-02T01:43:36Z",
   "erscheint_am": null,
   "erstmals": "2026-09-28T10:45:03Z",
   "gemeldet": [],
@@ -301,21 +301,28 @@
   "haendler": "ポケセンオンライン",
   "hype": 10,
   "key": "30th-celebration-display-jp-18er",
-  "kurz": "30. Jubiläum: Erweiterungspack via Ziehverkauf vorbestellbar",
+  "kurz": "MEGA-Box Jubiläum: Zusätzliche Ziehungen ab 12. Dez.",
   "liefertermin": null,
   "lieferwelle": null,
   "markt": {
-   "ch30": -34.5,
-   "ch7": -5.0,
+   "ch30": -33.3,
+   "ch7": -4.6,
    "hoch": 165.74,
    "id": 891464,
-   "low": 75.37,
+   "low": 75,
    "name": "30th Celebration JP Booster Box",
-   "trend": 107.09
+   "trend": 104.61
   },
   "name": "30th Celebration JP Booster Box",
   "preis_eur": 125.02,
   "quellen": [
+   {
+    "datum": "2026-12-02T01:43:36Z",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vdGxjdm4tdUdvWW5pVUhtS3dEa0ZhbV91d0FKaU50V1NYNU5iSUNDQjJvb05XOWNadmw2eERvYjlWYUpXMnFMZ3BwSVd5eUlkOG1tZ2trVjZVSnVPTHg4M2R2QWRFOWF1QS1aVWlwOWJXWkNxNVZxVlVKZ0REZ3c?oc=5",
+    "quelle": "Yahoo!ニュース",
+    "status": "vorbestellbar",
+    "titel": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで（リアルサウンド）"
+   },
    {
     "datum": "2026-11-27T08:55:59Z",
     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5STFKSWNJZ2wwOE1yblA5eVhmaXB2bXYwYi1BRVRnR3B0MFlBVnROclMyVklSdF9UQUtBNV9lTG1jTm1xVEpzakJrVUhyMlRRcGI1Z0hUN2dBNG51V1BVWQ?oc=5",
@@ -364,13 +371,6 @@
     "quelle": "インサイド",
     "status": "vorbestellbar",
     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで追加抽選！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象"
-   },
-   {
-    "datum": "2026-09-29T06:35:02Z",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TUFUwOFBzc2d2MklQSzI0Y20waDdpc1k4LVUweFA1QXZ2M3k4aXIwbGdPa2x2TC10M04tcWVpaFlHLTVIS1ZFT2l1VnBTZTB3NUM1T1ZkeS1rdmhxUjJOanNQQVdodHJRVGJEOEZ5dnN6dzBTelpz?oc=5",
-    "quelle": "インサイド",
-    "status": "vorbestellbar",
-    "titel": "『ポケカ』30周年記念商品がポケセンオンラインで追加抽選！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象 2枚目の写真・画像"
    }
   ],
   "rating": {
@@ -388,7 +388,7 @@
   "stage": "nachschub",
   "typ": "display",
   "variante": null,
-  "vorverkauf_ab": "2026-11-27"
+  "vorverkauf_ab": "2026-12-07"
  },
  "30th-celebration-etb-de-pokemon-center": {
   "aktualisiert": "2026-11-04T16:23:40Z",
@@ -873,15 +873,22 @@
    "Hype um Evolutions-Entwicklungen",
    "30. Jubiläum, exklusiv, limitiert"
   ],
-  "haendler": "Amazon",
+  "haendler": "Walmart",
   "hype": 10,
   "key": "30th-upc-upc-en",
-  "kurz": "Pokémon Center sendet Einladungen für 30. Jubiläum UPC – Vorbestellung möglich.",
+  "kurz": "UPC Jubiläumsset wieder verfügbar und günstiger",
   "liefertermin": null,
   "lieferwelle": null,
   "name": "30th UPC Ultra Premium Collection",
   "preis_eur": null,
   "quellen": [
+   {
+    "datum": "2026-12-03T11:21:36Z",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRW9NSldlLUZURURQTWgxcER3blVSOGVfMm1wLVNfNHBJZjRsaEo1eVRqaUlFSzlMVlpRVU5ycFdjNl9zVHNveFoyR1FOYi1HRG9xV1gtV0wxMHFCdzRmSVFvS28xVklrX0NNSkJyeGNTYmUwcUtpQVlxX3E5VDN2OUg5NHlNN0RxWWI0OHl3TlFKOUtF?oc=5",
+    "quelle": "Yahoo",
+    "status": "nachschub",
+    "titel": "The Pokémon TCG 30th Celebration Ultra Premium Collection is back in stock and under market price at Walmart — save over $100"
+   },
    {
     "datum": "2026-12-02T19:11:16Z",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNzZtRDdSUW9lTFdHZG9yVGVJTXR6OXphYW5zWlZIMlJPa2FnTjdYd0JLd28yVVRSdE9GV1FMVXM2UUdfQmdGWG9VZ0FnSW5lMHVTeWhKd2puWWJvQmF3d1RYdFNiYmIxZXY0YW1WTnF3V1RKRkUyRWhGS2FpOHVkQlJndm9VT01jMGYxbDlDTi1TemQ3ZDAwR0Utekdob1h5RE1MRmkzczhFTlhEVUZPUzFMelluX05KZ1BYbjBTME0waHVvcUE?oc=5",
@@ -930,13 +937,6 @@
     "quelle": "Mashable",
     "status": "nachschub",
     "titel": "Pokémon TCG 30th Celebration Ultra-Premium Collections restock retailers: Where to buy"
-   },
-   {
-    "datum": "2026-11-21T10:32:51Z",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMDNfamhvaGhDa2swSkU4RWJ6VWdYRnNfSWRWY0FRV1lxYlV6M0JpUEhBTkJJdTJkS0RKQl95aDNBd3B6S053VDVtS1BDekhDdkxHZEJQR3pDOFE3emhIejJlTENCY1U1VmRGOUNyZ2laNzFqcDJORU12SFVqZjNiUnN5VEl1YkFDZmtGaTdhTzYwUTM2?oc=5",
-    "quelle": "Yahoo",
-    "status": "nachschub",
-    "titel": "Pokémon TCG 30th Celebration Ultra-Premium Collections: Live restock updates at Amazon, Walmart, and Target (Nov. 21)"
    }
   ],
   "rating": {
