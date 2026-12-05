@@ -1611,6 +1611,170 @@
  ],
  "produkte": [
   {
+   "aktualisiert": "2026-12-04T23:15:00Z",
+   "erstmals": "2026-09-30T05:02:42Z",
+   "gruende": [
+    "30. Jubiläum",
+    "exklusiv",
+    "viel Nachfrage",
+    "Jubiläums-Set, 30 Jahre Pokémon"
+   ],
+   "hype": 10,
+   "key": "30th-celebration-etb-jp-pokemon-center",
+   "kurz": "30. Jubiläum-ETB via Draw, sehr begehrt",
+   "liefertermin": "2026-11-15",
+   "lieferwelle": 1,
+   "name": "Pokémon Center 30th Celebration",
+   "quellen": [
+    {
+     "datum": "2026-12-04T23:15:00Z",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNlZRUnZNdnRuS2JvckJuaFc2Y1JTUExFcU5lV0lENTJDb0tETmdqckM3ZUV4NXgtRUJiZjNrX1JFbXFkYXRzNk04dkE4bVZZbzBUY0lKYzhYa3M2TFl1Um9PRnVfZkQwMHFaVzNUN1BBVDNCQTg1andlUk1jUU4tLU1XdjdYMzDSAYcBQVVfeXFMTzZWUVJ2TXZ0bktib3JCbmhXNmNSU1BMRXFOZVdJRDUyQ29LRE5nanJDN2VFeDV4LUVCYmYza19SRW1xZGF0czZNOHZBOG1WWW8wVGNJSmM4WGtzNkxZdVJvT0Z1X2ZEMDBxWlczVDdQQVQzQkE4NWp3ZVJNY1FOLS1NV3Y3WDMw?oc=5",
+     "quelle": "ｄメニューニュース",
+     "status": "vorbestellbar",
+     "titel": "もう応募した？激レアな『ポケカ』30周年記念商品がポケセンオンラインで抽選販売"
+    },
+    {
+     "datum": "2026-11-14T13:05:37Z",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Y1BNa2hNSWxFV2JrY1hqWVE0WEFYZXphTFVIQXJSWjJvUjNvNV9xUWRsWFE5RklTY3BnWDJYaUVWaUhMdmI1ZnRfdWg?oc=5",
+     "quelle": "SNKRDUNK",
+     "status": "vorbestellbar",
+     "titel": "【ポケカ】30th CELEBRATION(30th セレブレーション)の予約・抽選情報まとめ【9/15更新】 | スニーカーダンク"
+    },
+    {
+     "datum": "2026-09-28T07:00:00Z",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhY28xVVJlcVRwa0E4WEN4SHJPamUwTkJBZ0pyTmgtZDBsa2FTX05hcUxheVZBeEEwcHV2OEo4RFFsNVczMzlGSGdaY3E?oc=5",
+     "quelle": "SNKRDUNK",
+     "status": "vorbestellbar",
+     "titel": "【ポケカ】御三家セットとは？買取・相場予想/予約抽選情報まとめ【30th CELEBRATION カードセット】"
+    },
+    {
+     "datum": "2026-09-30T05:02:42Z",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Y1BNa2hNSWxFV2JrY1hqWVE0WEFYZXphTFVIQXJSWjJvUjNvNV9xUWRsWFE5RklTY3BnWDJYaUVWaUhMdmI1ZnRfdWg?oc=5",
+     "quelle": "SNKRDUNK",
+     "status": "vorbestellbar",
+     "titel": "【ポケカ】30th CELEBRATION(30th セレブレーション)の予約・抽選情報まとめ【9/15更新】 | スニーカーダンク"
+    }
+   ],
+   "rating": {
+    "gruende": [
+     "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg",
+     "30. Jubiläum",
+     "exklusiv",
+     "viel Nachfrage"
+    ],
+    "sterne": 5,
+    "urteil": "Top-Chance"
+   },
+   "set": "30th CELEBRATION",
+   "sprache": "jp",
+   "stage": "vorbestellbar",
+   "typ": "etb",
+   "variante": "pokemon-center",
+   "vorverkauf_ab": "2026-12-04"
+  },
+  {
+   "aktualisiert": "2026-12-04T12:30:03Z",
+   "erscheint_am": null,
+   "erstmals": "2026-09-28T10:45:03Z",
+   "gruende": [
+    "30. Jubiläum",
+    "1BOX-Only",
+    "Ziehungsverkauf",
+    "limitiert"
+   ],
+   "haendler": "ポケセンオンライン",
+   "hype": 10,
+   "key": "30th-celebration-display-jp-18er",
+   "kurz": "Seltene 30. Jubiläums-Booster-Boxen im Draw-Verkauf",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "markt": {
+    "ch30": -33.3,
+    "ch7": -4.6,
+    "hoch": 165.74,
+    "id": 891464,
+    "low": 75,
+    "name": "30th Celebration JP Booster Box",
+    "trend": 104.61
+   },
+   "name": "30th Celebration JP Booster Box",
+   "preis_eur": 125.02,
+   "quellen": [
+    {
+     "datum": "2026-12-04T12:30:03Z",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SdnRrRUpieGM4QjZ3cVJuaDdVY1ZRcWM0SlJiY0lQakRWa2h1VmRxM3BWZVNaMU5ZUFljT3M0WUw1eVdoN1hlOHRBQW9YUkFGcG5sMXpQUHh4SXJCSkx0QjZFVUd3SmNxdWF2cmplbFdYckRKNGQzY1VJbWlZU0U?oc=5",
+     "quelle": "Yahoo!ニュース",
+     "status": "vorbestellbar",
+     "titel": "激レアな『ポケカ』30周年記念パックや「ストームエメラルダ」などを収録！エディオンで「福袋セット」2種が抽選販売中（インサイド）"
+    },
+    {
+     "datum": "2026-12-02T01:43:36Z",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vdGxjdm4tdUdvWW5pVUhtS3dEa0ZhbV91d0FKaU50V1NYNU5iSUNDQjJvb05XOWNadmw2eERvYjlWYUpXMnFMZ3BwSVd5eUlkOG1tZ2trVjZVSnVPTHg4M2R2QWRFOWF1QS1aVWlwOWJXWkNxNVZxVlVKZ0REZ3c?oc=5",
+     "quelle": "Yahoo!ニュース",
+     "status": "vorbestellbar",
+     "titel": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで（リアルサウンド）"
+    },
+    {
+     "datum": "2026-11-27T08:55:59Z",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5STFKSWNJZ2wwOE1yblA5eVhmaXB2bXYwYi1BRVRnR3B0MFlBVnROclMyVklSdF9UQUtBNV9lTG1jTm1xVEpzakJrVUhyMlRRcGI1Z0hUN2dBNG51V1BVWQ?oc=5",
+     "quelle": "Excite エキサイト",
+     "status": "vorbestellbar",
+     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで抽選販売！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象"
+    },
+    {
+     "datum": "2026-11-27T07:40:02Z",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRUE8xbHFSYVFfQlFJcE4yblBSWjF4TnFhUkFueEEzSk40WnkydjV2OUI3NXFnUjRwZTJnUllqUzBtRFVtemNHZjBST3F3dTdOazE2aWJFREkzTEpUbVFTNjBKakVhZlo3bkk4RnQwR2Q0aEc4UWxSNG90bEl6MGs?oc=5",
+     "quelle": "Yahoo!ニュース",
+     "status": "vorbestellbar",
+     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで抽選販売！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象（インサイド）"
+    },
+    {
+     "datum": "2026-11-14T09:35:35Z",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hMW53cGE2X2J5UDNaLWRXTkIwaGV0UzZNaC1wYUVSZVNtTWZqenpFMWUyYUpuZDZsZFlkXzFNOXpnMnd3VXB2RElJQU0?oc=5",
+     "quelle": "SNKRDUNK",
+     "status": "vorbestellbar",
+     "titel": "【ポケカ】30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキーの収録カード・再販抽選情報まとめ"
+    },
+    {
+     "datum": "2026-11-13T00:00:00Z",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJWlBMVG1adlVTWk5KY3plaTdKeWI1aXhLbC0xajgzbldxZi1fQjVHaExUWkE3RlNUNDdzOEkzWV9POWd6aUo0elA2dXVFRjdxYVJjMkR1bw?oc=5",
+     "quelle": "ファミ通",
+     "status": "vorbestellbar",
+     "titel": "【ポケカ】楽天で抽選販売。ハドウシーカーやスペシャルデッキセットMEGA、30周年パックなど。応募期間は11月18日まで"
+    },
+    {
+     "datum": "2026-10-28T04:16:17Z",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zOVJSUFIxQU9vdm1QMUw3czM0VFR2akRvSzZrRVM1dHd3MFZsaWdqcUFDVXlyRzkwanB4MmIwSjlDdjBYRmxBQTkyUWxhR2NER1paUjZDbUNMbGs?oc=5",
+     "quelle": "朝日新聞",
+     "status": "vorbestellbar",
+     "titel": "【速報】ポケカ30周年ボックス発売開始！買取価格は発売初日で最高2.2万円！トレゲトが情報を公開"
+    },
+    {
+     "datum": "2026-10-05T19:19:36Z",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wZVNnNndBaHItdk1qSjRzUEpWSGlYU2RqU3ZBWFFMY0duRHFDWFZwbTVtR3RlQnVyOVlaUDRJTmlYbWFTdUZCclF3?oc=5",
+     "quelle": "カードラボ",
+     "status": "nachschub",
+     "titel": "【ポケモンカードゲーム】『30thセレブレーション』再販抽選販売のお知らせ / 小倉店の店舗ブログ"
+    }
+   ],
+   "rating": {
+    "gruende": [
+     "Nachschub – kurze Gelegenheit zum Originalpreis",
+     "30. Jubiläum",
+     "1BOX-Only",
+     "Ziehungsverkauf"
+    ],
+    "sterne": 5,
+    "urteil": "Top-Chance"
+   },
+   "set": "30th Celebration",
+   "sprache": "jp",
+   "stage": "nachschub",
+   "typ": "display",
+   "variante": null,
+   "vorverkauf_ab": "2026-12-04"
+  },
+  {
    "aktualisiert": "2026-12-04T08:23:56Z",
    "erstmals": "2026-12-04T08:23:56Z",
    "gruende": [
@@ -1787,108 +1951,6 @@
    "typ": "upc",
    "variante": null,
    "vorverkauf_ab": "2026-11-05"
-  },
-  {
-   "aktualisiert": "2026-12-02T01:43:36Z",
-   "erscheint_am": null,
-   "erstmals": "2026-09-28T10:45:03Z",
-   "gruende": [
-    "30. Jubiläum",
-    "1BOX-Only",
-    "Ziehungsverkauf",
-    "limitiert"
-   ],
-   "haendler": "ポケセンオンライン",
-   "hype": 10,
-   "key": "30th-celebration-display-jp-18er",
-   "kurz": "MEGA-Box Jubiläum: Zusätzliche Ziehungen ab 12. Dez.",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "markt": {
-    "ch30": -33.3,
-    "ch7": -4.6,
-    "hoch": 165.74,
-    "id": 891464,
-    "low": 75,
-    "name": "30th Celebration JP Booster Box",
-    "trend": 104.61
-   },
-   "name": "30th Celebration JP Booster Box",
-   "preis_eur": 125.02,
-   "quellen": [
-    {
-     "datum": "2026-12-02T01:43:36Z",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vdGxjdm4tdUdvWW5pVUhtS3dEa0ZhbV91d0FKaU50V1NYNU5iSUNDQjJvb05XOWNadmw2eERvYjlWYUpXMnFMZ3BwSVd5eUlkOG1tZ2trVjZVSnVPTHg4M2R2QWRFOWF1QS1aVWlwOWJXWkNxNVZxVlVKZ0REZ3c?oc=5",
-     "quelle": "Yahoo!ニュース",
-     "status": "vorbestellbar",
-     "titel": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで（リアルサウンド）"
-    },
-    {
-     "datum": "2026-11-27T08:55:59Z",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5STFKSWNJZ2wwOE1yblA5eVhmaXB2bXYwYi1BRVRnR3B0MFlBVnROclMyVklSdF9UQUtBNV9lTG1jTm1xVEpzakJrVUhyMlRRcGI1Z0hUN2dBNG51V1BVWQ?oc=5",
-     "quelle": "Excite エキサイト",
-     "status": "vorbestellbar",
-     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで抽選販売！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象"
-    },
-    {
-     "datum": "2026-11-27T07:40:02Z",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRUE8xbHFSYVFfQlFJcE4yblBSWjF4TnFhUkFueEEzSk40WnkydjV2OUI3NXFnUjRwZTJnUllqUzBtRFVtemNHZjBST3F3dTdOazE2aWJFREkzTEpUbVFTNjBKakVhZlo3bkk4RnQwR2Q0aEc4UWxSNG90bEl6MGs?oc=5",
-     "quelle": "Yahoo!ニュース",
-     "status": "vorbestellbar",
-     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで抽選販売！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象（インサイド）"
-    },
-    {
-     "datum": "2026-11-14T09:35:35Z",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hMW53cGE2X2J5UDNaLWRXTkIwaGV0UzZNaC1wYUVSZVNtTWZqenpFMWUyYUpuZDZsZFlkXzFNOXpnMnd3VXB2RElJQU0?oc=5",
-     "quelle": "SNKRDUNK",
-     "status": "vorbestellbar",
-     "titel": "【ポケカ】30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキーの収録カード・再販抽選情報まとめ"
-    },
-    {
-     "datum": "2026-11-13T00:00:00Z",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJWlBMVG1adlVTWk5KY3plaTdKeWI1aXhLbC0xajgzbldxZi1fQjVHaExUWkE3RlNUNDdzOEkzWV9POWd6aUo0elA2dXVFRjdxYVJjMkR1bw?oc=5",
-     "quelle": "ファミ通",
-     "status": "vorbestellbar",
-     "titel": "【ポケカ】楽天で抽選販売。ハドウシーカーやスペシャルデッキセットMEGA、30周年パックなど。応募期間は11月18日まで"
-    },
-    {
-     "datum": "2026-10-28T04:16:17Z",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zOVJSUFIxQU9vdm1QMUw3czM0VFR2akRvSzZrRVM1dHd3MFZsaWdqcUFDVXlyRzkwanB4MmIwSjlDdjBYRmxBQTkyUWxhR2NER1paUjZDbUNMbGs?oc=5",
-     "quelle": "朝日新聞",
-     "status": "vorbestellbar",
-     "titel": "【速報】ポケカ30周年ボックス発売開始！買取価格は発売初日で最高2.2万円！トレゲトが情報を公開"
-    },
-    {
-     "datum": "2026-10-05T19:19:36Z",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wZVNnNndBaHItdk1qSjRzUEpWSGlYU2RqU3ZBWFFMY0duRHFDWFZwbTVtR3RlQnVyOVlaUDRJTmlYbWFTdUZCclF3?oc=5",
-     "quelle": "カードラボ",
-     "status": "nachschub",
-     "titel": "【ポケモンカードゲーム】『30thセレブレーション』再販抽選販売のお知らせ / 小倉店の店舗ブログ"
-    },
-    {
-     "datum": "2026-09-29T06:35:02Z",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdHpzSGZjSTZ5UDJvd1FrY2NvZ3pyN1Bib2F0a2xNc2ZpOXhCOE9zaU5TRHFqUjBiU0ZMa1NpUHVWUU5DVjhDdElIaHV1M1B5RE5haGU1ZUJQa2h2RFZxQ0ZZQkNubGgyamI0cFVOTHJiTGZ2cGxxc1g3Y2tOalNrZTQxWFc?oc=5",
-     "quelle": "インサイド",
-     "status": "vorbestellbar",
-     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで追加抽選！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象"
-    }
-   ],
-   "rating": {
-    "gruende": [
-     "Nachschub – kurze Gelegenheit zum Originalpreis",
-     "30. Jubiläum",
-     "1BOX-Only",
-     "Ziehungsverkauf"
-    ],
-    "sterne": 5,
-    "urteil": "Top-Chance"
-   },
-   "set": "30th Celebration",
-   "sprache": "jp",
-   "stage": "nachschub",
-   "typ": "display",
-   "variante": null,
-   "vorverkauf_ab": "2026-12-07"
   },
   {
    "aktualisiert": "2026-11-29T10:18:00Z",
@@ -2398,61 +2460,6 @@
    "typ": "etb",
    "variante": "pokemon-center",
    "vorverkauf_ab": "2027-01-20"
-  },
-  {
-   "aktualisiert": "2026-11-14T13:05:37Z",
-   "erstmals": "2026-09-30T05:02:42Z",
-   "gruende": [
-    "30. Jubiläum",
-    "exklusiv",
-    "viel Nachfrage",
-    "Jubiläums-Set, 30 Jahre Pokémon"
-   ],
-   "hype": 10,
-   "key": "30th-celebration-etb-jp-pokemon-center",
-   "kurz": "30. Jubiläum-ETB in Japan vorbestellbar – begehrt und knapp.",
-   "liefertermin": "2026-11-15",
-   "lieferwelle": 1,
-   "name": "Pokémon Center 30th Celebration",
-   "quellen": [
-    {
-     "datum": "2026-11-14T13:05:37Z",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Y1BNa2hNSWxFV2JrY1hqWVE0WEFYZXphTFVIQXJSWjJvUjNvNV9xUWRsWFE5RklTY3BnWDJYaUVWaUhMdmI1ZnRfdWg?oc=5",
-     "quelle": "SNKRDUNK",
-     "status": "vorbestellbar",
-     "titel": "【ポケカ】30th CELEBRATION(30th セレブレーション)の予約・抽選情報まとめ【9/15更新】 | スニーカーダンク"
-    },
-    {
-     "datum": "2026-09-28T07:00:00Z",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBhY28xVVJlcVRwa0E4WEN4SHJPamUwTkJBZ0pyTmgtZDBsa2FTX05hcUxheVZBeEEwcHV2OEo4RFFsNVczMzlGSGdaY3E?oc=5",
-     "quelle": "SNKRDUNK",
-     "status": "vorbestellbar",
-     "titel": "【ポケカ】御三家セットとは？買取・相場予想/予約抽選情報まとめ【30th CELEBRATION カードセット】"
-    },
-    {
-     "datum": "2026-09-30T05:02:42Z",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Y1BNa2hNSWxFV2JrY1hqWVE0WEFYZXphTFVIQXJSWjJvUjNvNV9xUWRsWFE5RklTY3BnWDJYaUVWaUhMdmI1ZnRfdWg?oc=5",
-     "quelle": "SNKRDUNK",
-     "status": "vorbestellbar",
-     "titel": "【ポケカ】30th CELEBRATION(30th セレブレーション)の予約・抽選情報まとめ【9/15更新】 | スニーカーダンク"
-    }
-   ],
-   "rating": {
-    "gruende": [
-     "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg",
-     "30. Jubiläum",
-     "exklusiv",
-     "viel Nachfrage"
-    ],
-    "sterne": 5,
-    "urteil": "Top-Chance"
-   },
-   "set": "30th CELEBRATION",
-   "sprache": "jp",
-   "stage": "vorbestellbar",
-   "typ": "etb",
-   "variante": "pokemon-center",
-   "vorverkauf_ab": "2026-09-15"
   },
   {
    "aktualisiert": "2026-11-13T17:06:58Z",
