@@ -1,6 +1,45 @@
 {
  "deals": [
   {
+   "datum": "2026-11-29T11:28:27Z",
+   "fake_risiko": false,
+   "haendler": "Walmart",
+   "hype": 7,
+   "id": "1d6051e008872eca",
+   "kurz": "Destined Rivals ETB bei Walmart um $50 günstiger, Markt sinkt",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmxJYlFMRUExYTlFczN6aDNhcHpCYnptU1JqX2NIMGJsejliSGJZMDRYUmx3SW9mVHFsM2paS0JlQ3NNT3hFa2NvUUd0YWJEUjN1YldUWHJyZUlTb0J0NTd2dnBZV3dzY3MwTjlCSmNmQ2xZM0tNSFZ2Z0hCWE9nQWJ4aHlwRVFqdVE2Qw?oc=5",
+   "markt": {
+    "ch30": -7.3,
+    "ch7": -2.2,
+    "hoch": 127.98,
+    "id": 818585,
+    "low": 95,
+    "name": "Destined Rivals Elite Trainer Box",
+    "trend": 106.83
+   },
+   "preis": 45.0,
+   "preis_eur": 41.56,
+   "produkt": "Destined Rivals Elite Trainer Box",
+   "pruefen": null,
+   "quelle": "Yahoo",
+   "rabatt": 61.1,
+   "rating": {
+    "gruende": [
+     "61 % unter Cardmarket-Trend (41,56 € statt 106,83 €)",
+     "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
+    ],
+    "sterne": 4,
+    "urteil": "Lohnt sich"
+   },
+   "sprache": "en",
+   "status": "angebot",
+   "titel": "The Pokémon TCG Destined Rivals ETB is $50 off at Walmart this Black Friday — now well under market price",
+   "typ": "etb",
+   "waehrung": "USD"
+  },
+  {
    "datum": "2026-12-02T18:54:23Z",
    "fake_risiko": false,
    "haendler": "Amazon",
@@ -1365,6 +1404,26 @@
  },
  "marktnews": [
   {
+   "datum": "2026-12-04T17:57:06Z",
+   "id": "4b32850f22f91766",
+   "kurz": "Top-Trainer-Box auf Markt versteigert, knapp und teuer",
+   "link": "https://www.mydealz.de/deals/marktkauf-wolfsburg-pokemon-top-trainer-box-mega-entwicklung-delta-herrschaft-2889253",
+   "markt": {
+    "ch30": -29.8,
+    "ch7": 1.7,
+    "hoch": 102.27,
+    "id": 903955,
+    "low": 49.89,
+    "name": "Delta Reign Elite Trainer Box",
+    "trend": 63.41
+   },
+   "quelle": "mydealz",
+   "sprache": "de",
+   "titel": "Marktkauf Wolfsburg Pokemon Top Trainer Box Mega Entwicklung Delta Herrschaft",
+   "trend": "steigt",
+   "typ": "etb"
+  },
+  {
    "datum": "2026-12-04T14:21:00Z",
    "id": "ca759e1361e1963f",
    "kurz": "30-Jahre-Ultra-Premium-Set: Marktpreis steigt, knapp",
@@ -1551,6 +1610,91 @@
   }
  ],
  "produkte": [
+  {
+   "aktualisiert": "2026-12-04T08:23:56Z",
+   "erstmals": "2026-12-04T08:23:56Z",
+   "gruende": [
+    "Jubiläums-Set",
+    "Pokémon-Center-Exklusiv",
+    "Limitierte Auflage"
+   ],
+   "hype": 8,
+   "key": "heat-wind-arena-etb-jp-pokemon-center",
+   "kurz": "Pokémon-Center-Box für Heat Wind Arena ab 17. März vorbestellbar",
+   "name": "Heat Wind Arena Elite Trainer Box",
+   "quellen": [
+    {
+     "datum": "2026-12-04T08:23:56Z",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rTFJxbzM5bkJGWnpWU1htcTlZQldDSGJWR1Y4bXFZWkJhSHUxX2xtMVQzTURaUlJEVmpVelRmMDNXWUppMlJxU0E5eEI?oc=5",
+     "quelle": "SNKRDUNK",
+     "status": "vorbestellbar",
+     "titel": "【ポケカ】熱風のアリーナの予約・抽選情報まとめ【3月17日更新】"
+    }
+   ],
+   "rating": {
+    "gruende": [
+     "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg",
+     "Jubiläums-Set",
+     "Pokémon-Center-Exklusiv",
+     "Limitierte Auflage"
+    ],
+    "sterne": 4,
+    "urteil": "Lohnt sich"
+   },
+   "set": "Heat Wind Arena",
+   "sprache": "jp",
+   "stage": "vorbestellbar",
+   "typ": "etb",
+   "variante": "pokemon-center",
+   "vorverkauf_ab": "2027-03-17"
+  },
+  {
+   "aktualisiert": "2026-12-03T21:50:49Z",
+   "erstmals": "2026-12-03T21:50:49Z",
+   "gruende": [
+    "Festtags-Box",
+    "Geschäftslauf",
+    "Vorbestellwelle"
+   ],
+   "haendler": "TCGplayer",
+   "hype": 6,
+   "key": "evolutions-display-en-18er",
+   "kurz": "Valentine’s Day Booster-Box vorbestellbar, Nachfrage steigt",
+   "markt": {
+    "ch30": 0.0,
+    "ch7": 0.0,
+    "hoch": 350,
+    "id": 562368,
+    "low": 2250,
+    "name": "Evolutions Booster Box (18 Boosters)",
+    "trend": 350
+   },
+   "name": "Evolutions Booster Box (18 Boosters)",
+   "quellen": [
+    {
+     "datum": "2026-12-03T21:50:49Z",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQVQ1bTk0Y0U3R3FwQ3puaWljdHZQel8xbHNfX1NfUFM1WkVBdjh2QVNXc3R2d2g4RGZiU3FVVFp4RTVTYmtYdkZtNUNpODlHTEFBcUtpclk0ck9ub3RpVU5UMEJLSXVMQV8yd1NJajJzVXhzVV9KNHhMb3Fic0J3cFo2ZjNWSGlzNkw5V2hld0NsTjBqSW5mX2dWMTJ2dw?oc=5",
+     "quelle": "Joseph Writer Anderson",
+     "status": "vorbestellbar",
+     "titel": "Valentine’s Day Pokémon TCG Box Preorders Up on TCGplayer"
+    }
+   ],
+   "rating": {
+    "gruende": [
+     "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg",
+     "Festtags-Box",
+     "Geschäftslauf",
+     "Vorbestellwelle"
+    ],
+    "sterne": 3,
+    "urteil": "Interessant"
+   },
+   "set": "Evolutions",
+   "sprache": "en",
+   "stage": "vorbestellbar",
+   "typ": "display",
+   "variante": "18er"
+  },
   {
    "aktualisiert": "2026-12-03T11:29:11Z",
    "erscheint_am": "2026-11-30",

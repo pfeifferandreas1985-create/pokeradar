@@ -1,5 +1,25 @@
 [
  {
+  "datum": "2026-12-04T17:57:06Z",
+  "id": "4b32850f22f91766",
+  "kurz": "Top-Trainer-Box auf Markt versteigert, knapp und teuer",
+  "link": "https://www.mydealz.de/deals/marktkauf-wolfsburg-pokemon-top-trainer-box-mega-entwicklung-delta-herrschaft-2889253",
+  "markt": {
+   "ch30": -29.8,
+   "ch7": 1.7,
+   "hoch": 102.27,
+   "id": 903955,
+   "low": 49.89,
+   "name": "Delta Reign Elite Trainer Box",
+   "trend": 63.41
+  },
+  "quelle": "mydealz",
+  "sprache": "de",
+  "titel": "Marktkauf Wolfsburg Pokemon Top Trainer Box Mega Entwicklung Delta Herrschaft",
+  "trend": "steigt",
+  "typ": "etb"
+ },
+ {
   "datum": "2026-12-04T14:21:00Z",
   "id": "ca759e1361e1963f",
   "kurz": "30-Jahre-Ultra-Premium-Set: Marktpreis steigt, knapp",

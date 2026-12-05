@@ -1768,6 +1768,56 @@
   "variante": null,
   "vorverkauf_ab": "2026-11-27"
  },
+ "evolutions-display-en-18er": {
+  "aktualisiert": "2026-12-03T21:50:49Z",
+  "erstmals": "2026-12-03T21:50:49Z",
+  "gemeldet": [
+   "vorbestellbar"
+  ],
+  "gruende": [
+   "Festtags-Box",
+   "Geschäftslauf",
+   "Vorbestellwelle"
+  ],
+  "haendler": "TCGplayer",
+  "hype": 6,
+  "key": "evolutions-display-en-18er",
+  "kurz": "Valentine’s Day Booster-Box vorbestellbar, Nachfrage steigt",
+  "markt": {
+   "ch30": 0.0,
+   "ch7": 0.0,
+   "hoch": 350,
+   "id": 562368,
+   "low": 2250,
+   "name": "Evolutions Booster Box (18 Boosters)",
+   "trend": 350
+  },
+  "name": "Evolutions Booster Box (18 Boosters)",
+  "quellen": [
+   {
+    "datum": "2026-12-03T21:50:49Z",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQVQ1bTk0Y0U3R3FwQ3puaWljdHZQel8xbHNfX1NfUFM1WkVBdjh2QVNXc3R2d2g4RGZiU3FVVFp4RTVTYmtYdkZtNUNpODlHTEFBcUtpclk0ck9ub3RpVU5UMEJLSXVMQV8yd1NJajJzVXhzVV9KNHhMb3Fic0J3cFo2ZjNWSGlzNkw5V2hld0NsTjBqSW5mX2dWMTJ2dw?oc=5",
+    "quelle": "Joseph Writer Anderson",
+    "status": "vorbestellbar",
+    "titel": "Valentine’s Day Pokémon TCG Box Preorders Up on TCGplayer"
+   }
+  ],
+  "rating": {
+   "gruende": [
+    "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg",
+    "Festtags-Box",
+    "Geschäftslauf",
+    "Vorbestellwelle"
+   ],
+   "sterne": 3,
+   "urteil": "Interessant"
+  },
+  "set": "Evolutions",
+  "sprache": "en",
+  "stage": "vorbestellbar",
+  "typ": "display",
+  "variante": "18er"
+ },
  "expansion-pack-display-jp": {
   "aktualisiert": "2026-11-17T22:00:52Z",
   "erscheint_am": "2026-11-27",
@@ -1932,6 +1982,45 @@
   "stage": "angekuendigt",
   "typ": "etb",
   "variante": "pokemon-center"
+ },
+ "heat-wind-arena-etb-jp-pokemon-center": {
+  "aktualisiert": "2026-12-04T08:23:56Z",
+  "erstmals": "2026-12-04T08:23:56Z",
+  "gemeldet": [],
+  "gruende": [
+   "Jubiläums-Set",
+   "Pokémon-Center-Exklusiv",
+   "Limitierte Auflage"
+  ],
+  "hype": 8,
+  "key": "heat-wind-arena-etb-jp-pokemon-center",
+  "kurz": "Pokémon-Center-Box für Heat Wind Arena ab 17. März vorbestellbar",
+  "name": "Heat Wind Arena Elite Trainer Box",
+  "quellen": [
+   {
+    "datum": "2026-12-04T08:23:56Z",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rTFJxbzM5bkJGWnpWU1htcTlZQldDSGJWR1Y4bXFZWkJhSHUxX2xtMVQzTURaUlJEVmpVelRmMDNXWUppMlJxU0E5eEI?oc=5",
+    "quelle": "SNKRDUNK",
+    "status": "vorbestellbar",
+    "titel": "【ポケカ】熱風のアリーナの予約・抽選情報まとめ【3月17日更新】"
+   }
+  ],
+  "rating": {
+   "gruende": [
+    "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg",
+    "Jubiläums-Set",
+    "Pokémon-Center-Exklusiv",
+    "Limitierte Auflage"
+   ],
+   "sterne": 4,
+   "urteil": "Lohnt sich"
+  },
+  "set": "Heat Wind Arena",
+  "sprache": "jp",
+  "stage": "vorbestellbar",
+  "typ": "etb",
+  "variante": "pokemon-center",
+  "vorverkauf_ab": "2027-03-17"
  },
  "hya-class-pack-mega-display-jp": {
   "aktualisiert": "2026-09-30T05:06:01Z",

@@ -1,5 +1,44 @@
 [
  {
+  "datum": "2026-11-29T11:28:27Z",
+  "fake_risiko": false,
+  "haendler": "Walmart",
+  "hype": 7,
+  "id": "1d6051e008872eca",
+  "kurz": "Destined Rivals ETB bei Walmart um $50 günstiger, Markt sinkt",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmxJYlFMRUExYTlFczN6aDNhcHpCYnptU1JqX2NIMGJsejliSGJZMDRYUmx3SW9mVHFsM2paS0JlQ3NNT3hFa2NvUUd0YWJEUjN1YldUWHJyZUlTb0J0NTd2dnBZV3dzY3MwTjlCSmNmQ2xZM0tNSFZ2Z0hCWE9nQWJ4aHlwRVFqdVE2Qw?oc=5",
+  "markt": {
+   "ch30": -7.3,
+   "ch7": -2.2,
+   "hoch": 127.98,
+   "id": 818585,
+   "low": 95,
+   "name": "Destined Rivals Elite Trainer Box",
+   "trend": 106.83
+  },
+  "preis": 45.0,
+  "preis_eur": 41.56,
+  "produkt": "Destined Rivals Elite Trainer Box",
+  "pruefen": null,
+  "quelle": "Yahoo",
+  "rabatt": 61.1,
+  "rating": {
+   "gruende": [
+    "61 % unter Cardmarket-Trend (41,56 € statt 106,83 €)",
+    "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
+   ],
+   "sterne": 4,
+   "urteil": "Lohnt sich"
+  },
+  "sprache": "en",
+  "status": "angebot",
+  "titel": "The Pokémon TCG Destined Rivals ETB is $50 off at Walmart this Black Friday — now well under market price",
+  "typ": "etb",
+  "waehrung": "USD"
+ },
+ {
   "datum": "2026-12-02T18:54:23Z",
   "fake_risiko": false,
   "haendler": "Amazon",
