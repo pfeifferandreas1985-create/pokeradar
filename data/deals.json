@@ -1,5 +1,76 @@
 [
  {
+  "datum": "2026-12-05T16:35:04Z",
+  "fake_risiko": true,
+  "haendler": null,
+  "hype": 9,
+  "id": "de6e06f121becedf",
+  "kurz": "Elite Trainer Box mit Wobbuffet-Promo und 30. Jubiläum-Features, sehr begehrt.",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://www.hotukdeals.com/deals/pokemon-scarlet-violet-destined-rivals-elite-trainer-box-5056984",
+  "markt": {
+   "ch30": -8.5,
+   "ch7": 0.0,
+   "hoch": 617.92,
+   "id": 818586,
+   "low": 424.75,
+   "name": "Destined Rivals Pokémon Center Elite Trainer Box",
+   "trend": 538.56
+  },
+  "preis": 49.95,
+  "preis_eur": 59.88,
+  "produkt": "Destined Rivals Pokémon Center Elite Trainer Box",
+  "pruefen": "Unbekannter Shop – Fake-Shop-Risiko: Impressum, Bewertungen und Zahlart prüfen",
+  "quelle": "hotukdeals",
+  "rabatt": 88.9,
+  "rating": {
+   "gruende": [
+    "89 % unter Cardmarket-Trend (59,88 € statt 538,56 €)",
+    "Begehrtes Produkt (Hype 9/10)",
+    "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
+   ],
+   "sterne": 4,
+   "urteil": "Lohnt sich"
+  },
+  "sprache": "en",
+  "status": "angebot",
+  "titel": "Pokemon: Scarlet & Violet - Destined Rivals - Elite Trainer Box",
+  "typ": "etb",
+  "waehrung": "GBP"
+ },
+ {
+  "datum": "2026-12-05T16:35:39Z",
+  "fake_risiko": false,
+  "haendler": null,
+  "hype": 7,
+  "id": "0551f12c3821b8ad",
+  "kurz": "30. Jubiläum-Booster-Pack für 29,95 GBP, begehrt aufgrund des Jubiläums.",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://www.hotukdeals.com/deals/pokemon-tcg-30th-anniversary-special-booster-pack-6-pack-5056985",
+  "markt": null,
+  "preis": 29.95,
+  "preis_eur": 35.91,
+  "produkt": "30th Anniversary Booster Pack (6-Pack)",
+  "pruefen": null,
+  "quelle": "hotukdeals",
+  "rabatt": null,
+  "rating": {
+   "gruende": [
+    "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen",
+    "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
+   ],
+   "sterne": 1,
+   "urteil": "Eher nicht"
+  },
+  "sprache": "en",
+  "status": "angebot",
+  "titel": "POKÉMON TCG 30TH ANNIVERSARY SPECIAL BOOSTER PACK (6-PACK)",
+  "typ": "display",
+  "waehrung": "GBP"
+ },
+ {
   "datum": "2026-11-29T11:28:27Z",
   "fake_risiko": false,
   "haendler": "Walmart",
