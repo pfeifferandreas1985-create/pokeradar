@@ -1,5 +1,43 @@
 [
  {
+  "datum": "2026-12-05T20:48:31Z",
+  "fake_risiko": false,
+  "haendler": "mydealz",
+  "hype": 6,
+  "id": "88c7d2f6deba3c68",
+  "kurz": "36er-Display für Dunkelnacht wieder im Angebot zu 165,99€",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://www.mydealz.de/deals/pokemon-center-pokemon-sammelkartenspiel-boosterbundle-mega-entwicklung-dunkelnacht-6-boosterpacks-o-display-16599-vsk-2857190",
+  "markt": {
+   "ch30": -6.3,
+   "ch7": -2.0,
+   "hoch": 184.63,
+   "id": 885545,
+   "low": 139.99,
+   "name": "Pitch Black Booster Box",
+   "trend": 163.3
+  },
+  "preis": 165.99,
+  "preis_eur": 165.99,
+  "produkt": "Pitch Black Booster Box",
+  "pruefen": null,
+  "quelle": "mydealz",
+  "rabatt": -1.6,
+  "rating": {
+   "gruende": [
+    "Kein Vorteil: 165,99 € liegt über dem Cardmarket-Trend (163,30 €)"
+   ],
+   "sterne": 1,
+   "urteil": "Eher nicht"
+  },
+  "sprache": "de",
+  "status": "angebot",
+  "titel": "Pokemon Center: Pokémon-Sammelkartenspiel: Boosterbundle Mega-Entwicklung – Dunkelnacht (6 Boosterpacks) o. Display 165,99 +VSK",
+  "typ": "display",
+  "waehrung": "EUR"
+ },
+ {
   "datum": "2026-12-05T16:35:04Z",
   "fake_risiko": true,
   "haendler": null,

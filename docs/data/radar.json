@@ -1,6 +1,44 @@
 {
  "deals": [
   {
+   "datum": "2026-12-05T20:48:31Z",
+   "fake_risiko": false,
+   "haendler": "mydealz",
+   "hype": 6,
+   "id": "88c7d2f6deba3c68",
+   "kurz": "36er-Display für Dunkelnacht wieder im Angebot zu 165,99€",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "link": "https://www.mydealz.de/deals/pokemon-center-pokemon-sammelkartenspiel-boosterbundle-mega-entwicklung-dunkelnacht-6-boosterpacks-o-display-16599-vsk-2857190",
+   "markt": {
+    "ch30": -6.3,
+    "ch7": -2.0,
+    "hoch": 184.63,
+    "id": 885545,
+    "low": 139.99,
+    "name": "Pitch Black Booster Box",
+    "trend": 163.3
+   },
+   "preis": 165.99,
+   "preis_eur": 165.99,
+   "produkt": "Pitch Black Booster Box",
+   "pruefen": null,
+   "quelle": "mydealz",
+   "rabatt": -1.6,
+   "rating": {
+    "gruende": [
+     "Kein Vorteil: 165,99 € liegt über dem Cardmarket-Trend (163,30 €)"
+    ],
+    "sterne": 1,
+    "urteil": "Eher nicht"
+   },
+   "sprache": "de",
+   "status": "angebot",
+   "titel": "Pokemon Center: Pokémon-Sammelkartenspiel: Boosterbundle Mega-Entwicklung – Dunkelnacht (6 Boosterpacks) o. Display 165,99 +VSK",
+   "typ": "display",
+   "waehrung": "EUR"
+  },
+  {
    "datum": "2026-12-05T16:35:04Z",
    "fake_risiko": true,
    "haendler": null,
@@ -1682,7 +1720,7 @@
  ],
  "produkte": [
   {
-   "aktualisiert": "2026-12-04T23:15:00Z",
+   "aktualisiert": "2026-12-04T23:15:03Z",
    "erstmals": "2026-09-30T05:02:42Z",
    "gruende": [
     "30. Jubiläum",
@@ -1692,11 +1730,18 @@
    ],
    "hype": 10,
    "key": "30th-celebration-etb-jp-pokemon-center",
-   "kurz": "30. Jubiläum-ETB via Draw, sehr begehrt",
+   "kurz": "30. Jubiläum-Box im Pokémon-Center via Zufallswarteschlange",
    "liefertermin": "2026-11-15",
    "lieferwelle": 1,
    "name": "Pokémon Center 30th Celebration",
    "quellen": [
+    {
+     "datum": "2026-12-04T23:15:03Z",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kYVIzV1hZM1VFanJCdUwzbElHUTd3Q2hqeDVTYUtCSzB5SHJaMGtGR1ZrSFJydzBieHJGWDJicjNSRTl5OERBYUprQXJhSEVQMFdJTlVKMndLR3FxbkZRaHI0UlRyb3FzVVE?oc=5",
+     "quelle": "インサイド",
+     "status": "vorbestellbar",
+     "titel": "もう応募した？激レアな『ポケカ』30周年記念商品がポケセンオンラインで抽選販売"
+    },
     {
      "datum": "2026-12-04T23:15:00Z",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNlZRUnZNdnRuS2JvckJuaFc2Y1JTUExFcU5lV0lENTJDb0tETmdqckM3ZUV4NXgtRUJiZjNrX1JFbXFkYXRzNk04dkE4bVZZbzBUY0lKYzhYa3M2TFl1Um9PRnVfZkQwMHFaVzNUN1BBVDNCQTg1andlUk1jUU4tLU1XdjdYMzDSAYcBQVVfeXFMTzZWUVJ2TXZ0bktib3JCbmhXNmNSU1BMRXFOZVdJRDUyQ29LRE5nanJDN2VFeDV4LUVCYmYza19SRW1xZGF0czZNOHZBOG1WWW8wVGNJSmM4WGtzNkxZdVJvT0Z1X2ZEMDBxWlczVDdQQVQzQkE4NWp3ZVJNY1FOLS1NV3Y3WDMw?oc=5",
