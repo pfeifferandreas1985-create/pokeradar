@@ -1,5 +1,17 @@
 [
  {
+  "datum": "2026-12-06T08:00:00Z",
+  "id": "9469e0d88ebc2f0d",
+  "kurz": "30. Jubiläum-UPC mit hohem Preis und starkem Marktwert",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeEF3MURsRlZBUEhVZDl3ekd4M0VocVE4bXJUdm9OQ3NfSlBGT0I1RVk2VnBUTDR6aHFZNEk5M3BWcm04TVV5ei1NRUl3UkhPT0djeFFwY01RSjlzRk93M0lBcDVtM0hYSUhYcVh1dHV3YkFra2xZck1oT3BHT2RwUFVxSXh0Z1NSNmoxaGxCNFo1Yi1oOEpLRmdSQTlzZW4yMU5PU3BaLUU1bzBwTjgyOGFtY3AzeVhSWF9fRnRMV3BWLVlrQ2M0WkdCOFpxcUtaclduN2Y5bw?oc=5",
+  "markt": null,
+  "quelle": "PC Games Hardware",
+  "sprache": "de",
+  "titel": "30 Jahre Pokémon: Statt Mondpreisen bis 649 Euro – Ultra-Premium-Kollektionen zur UVP",
+  "trend": "steigt",
+  "typ": "upc"
+ },
+ {
   "datum": "2026-12-04T17:57:06Z",
   "id": "4b32850f22f91766",
   "kurz": "Top-Trainer-Box auf Markt versteigert, knapp und teuer",
@@ -185,23 +197,6 @@
   "sprache": "en",
   "titel": "Same Delta Reign ETB in launch week: $54.99 at the cheapest US store, $160.99 at the dearest. I made a tracker and the spread surprised me",
   "trend": "steigt",
-  "typ": "etb"
- },
- {
-  "datum": "2026-11-06T09:28:07Z",
-  "id": "102267aa7a0fa278",
-  "kurz": "Delta Reign-ETB-Preis sinkt, Markt zeigt Verfall",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWkEzWG9Xd1g5amtZaGo0T2hQU01LTkoxUlJyRHlweEU5RjY1WWVjc2lfNnB3SDJkV01aZHR0Y0Zvc0M1UC1XczQ2ZEgybnp0cXFSd0ZmRTRfY0pjVHlDUGs4M1Fwc0RubXlIa19MYkRNd01TUndwSTVld2xMc2hRQjA3Q2JDYnk2NklB?oc=5",
-  "markt": {
-   "id": 903954,
-   "low": null,
-   "name": "Delta Reign Pokémon Center Elite Trainer Box",
-   "trend": null
-  },
-  "quelle": "Mashable",
-  "sprache": "en",
-  "titel": "Best Pokémon TCG deal: Delta Reign Elite Trainer Box down to market price",
-  "trend": "faellt",
   "typ": "etb"
  }
 ]
