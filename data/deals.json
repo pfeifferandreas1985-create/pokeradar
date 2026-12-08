@@ -1,5 +1,45 @@
 [
  {
+  "datum": "2026-12-07T13:26:42Z",
+  "fake_risiko": false,
+  "haendler": "Netto Marken-Discount",
+  "hype": 9,
+  "id": "183c2d76d79540db",
+  "kurz": "ETB 30. Jubiläum im Vorverkauf – exklusiv, knapp, hoher Hype",
+  "liefertermin": "2027-01-15",
+  "lieferwelle": 1,
+  "link": "https://www.mydealz.de/deals/pokemon-tcg-30th-anniversary-celebration-elite-trainer-box-englisch-2890908",
+  "markt": {
+   "ch30": -11.2,
+   "ch7": -3.2,
+   "hoch": 135.27,
+   "id": 895551,
+   "low": 77.99,
+   "name": "30th Celebration Elite Trainer Box",
+   "trend": 106.82
+  },
+  "preis": 139.99,
+  "preis_eur": 139.99,
+  "produkt": "30th Celebration Elite Trainer Box",
+  "pruefen": null,
+  "quelle": "mydealz",
+  "rabatt": -31.1,
+  "rating": {
+   "gruende": [
+    "Kein Vorteil: 139,99 € liegt über dem Cardmarket-Trend (106,82 €)",
+    "Begehrtes Produkt (Hype 9/10)",
+    "Lieferwelle 1 – Lieferung zum Release (2027-01-15)"
+   ],
+   "sterne": 1,
+   "urteil": "Eher nicht"
+  },
+  "sprache": "en",
+  "status": "vorbestellbar",
+  "titel": "Pokémon TCG „30th Anniversary Celebration - Elite Trainer Box\" - Englisch",
+  "typ": "etb",
+  "waehrung": "EUR"
+ },
+ {
   "datum": "2026-12-05T20:48:31Z",
   "fake_risiko": false,
   "haendler": "mydealz",
@@ -297,7 +337,7 @@
   "waehrung": "USD"
  },
  {
-  "datum": "2026-11-25T10:58:45Z",
+  "datum": "2026-12-07T12:22:08Z",
   "fake_risiko": false,
   "haendler": "Walmart",
   "hype": 8,
@@ -305,7 +345,7 @@
   "kurz": "30. Jubiläums-ETB bei Walmart um $120 günstiger – knapp und begehrt.",
   "liefertermin": null,
   "lieferwelle": null,
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZmlJdElVcktiTXRFaTc0V1JMRENnT3dxbzlrWGF2RkdOQjZCcEFsR0poc0dnLVVpWUNHamtzdGd3QjNOWVlLNmhkc0pJWWN4a3pFclBHNmp5RDgxNU1HMXNIVXdwbGdMLXBwbDZwb0lLb1lOWHJXeldCaTFacHFkbmpZUGU0aDQwWnMyWG1n?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRjc4eHVlOGRJOG1xZDlKS1k1RHZSQXBNQjFCV3pRU25RS1JqRUV5QzUyTTFITU1sNDJiQWJjUjdLLUwzajV3UTR4ckNHaDh0S0Z2Sml1Rk53TjhXSjdHakhxZ1JGY2NHa3ZVY0YwOV93T1lPcloxUEUySTJWTHYtUjdHU2pMMHJDZ1N2Zl9UYXhXaHczTjBFYnBuU0I1am9Pa3RvNklXLU1LYUVZY05UZmZENG5XRlpHTGhPZTl6Zk1razI2d1ItaTBQamg2WXU1TjNHdmp5ZERzNy1Dckg0SGNMT29sSHVLQ2hScExWUU5PVDB4RGVKZkNNX0JKd2taRnc?oc=5",
   "markt": {
    "ch30": -13.5,
    "ch7": -4.5,
@@ -319,7 +359,7 @@
   "preis_eur": 109.34,
   "produkt": "30th Celebration Elite Trainer Box",
   "pruefen": null,
-  "quelle": "Yahoo",
+  "quelle": "Dailyhunt",
   "rabatt": 2.2,
   "rating": {
    "gruende": [
@@ -332,7 +372,7 @@
   },
   "sprache": "en",
   "status": "angebot",
-  "titel": "The Pokémon TCG 30th Celebration ETB gets price cut in Walmart's Black Friday sale — save $120",
+  "titel": "The Pokémon TCGs 30th Celebration Elite Trainer Box is $120 under market price at Walmart",
   "typ": "etb",
   "waehrung": "USD"
  },

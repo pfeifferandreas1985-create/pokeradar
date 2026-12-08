@@ -616,13 +616,21 @@
    "viel Nachfrage",
    "Jubiläums-Set, 30 Jahre Pokémon"
   ],
+  "haendler": "Pokémon Center Online",
   "hype": 10,
   "key": "30th-celebration-etb-jp-pokemon-center",
-  "kurz": "30. Jubiläum-Box im Pokémon-Center via Zufallswarteschlange",
+  "kurz": "30. Jubiläum-Box via Pokémon Center Online im Ziehungsverfahren",
   "liefertermin": "2026-11-15",
   "lieferwelle": 1,
   "name": "Pokémon Center 30th Celebration",
   "quellen": [
+   {
+    "datum": "2026-12-04T23:15:03Z",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Fc1hjWjhLaEg5X1RQdDhvaTdma1BITEJlTkp0Rm9WQlBra0EtSEVuM3dPMEQwd25sakl0bzNuZ0dMa21FcXl2anRoVTB5Q3dLall0cHdiTDU2VUdPa0xnTVFtTE5PU0FwS250czR0LTNSZWVHdnNCaWFSekVZbXM?oc=5",
+    "quelle": "Yahoo!ニュース",
+    "status": "vorbestellbar",
+    "titel": "もう応募した？激レアな『ポケカ』30周年記念商品がポケセンオンラインで抽選販売（インサイド）"
+   },
    {
     "datum": "2026-12-04T23:15:03Z",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kYVIzV1hZM1VFanJCdUwzbElHUTd3Q2hqeDVTYUtCSzB5SHJaMGtGR1ZrSFJydzBieHJGWDJicjNSRTl5OERBYUprQXJhSEVQMFdJTlVKMndLR3FxbkZRaHI0UlRyb3FzVVE?oc=5",
@@ -768,7 +776,7 @@
   "variante": null
  },
  "30th-etb-en-pokemon-center": {
-  "aktualisiert": "2026-11-13T17:06:58Z",
+  "aktualisiert": "2026-12-07T13:26:42Z",
   "erscheint_am": "2026-11-01",
   "erstmals": "2026-09-18T00:29:28Z",
   "gemeldet": [
@@ -780,24 +788,31 @@
    "Warteschlange",
    "Jubiläums-Set"
   ],
-  "haendler": "Amazon",
+  "haendler": "Netto Marken-Discount",
   "hype": 10,
   "key": "30th-etb-en-pokemon-center",
-  "kurz": "30. Jubiläum-ETB live auf Amazon – begehrt, knapp und exklusiv.",
-  "liefertermin": "2026-12-15",
+  "kurz": "ETB 30. Jubiläum im Vorverkauf – exklusiv, knapp, hoher Hype",
+  "liefertermin": "2027-01-15",
   "lieferwelle": 1,
   "markt": {
-   "ch30": -8.8,
-   "ch7": -0.8,
+   "ch30": -11.2,
+   "ch7": -3.2,
    "hoch": 135.27,
    "id": 895551,
-   "low": 90,
+   "low": 77.99,
    "name": "30th Celebration Elite Trainer Box",
-   "trend": 119.98
+   "trend": 106.82
   },
   "name": "30th Celebration Elite Trainer Box",
-  "preis_eur": 113.75,
+  "preis_eur": 139.99,
   "quellen": [
+   {
+    "datum": "2026-12-07T13:26:42Z",
+    "link": "https://www.mydealz.de/deals/pokemon-tcg-30th-anniversary-celebration-elite-trainer-box-englisch-2890908",
+    "quelle": "mydealz",
+    "status": "vorbestellbar",
+    "titel": "Pokémon TCG „30th Anniversary Celebration - Elite Trainer Box\" - Englisch"
+   },
    {
     "datum": "2026-11-13T10:54:54Z",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdXJaVXlYNmJUR2lqWHdZSFRaU0tqWUdITm5SNlRuOTYtSWZGa3ZlZWdWVEZuODk4a2hMVVFrOG4zYUhQMDNQc1hzQWd5Y2Y4R1RWMnEtQXQyQVNnSl9JY0pmX2hoalVhYjB1Z0xWYmk4SDF3NHcwWjV1WHprby1MdWUwUml2eDMzTHBXZm1n?oc=5",
@@ -846,13 +861,6 @@
     "quelle": "Mashable",
     "status": "vorbestellbar",
     "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is live at Amazon: Shop now for under market price"
-   },
-   {
-    "datum": "2026-11-06T11:42:17Z",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ3pnNmRVT3EyVzR6blpuWHZicHVRRU1rcWFUbHdTRUdUZWo5UlN5MTNnV1RvblRST2xKc0dJNnZLOGRrZGNGU1dBaDVIa1pkaTgxMVhMdGd1SzZfQXJaSmszMUxRdElGQ1Y0ekRINEhoR0xQNXh2ZUdCRUQ5TTlMVHRsSjE3ZVdzWXhn?oc=5",
-    "quelle": "Mashable",
-    "status": "vorbestellbar",
-    "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is live at Amazon: Shop now for way under market price"
    }
   ],
   "rating": {
@@ -870,7 +878,7 @@
   "stage": "nachschub",
   "typ": "etb",
   "variante": null,
-  "vorverkauf_ab": "2026-11-13"
+  "vorverkauf_ab": "2026-12-08"
  },
  "30th-upc-upc-en": {
   "aktualisiert": "2026-12-03T11:29:11Z",
