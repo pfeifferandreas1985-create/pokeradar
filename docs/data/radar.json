@@ -1518,19 +1518,7 @@
    "waehrung": "USD"
   }
  ],
- "hinweise": [
-  {
-   "datum": "2026-12-02T22:45:31Z",
-   "id": "da5bf5a214a77364",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa3RUMjNOQkhPLXhVWWdVNFpRNHphNW56bWRDUS01ODdVU2E4UFF2N0pBN19UQ1dDRUg5YTZ1TVJ2Tzl1OUU3WENweEROazNzbGlUMnF1cG1NMkVDSTl0ODNza3ktTzJRQ2ZQcDJjRlg0UzdSNXZob3M3eUlFVzJNbEQ4NW9lMHgwSjh0SERHZw?oc=5",
-   "produkt": "Prismatic Evolutions Elite Trainer Box",
-   "quelle": "The Game Haus",
-   "sprache": "en",
-   "status": "angekuendigt",
-   "titel": "Pokémon Prismatic Evolutions ETB vs. 30th Celebration ETB: Which Should You Buy?",
-   "typ": "etb"
-  }
- ],
+ "hinweise": [],
  "konfig": {
   "alarm_prozent": 15.0,
   "mindestpreis": 40.0,
