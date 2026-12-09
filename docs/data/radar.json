@@ -1,6 +1,45 @@
 {
  "deals": [
   {
+   "datum": "2026-12-08T17:36:39Z",
+   "fake_risiko": false,
+   "haendler": "Mäc Geiz",
+   "hype": 9,
+   "id": "4698af0adb61cf2f",
+   "kurz": "30. Jubiläums-ETB im Angebot – günstig und knapp",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "link": "https://www.mydealz.de/deals/mac-geiz-grosses-pokemon-tcg-angebot-ab-1412-mit-30-jahre-ttb-erhabene-helden-kollektionen-u-v-m-2891706",
+   "markt": {
+    "ch30": -11.4,
+    "ch7": -1.8,
+    "hoch": 132.06,
+    "id": 860574,
+    "low": 68.99,
+    "name": "Ascended Heroes Elite Trainer Box",
+    "trend": 109.3
+   },
+   "preis": 55.0,
+   "preis_eur": 55.0,
+   "produkt": "Ascended Heroes Elite Trainer Box",
+   "pruefen": null,
+   "quelle": "mydealz",
+   "rabatt": 49.7,
+   "rating": {
+    "gruende": [
+     "50 % unter Cardmarket-Trend (55,00 € statt 109,30 €)",
+     "Begehrtes Produkt (Hype 9/10)"
+    ],
+    "sterne": 5,
+    "urteil": "Top-Chance"
+   },
+   "sprache": "de",
+   "status": "angebot",
+   "titel": "[Mäc Geiz] Großes Pokémon TCG Angebot ab 14.12 mit 30 Jahre TTB, Erhabene Helden Kollektionen u. v. m.",
+   "typ": "etb",
+   "waehrung": "EUR"
+  },
+  {
    "datum": "2026-12-07T13:26:42Z",
    "fake_risiko": false,
    "haendler": "Netto Marken-Discount",
@@ -1655,29 +1694,111 @@
    "titel": "Pokémon TCG’s Delta Reign Elite Trainer Box Is Already Down to Almost Market Price Across Walmart & Amazon",
    "trend": null,
    "typ": "etb"
-  },
-  {
-   "datum": "2026-11-08T22:11:20Z",
-   "id": "d2aa4f70deac5780",
-   "kurz": "Delta Reign ETB zeigt starke Preisbewegung bei Launch",
-   "link": "https://www.reddit.com/r/PokeInvesting/comments/1xramz0/same_delta_reign_etb_in_launch_week_5499_at_the/",
-   "markt": {
-    "ch30": -14.0,
-    "ch7": -6.2,
-    "hoch": 102.27,
-    "id": 903955,
-    "low": 62,
-    "name": "Delta Reign Elite Trainer Box",
-    "trend": 86.57
-   },
-   "quelle": "Reddit",
-   "sprache": "en",
-   "titel": "Same Delta Reign ETB in launch week: $54.99 at the cheapest US store, $160.99 at the dearest. I made a tracker and the spread surprised me",
-   "trend": "steigt",
-   "typ": "etb"
   }
  ],
  "produkte": [
+  {
+   "aktualisiert": "2026-12-09T00:12:48Z",
+   "erscheint_am": "2026-11-01",
+   "erstmals": "2026-09-18T00:29:28Z",
+   "gruende": [
+    "30. Jubiläum",
+    "über 50.000 Stück",
+    "Warteschlange",
+    "Jubiläums-Set"
+   ],
+   "haendler": "Amazon",
+   "hype": 10,
+   "key": "30th-etb-en-pokemon-center",
+   "kurz": "30. Jubiläums-ETB wieder verfügbar – begehrt und knapp",
+   "liefertermin": "2027-01-15",
+   "lieferwelle": 1,
+   "markt": {
+    "ch30": -11.5,
+    "ch7": 0.5,
+    "hoch": 135.27,
+    "id": 895551,
+    "low": 71.9,
+    "name": "30th Celebration Elite Trainer Box",
+    "trend": 106.4
+   },
+   "name": "30th Celebration Elite Trainer Box",
+   "preis_eur": 133.69,
+   "quellen": [
+    {
+     "datum": "2026-12-09T00:12:48Z",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUI1a0x1dUhjN21uYUJZNG9GYl96a3FyelBldjhQdE5vOTAtTlBYS1dsRlpCU2JHdVdBaFlYOEdpN1RsTVRkdzhtbUQ1OEhHWlg4TnZjc3Ffel9GOFZJaEhJMVdLOEpjRmZwTGdIZjFVYUdfaDhhQ2dTSGZTRk9CYXZWWllfV1JiT2Ew?oc=5",
+     "quelle": "Mashable",
+     "status": "nachschub",
+     "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock at Amazon: Shop for $145"
+    },
+    {
+     "datum": "2026-12-07T13:26:42Z",
+     "link": "https://www.mydealz.de/deals/pokemon-tcg-30th-anniversary-celebration-elite-trainer-box-englisch-2890908",
+     "quelle": "mydealz",
+     "status": "vorbestellbar",
+     "titel": "Pokémon TCG „30th Anniversary Celebration - Elite Trainer Box\" - Englisch"
+    },
+    {
+     "datum": "2026-11-13T10:54:54Z",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdXJaVXlYNmJUR2lqWHdZSFRaU0tqWUdITm5SNlRuOTYtSWZGa3ZlZWdWVEZuODk4a2hMVVFrOG4zYUhQMDNQc1hzQWd5Y2Y4R1RWMnEtQXQyQVNnSl9JY0pmX2hoalVhYjB1Z0xWYmk4SDF3NHcwWjV1WHprby1MdWUwUml2eDMzTHBXZm1n?oc=5",
+     "quelle": "Yahoo",
+     "status": "vorbestellbar",
+     "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is live at Amazon: Shop for under market price"
+    },
+    {
+     "datum": "2026-11-13T17:06:58Z",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWU90a3FvT1daOG93TVBka0tEYlRrQW55OWRNazFGeWhFYVk5X29Gejdtc2tpU3hNc2xhNHNBd0E2NExZV3AyUFlIcmR4SGllMTFtZXBIQjM2WUl3bFpUbm84dUEzczE3bGZLREV0VzhMbGtrSXA2Q2VpQldpRUx0Uk1WTVg4SnRtU2xvbA?oc=5",
+     "quelle": "Mashable",
+     "status": "vorbestellbar",
+     "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is live at Amazon: Shop for under market price"
+    },
+    {
+     "datum": "2026-11-06T11:42:17Z",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkU1bWxkc0VDUUV2SUk0Y19BWFJBVm9wblRUXzZ6T1hJSGFWam9OZzlhN2NKaTJCenYtaUJKQ0VmN1J2V1Bzd2hVY3hxNFRRUkNILVpaTHhJcDE3X0VBVjlYaElBaUxIQU15X3k1clp6ejFSNjd5d0hiS2p0SjdpSVFyeXp3eVowYlZ3TXFR?oc=5",
+     "quelle": "Yahoo",
+     "status": "vorbestellbar",
+     "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is live at Amazon: Shop now for way under market price"
+    },
+    {
+     "datum": "2026-11-11T10:39:21Z",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmNrOFhaLXVWaEZzMHgwbmlyamZVaHFDa2k4RC10QndtZ3FsNC0yVjdvdzRKVkJWa3daTmg3ako2aUt5bElIdHY3a3gyZ29vMTRENXNURjhaMUZBQ1FlRWRnZzd3SDVtMUh4Tmp5MjVnTmN4aXVtX3NhVTN1MV9vc25Md2VMX1RyZXRmX0FB?oc=5",
+     "quelle": "Yahoo",
+     "status": "vorbestellbar",
+     "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is live at Amazon: Buy for way under market price"
+    },
+    {
+     "datum": "2026-11-10T09:13:25Z",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObDh4dFV5d1JaU19ud2Nkd2FuQWZaVWdKUlhwUHN5dVJRdnJ6OExBYnFDLVJ2REd0aGpRSnloUkl6MHVQQmxQSElpbjdBNzFSWkxTd09COUV1SlFBTWtTYjN2Q09VdmtoZUYtYnpXRnVKWlM5VWNzRzRKRnRQQmFRWE9tT2hZV29RTzBUQ1Rn?oc=5",
+     "quelle": "Yahoo",
+     "status": "erschienen",
+     "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is live at Amazon: Shop now for under market price"
+    },
+    {
+     "datum": "2026-11-10T10:45:14Z",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNay16SlYwYUtzODFoNy1fQVVGenJxVlJXWXc4UE50SVRreUhrZEJKUlBiajl1NmdXY095M3NfcDlCVDVfcHlMNUZxMDhIS0JnNVo3WnVJVGdaNnh4QlRJZXgtbFhMYkFuUUdRNGlaZVNSbHJ2T2hMbHRKX2xkMFJRSTRCMm1nUzd6aVBIUWFXLUNyeWtkUXZMYWxHT2hPd1JCOE45MHdB?oc=5",
+     "quelle": "SSBCrack",
+     "status": "erschienen",
+     "titel": "Pokémon TCG 30th Celebration Elite Trainer Box Available at Amazon for $59.99"
+    }
+   ],
+   "rating": {
+    "gruende": [
+     "Nachschub – kurze Gelegenheit zum Originalpreis",
+     "30. Jubiläum",
+     "über 50.000 Stück",
+     "Warteschlange"
+    ],
+    "sterne": 5,
+    "urteil": "Top-Chance"
+   },
+   "set": "30th Celebration",
+   "sprache": "en",
+   "stage": "nachschub",
+   "typ": "etb",
+   "variante": null,
+   "vorverkauf_ab": "2026-12-08"
+  },
   {
    "aktualisiert": "2026-12-08T06:25:29Z",
    "erstmals": "2026-11-16T10:05:25Z",
@@ -1730,108 +1851,6 @@
    "stage": "erschienen",
    "typ": "upc",
    "variante": null
-  },
-  {
-   "aktualisiert": "2026-12-07T13:26:42Z",
-   "erscheint_am": "2026-11-01",
-   "erstmals": "2026-09-18T00:29:28Z",
-   "gruende": [
-    "30. Jubiläum",
-    "über 50.000 Stück",
-    "Warteschlange",
-    "Jubiläums-Set"
-   ],
-   "haendler": "Netto Marken-Discount",
-   "hype": 10,
-   "key": "30th-etb-en-pokemon-center",
-   "kurz": "ETB 30. Jubiläum im Vorverkauf – exklusiv, knapp, hoher Hype",
-   "liefertermin": "2027-01-15",
-   "lieferwelle": 1,
-   "markt": {
-    "ch30": -11.2,
-    "ch7": -3.2,
-    "hoch": 135.27,
-    "id": 895551,
-    "low": 77.99,
-    "name": "30th Celebration Elite Trainer Box",
-    "trend": 106.82
-   },
-   "name": "30th Celebration Elite Trainer Box",
-   "preis_eur": 139.99,
-   "quellen": [
-    {
-     "datum": "2026-12-07T13:26:42Z",
-     "link": "https://www.mydealz.de/deals/pokemon-tcg-30th-anniversary-celebration-elite-trainer-box-englisch-2890908",
-     "quelle": "mydealz",
-     "status": "vorbestellbar",
-     "titel": "Pokémon TCG „30th Anniversary Celebration - Elite Trainer Box\" - Englisch"
-    },
-    {
-     "datum": "2026-11-13T10:54:54Z",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdXJaVXlYNmJUR2lqWHdZSFRaU0tqWUdITm5SNlRuOTYtSWZGa3ZlZWdWVEZuODk4a2hMVVFrOG4zYUhQMDNQc1hzQWd5Y2Y4R1RWMnEtQXQyQVNnSl9JY0pmX2hoalVhYjB1Z0xWYmk4SDF3NHcwWjV1WHprby1MdWUwUml2eDMzTHBXZm1n?oc=5",
-     "quelle": "Yahoo",
-     "status": "vorbestellbar",
-     "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is live at Amazon: Shop for under market price"
-    },
-    {
-     "datum": "2026-11-13T17:06:58Z",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWU90a3FvT1daOG93TVBka0tEYlRrQW55OWRNazFGeWhFYVk5X29Gejdtc2tpU3hNc2xhNHNBd0E2NExZV3AyUFlIcmR4SGllMTFtZXBIQjM2WUl3bFpUbm84dUEzczE3bGZLREV0VzhMbGtrSXA2Q2VpQldpRUx0Uk1WTVg4SnRtU2xvbA?oc=5",
-     "quelle": "Mashable",
-     "status": "vorbestellbar",
-     "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is live at Amazon: Shop for under market price"
-    },
-    {
-     "datum": "2026-11-06T11:42:17Z",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZkU1bWxkc0VDUUV2SUk0Y19BWFJBVm9wblRUXzZ6T1hJSGFWam9OZzlhN2NKaTJCenYtaUJKQ0VmN1J2V1Bzd2hVY3hxNFRRUkNILVpaTHhJcDE3X0VBVjlYaElBaUxIQU15X3k1clp6ejFSNjd5d0hiS2p0SjdpSVFyeXp3eVowYlZ3TXFR?oc=5",
-     "quelle": "Yahoo",
-     "status": "vorbestellbar",
-     "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is live at Amazon: Shop now for way under market price"
-    },
-    {
-     "datum": "2026-11-11T10:39:21Z",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmNrOFhaLXVWaEZzMHgwbmlyamZVaHFDa2k4RC10QndtZ3FsNC0yVjdvdzRKVkJWa3daTmg3ako2aUt5bElIdHY3a3gyZ29vMTRENXNURjhaMUZBQ1FlRWRnZzd3SDVtMUh4Tmp5MjVnTmN4aXVtX3NhVTN1MV9vc25Md2VMX1RyZXRmX0FB?oc=5",
-     "quelle": "Yahoo",
-     "status": "vorbestellbar",
-     "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is live at Amazon: Buy for way under market price"
-    },
-    {
-     "datum": "2026-11-10T09:13:25Z",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObDh4dFV5d1JaU19ud2Nkd2FuQWZaVWdKUlhwUHN5dVJRdnJ6OExBYnFDLVJ2REd0aGpRSnloUkl6MHVQQmxQSElpbjdBNzFSWkxTd09COUV1SlFBTWtTYjN2Q09VdmtoZUYtYnpXRnVKWlM5VWNzRzRKRnRQQmFRWE9tT2hZV29RTzBUQ1Rn?oc=5",
-     "quelle": "Yahoo",
-     "status": "erschienen",
-     "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is live at Amazon: Shop now for under market price"
-    },
-    {
-     "datum": "2026-11-10T10:45:14Z",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNay16SlYwYUtzODFoNy1fQVVGenJxVlJXWXc4UE50SVRreUhrZEJKUlBiajl1NmdXY095M3NfcDlCVDVfcHlMNUZxMDhIS0JnNVo3WnVJVGdaNnh4QlRJZXgtbFhMYkFuUUdRNGlaZVNSbHJ2T2hMbHRKX2xkMFJRSTRCMm1nUzd6aVBIUWFXLUNyeWtkUXZMYWxHT2hPd1JCOE45MHdB?oc=5",
-     "quelle": "SSBCrack",
-     "status": "erschienen",
-     "titel": "Pokémon TCG 30th Celebration Elite Trainer Box Available at Amazon for $59.99"
-    },
-    {
-     "datum": "2026-11-08T11:45:58Z",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb0pfVXQ0dVJQb3BWQkgyTjJBNzc4VDRQMzNQNkNCbDNnczlwN3lxTnpzZlQyVVZRQnBLcGthU2F3bDZvN0tqY3dwTU5DNVBib0dzX2t4OWJXV1hPZGFaX1FqcG0tUkNFWDcxQklqbmltSkpvbi15eGxieUVwZkVNaVE5ZlJJb1BPaldN?oc=5",
-     "quelle": "Mashable",
-     "status": "vorbestellbar",
-     "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is live at Amazon: Shop now for under market price"
-    }
-   ],
-   "rating": {
-    "gruende": [
-     "Nachschub – kurze Gelegenheit zum Originalpreis",
-     "30. Jubiläum",
-     "über 50.000 Stück",
-     "Warteschlange"
-    ],
-    "sterne": 5,
-    "urteil": "Top-Chance"
-   },
-   "set": "30th Celebration",
-   "sprache": "en",
-   "stage": "nachschub",
-   "typ": "etb",
-   "variante": null,
-   "vorverkauf_ab": "2026-12-08"
   },
   {
    "aktualisiert": "2026-12-04T23:15:03Z",

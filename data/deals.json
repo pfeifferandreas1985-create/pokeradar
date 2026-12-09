@@ -1,5 +1,44 @@
 [
  {
+  "datum": "2026-12-08T17:36:39Z",
+  "fake_risiko": false,
+  "haendler": "Mäc Geiz",
+  "hype": 9,
+  "id": "4698af0adb61cf2f",
+  "kurz": "30. Jubiläums-ETB im Angebot – günstig und knapp",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://www.mydealz.de/deals/mac-geiz-grosses-pokemon-tcg-angebot-ab-1412-mit-30-jahre-ttb-erhabene-helden-kollektionen-u-v-m-2891706",
+  "markt": {
+   "ch30": -11.4,
+   "ch7": -1.8,
+   "hoch": 132.06,
+   "id": 860574,
+   "low": 68.99,
+   "name": "Ascended Heroes Elite Trainer Box",
+   "trend": 109.3
+  },
+  "preis": 55.0,
+  "preis_eur": 55.0,
+  "produkt": "Ascended Heroes Elite Trainer Box",
+  "pruefen": null,
+  "quelle": "mydealz",
+  "rabatt": 49.7,
+  "rating": {
+   "gruende": [
+    "50 % unter Cardmarket-Trend (55,00 € statt 109,30 €)",
+    "Begehrtes Produkt (Hype 9/10)"
+   ],
+   "sterne": 5,
+   "urteil": "Top-Chance"
+  },
+  "sprache": "de",
+  "status": "angebot",
+  "titel": "[Mäc Geiz] Großes Pokémon TCG Angebot ab 14.12 mit 30 Jahre TTB, Erhabene Helden Kollektionen u. v. m.",
+  "typ": "etb",
+  "waehrung": "EUR"
+ },
+ {
   "datum": "2026-12-07T13:26:42Z",
   "fake_risiko": false,
   "haendler": "Netto Marken-Discount",

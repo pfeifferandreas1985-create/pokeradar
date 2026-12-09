@@ -783,7 +783,7 @@
   "variante": null
  },
  "30th-etb-en-pokemon-center": {
-  "aktualisiert": "2026-12-07T13:26:42Z",
+  "aktualisiert": "2026-12-09T00:12:48Z",
   "erscheint_am": "2026-11-01",
   "erstmals": "2026-09-18T00:29:28Z",
   "gemeldet": [
@@ -795,24 +795,31 @@
    "Warteschlange",
    "Jubiläums-Set"
   ],
-  "haendler": "Netto Marken-Discount",
+  "haendler": "Amazon",
   "hype": 10,
   "key": "30th-etb-en-pokemon-center",
-  "kurz": "ETB 30. Jubiläum im Vorverkauf – exklusiv, knapp, hoher Hype",
+  "kurz": "30. Jubiläums-ETB wieder verfügbar – begehrt und knapp",
   "liefertermin": "2027-01-15",
   "lieferwelle": 1,
   "markt": {
-   "ch30": -11.2,
-   "ch7": -3.2,
+   "ch30": -11.5,
+   "ch7": 0.5,
    "hoch": 135.27,
    "id": 895551,
-   "low": 77.99,
+   "low": 71.9,
    "name": "30th Celebration Elite Trainer Box",
-   "trend": 106.82
+   "trend": 106.4
   },
   "name": "30th Celebration Elite Trainer Box",
-  "preis_eur": 139.99,
+  "preis_eur": 133.69,
   "quellen": [
+   {
+    "datum": "2026-12-09T00:12:48Z",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUI1a0x1dUhjN21uYUJZNG9GYl96a3FyelBldjhQdE5vOTAtTlBYS1dsRlpCU2JHdVdBaFlYOEdpN1RsTVRkdzhtbUQ1OEhHWlg4TnZjc3Ffel9GOFZJaEhJMVdLOEpjRmZwTGdIZjFVYUdfaDhhQ2dTSGZTRk9CYXZWWllfV1JiT2Ew?oc=5",
+    "quelle": "Mashable",
+    "status": "nachschub",
+    "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock at Amazon: Shop for $145"
+   },
    {
     "datum": "2026-12-07T13:26:42Z",
     "link": "https://www.mydealz.de/deals/pokemon-tcg-30th-anniversary-celebration-elite-trainer-box-englisch-2890908",
@@ -861,13 +868,6 @@
     "quelle": "SSBCrack",
     "status": "erschienen",
     "titel": "Pokémon TCG 30th Celebration Elite Trainer Box Available at Amazon for $59.99"
-   },
-   {
-    "datum": "2026-11-08T11:45:58Z",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb0pfVXQ0dVJQb3BWQkgyTjJBNzc4VDRQMzNQNkNCbDNnczlwN3lxTnpzZlQyVVZRQnBLcGthU2F3bDZvN0tqY3dwTU5DNVBib0dzX2t4OWJXV1hPZGFaX1FqcG0tUkNFWDcxQklqbmltSkpvbi15eGxieUVwZkVNaVE5ZlJJb1BPaldN?oc=5",
-    "quelle": "Mashable",
-    "status": "vorbestellbar",
-    "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is live at Amazon: Shop now for under market price"
    }
   ],
   "rating": {
