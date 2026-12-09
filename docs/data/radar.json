@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "datum": "2026-12-09T07:20:47Z",
+   "fake_risiko": false,
+   "haendler": "Amazon",
+   "hype": 7,
+   "id": "2bac072480eb8f66",
+   "kurz": "UPC-Set 30 Jahre mit 30 Boosterpacks für 209,99€ auf Amazon.",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "link": "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-ultra-premium-kollektion-30-jahre-tag-2-holografische-promokarten-30-boosterpacks-premium-zubehor-2891988",
+   "markt": null,
+   "preis": 209.99,
+   "preis_eur": 209.99,
+   "produkt": "30 Years Ultra-Premium-Kollektion",
+   "pruefen": null,
+   "quelle": "mydealz",
+   "rabatt": null,
+   "rating": {
+    "gruende": [
+     "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen"
+    ],
+    "sterne": 2,
+    "urteil": "Abwarten"
+   },
+   "sprache": "de",
+   "status": "angebot",
+   "titel": "Pokémon-Sammelkartenspiel: Ultra-Premium-Kollektion 30 Jahre: Tag (2 holografische Promokarten, 30 Boosterpacks&Premium-Zubehör) (Einladung)",
+   "typ": "upc",
+   "waehrung": "EUR"
+  },
+  {
    "datum": "2026-12-08T17:36:39Z",
    "fake_risiko": false,
    "haendler": "Mäc Geiz",
