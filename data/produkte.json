@@ -391,7 +391,7 @@
   "vorverkauf_ab": "2026-12-04"
  },
  "30th-celebration-etb-de-pokemon-center": {
-  "aktualisiert": "2026-11-04T16:23:40Z",
+  "aktualisiert": "2026-12-09T19:37:02Z",
   "erscheint_am": "2026-11-01",
   "erstmals": "2026-09-28T07:00:00Z",
   "gemeldet": [
@@ -406,21 +406,28 @@
   "haendler": "Amazon",
   "hype": 10,
   "key": "30th-celebration-etb-de-pokemon-center",
-  "kurz": "30. Jubiläum-ETB vorbestellbar, knapp und begehrt",
+  "kurz": "PTB 30. Jubiläum vorbestellbar mit Limit 4 pro Person",
   "liefertermin": "2026-11-07",
   "lieferwelle": 1,
   "markt": {
-   "ch30": -8.7,
-   "ch7": -6.0,
-   "hoch": 135.27,
-   "id": 895551,
-   "low": 95,
-   "name": "30th Celebration Elite Trainer Box",
-   "trend": 121.19
+   "ch30": -40.4,
+   "ch7": -17.8,
+   "hoch": 416.1,
+   "id": 895552,
+   "low": 194,
+   "name": "30th Celebration Pokémon Center Elite Trainer Box",
+   "trend": 246.79
   },
   "name": "30th Celebration Elite Trainer Box",
-  "preis_eur": 52.78,
+  "preis_eur": 70.74,
   "quellen": [
+   {
+    "datum": "2026-12-09T19:37:02Z",
+    "link": "https://www.mydealz.de/deals/pokemon-top-trainer-box-30-jahre-pokemon-center-edition-limit-4-stuck-pro-person-2892495?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-top-trainer-box-30-jahre-pokemon-center-edition-limit-4-stuck-pro-person-2892495",
+    "quelle": "mydealz",
+    "status": "vorbestellbar",
+    "titel": "Pokemon Top Trainer Box 30 Jahre (Pokemon Center Edition) -Limit 4 Stück pro Person"
+   },
    {
     "datum": "2026-11-04T16:23:40Z",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQk5VbWNON3E3UGRmTV9KU3NObHlxbm9BVU5uSlZZOWQxem5PSzNrMmFqbmsyUERobGRKUjlOOUNxUWNlOFd0T2F4Tk9zRWx3QTBlcXl1QzNrLTJHUjRtbnJ2ZDZHNjdVM01GRmwwdVU3dEtsOG54MmhfNUp2TDZSNlE0UThaQ2pieF82Yk00Ulo1WENiMVVnSw?oc=5",
@@ -469,13 +476,6 @@
     "quelle": "CHIP",
     "status": "angekuendigt",
     "titel": "Was steckt in der Pokémon-Jubiläumsbox? Sammler bekommen mehr als Booster"
-   },
-   {
-    "datum": "2026-09-28T15:00:00Z",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdEkxcWQtQVMwVjJlMGY5SmEyMy1hS0p0eHpXV3JCRFJwOC04TjJoXzlUaTY2dTE1aHJhQW0ybkRid3FMdFFPejJTbklCNWdUMUlya3JvV3VzSVVNREpjZXNZNzdicXAydkxTZzRzZko3T3JaQlpZd2o1S2p6U0UtUFRwYjJiTXdkN21WOUhDV2w3QlpLUFhWUFpHOFJ2eDNjQkZFZlhqdjRCV0ZxQkZaY04wWi1fN2RDcHNXbFZYMUJiUGpJck1ERnlPZw?oc=5",
-    "quelle": "Netzwelt",
-    "status": "vorbestellbar",
-    "titel": "Pokémon-Trainerbox bei Amazon nur mit Einladung: Bei Netto gibt es die englische Variante sofort, aber teurer"
    }
   ],
   "rating": {
@@ -798,21 +798,28 @@
   "haendler": "Amazon",
   "hype": 10,
   "key": "30th-etb-en-pokemon-center",
-  "kurz": "30. Jubiläums-ETB wieder verfügbar – begehrt und knapp",
+  "kurz": "30. Jubiläums-ETB wieder erhältlich für 145 USD",
   "liefertermin": "2027-01-15",
   "lieferwelle": 1,
   "markt": {
-   "ch30": -11.5,
-   "ch7": 0.5,
+   "ch30": -10.9,
+   "ch7": 0.8,
    "hoch": 135.27,
    "id": 895551,
-   "low": 71.9,
+   "low": 74.99,
    "name": "30th Celebration Elite Trainer Box",
-   "trend": 106.4
+   "trend": 106.66
   },
   "name": "30th Celebration Elite Trainer Box",
-  "preis_eur": 133.69,
+  "preis_eur": 133.27,
   "quellen": [
+   {
+    "datum": "2026-12-08T16:44:07Z",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd3I0c2VPbTFZRUpQQmRaaXJ5X1NTUzBJRklZVHdVMElZOUkybjM4V3V2elBPeXVlLVNjTXhrRUFLdkZ4cm1yejBibkx1VUluVm1jbTF4MHNRQWdiYThTa3FjRG05THN0R1BXRFFubFBnTWp4YVJUSDdoYW9EOUtnc2JFRUNaQlJ0Q29MSEZR?oc=5",
+    "quelle": "Yahoo",
+    "status": "nachschub",
+    "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is back in stock at Amazon: Shop for $145"
+   },
    {
     "datum": "2026-12-09T00:12:48Z",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUI1a0x1dUhjN21uYUJZNG9GYl96a3FyelBldjhQdE5vOTAtTlBYS1dsRlpCU2JHdVdBaFlYOEdpN1RsTVRkdzhtbUQ1OEhHWlg4TnZjc3Ffel9GOFZJaEhJMVdLOEpjRmZwTGdIZjFVYUdfaDhhQ2dTSGZTRk9CYXZWWllfV1JiT2Ew?oc=5",
@@ -861,13 +868,6 @@
     "quelle": "Yahoo",
     "status": "erschienen",
     "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is live at Amazon: Shop now for under market price"
-   },
-   {
-    "datum": "2026-11-10T10:45:14Z",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNay16SlYwYUtzODFoNy1fQVVGenJxVlJXWXc4UE50SVRreUhrZEJKUlBiajl1NmdXY095M3NfcDlCVDVfcHlMNUZxMDhIS0JnNVo3WnVJVGdaNnh4QlRJZXgtbFhMYkFuUUdRNGlaZVNSbHJ2T2hMbHRKX2xkMFJRSTRCMm1nUzd6aVBIUWFXLUNyeWtkUXZMYWxHT2hPd1JCOE45MHdB?oc=5",
-    "quelle": "SSBCrack",
-    "status": "erschienen",
-    "titel": "Pokémon TCG 30th Celebration Elite Trainer Box Available at Amazon for $59.99"
    }
   ],
   "rating": {
@@ -888,7 +888,7 @@
   "vorverkauf_ab": "2026-12-08"
  },
  "30th-upc-upc-en": {
-  "aktualisiert": "2026-12-03T11:29:11Z",
+  "aktualisiert": "2026-12-10T01:48:15Z",
   "erscheint_am": "2026-11-30",
   "erstmals": "2026-10-14T00:41:32Z",
   "gemeldet": [
@@ -902,15 +902,22 @@
    "Hype um Evolutions-Entwicklungen",
    "30. Jubiläum, exklusiv, limitiert"
   ],
-  "haendler": "Walmart",
+  "haendler": "Amazon",
   "hype": 10,
   "key": "30th-upc-upc-en",
-  "kurz": "UPC Jubiläumsset wieder verfügbar und günstiger",
+  "kurz": "30. Jubiläums-UPC wieder verfügbar zum Preis von 454,99 USD",
   "liefertermin": null,
   "lieferwelle": null,
   "name": "30th UPC Ultra Premium Collection",
-  "preis_eur": null,
+  "preis_eur": 418.19,
   "quellen": [
+   {
+    "datum": "2026-12-10T01:48:15Z",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVVkyNnJQVFJWbWVaR1N1RXBMNUlLaHFLc0djOTEyTlFIX2tmQ29mamN1M2tweUtvRzg0U24wekU4ZmdWdnhRYXNqd00wZUpvRXNSVGNBbkJabWFnSVFRRVJmWnYzX2FORDZuX1ljVXRwa3hqd09oR01XRmJmaExZT3VzV2VlSGcwREdQV2xhenQ5ZEpo?oc=5",
+    "quelle": "Mashable",
+    "status": "nachschub",
+    "titel": "The Pokémon TCG 30th Celebration Ultra-Premium Collection is back in stock at Amazon: Shop for $454.99"
+   },
    {
     "datum": "2026-12-03T11:21:36Z",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRW9NSldlLUZURURQTWgxcER3blVSOGVfMm1wLVNfNHBJZjRsaEo1eVRqaUlFSzlMVlpRVU5ycFdjNl9zVHNveFoyR1FOYi1HRG9xV1gtV0wxMHFCdzRmSVFvS28xVklrX0NNSkJyeGNTYmUwcUtpQVlxX3E5VDN2OUg5NHlNN0RxWWI0OHl3TlFKOUtF?oc=5",
@@ -959,13 +966,6 @@
     "quelle": "Mashable",
     "status": "nachschub",
     "titel": "The Pokémon TCG 30th Celebration Ultra-Premium Collection is finally back in stock at Amazon: Shop this weekend"
-   },
-   {
-    "datum": "2026-11-21T10:32:51Z",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPemdBZmdQMm9RS3JBclZQWlVPeWp6NXlrWDhyQlNEcXBaX2FTUWotbVNKdjFwVnZ2dlVMaFRISFhwendpSjItRzdZWHg2YTgxU1hta3VadUxjVEVsZExDMEVscjU2QTZMTVJDZVllRzNQSHVlZTFtNzdZdTgwUEY2a1VhemVZMEdSOU8yS2pWVnVzaWVQQVhnbGYyYmtYNkE?oc=5",
-    "quelle": "Mashable",
-    "status": "nachschub",
-    "titel": "Pokémon TCG 30th Celebration Ultra-Premium Collections restock retailers: Where to buy"
    }
   ],
   "rating": {

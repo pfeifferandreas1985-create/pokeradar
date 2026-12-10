@@ -1,5 +1,45 @@
 [
  {
+  "datum": "2026-12-09T19:37:02Z",
+  "fake_risiko": true,
+  "haendler": null,
+  "hype": 10,
+  "id": "02c5e7796888fe6f",
+  "kurz": "PTB 30. Jubiläum vorbestellbar mit Limit 4 pro Person",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://www.mydealz.de/deals/pokemon-top-trainer-box-30-jahre-pokemon-center-edition-limit-4-stuck-pro-person-2892495?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-top-trainer-box-30-jahre-pokemon-center-edition-limit-4-stuck-pro-person-2892495",
+  "markt": {
+   "ch30": -40.4,
+   "ch7": -17.8,
+   "hoch": 416.1,
+   "id": 895552,
+   "low": 194,
+   "name": "30th Celebration Pokémon Center Elite Trainer Box",
+   "trend": 246.79
+  },
+  "preis": 70.74,
+  "preis_eur": 70.74,
+  "produkt": "30th Celebration Pokémon Center Elite Trainer Box",
+  "pruefen": "Unbekannter Shop – Fake-Shop-Risiko: Impressum, Bewertungen und Zahlart prüfen",
+  "quelle": "mydealz",
+  "rabatt": 71.3,
+  "rating": {
+   "gruende": [
+    "71 % unter Cardmarket-Trend (70,74 € statt 246,79 €)",
+    "Marktpreis fällt gerade (−18 % in 7 Tagen)",
+    "Begehrtes Produkt (Hype 10/10)"
+   ],
+   "sterne": 4,
+   "urteil": "Lohnt sich"
+  },
+  "sprache": "de",
+  "status": "vorbestellbar",
+  "titel": "Pokemon Top Trainer Box 30 Jahre (Pokemon Center Edition) -Limit 4 Stück pro Person",
+  "typ": "etb",
+  "waehrung": "EUR"
+ },
+ {
   "datum": "2026-12-09T07:20:47Z",
   "fake_risiko": false,
   "haendler": "Amazon",
@@ -1400,45 +1440,6 @@
   "titel": "Best Pokémon TCG deal: Delta Reign Elite Trainer Box now under $100 on Amazon",
   "typ": "etb",
   "waehrung": "EUR"
- },
- {
-  "datum": "2026-11-09T14:29:42Z",
-  "fake_risiko": false,
-  "haendler": "Amazon",
-  "hype": 7,
-  "id": "ed42040f2b6dad72",
-  "kurz": "Delta Reign-Display-Box mit Tiefpreis bei Amazon",
-  "liefertermin": null,
-  "lieferwelle": null,
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPamkxa1Jfc05BcjY0R3hDQ3BLQ2RUajFLVnRYcmUwbklBWW9tMGZpWngyc1lDbUdzNTM0SnZyeTV1ZlNJcERDT3ZzZ1N5cTU1Q3pIVU8waU9UZTVjYjRQeGU1bHpMR09jMFJzNWlFNTVLNmxzMmVGNFF6RWtnQ0VWbkNxSnVaWW4tZHFqSUw2bVdtc3RSckFISG9pQjlZQUw5?oc=5",
-  "markt": {
-   "ch30": -13.0,
-   "ch7": -2.9,
-   "hoch": 234.3,
-   "id": 903956,
-   "low": 178.9,
-   "name": "Delta Reign Booster Box",
-   "trend": 203.87
-  },
-  "preis": 15.0,
-  "preis_eur": 13.43,
-  "produkt": "Delta Reign Booster Box",
-  "pruefen": "Prüfen, ob es genau diese Box ist (keine Neuauflage, kein leerer Karton)",
-  "quelle": "Mashable",
-  "rabatt": 93.4,
-  "rating": {
-   "gruende": [
-    "93 % unter Cardmarket-Trend (13,43 € statt 203,87 €)",
-    "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
-   ],
-   "sterne": 4,
-   "urteil": "Lohnt sich"
-  },
-  "sprache": "en",
-  "status": "angebot",
-  "titel": "The Pokémon TCG Delta Reign Booster Display Box hits best-ever price at Amazon — save $15",
-  "typ": "display",
-  "waehrung": "USD"
  },
  {
   "datum": "2026-11-23T22:21:31Z",
