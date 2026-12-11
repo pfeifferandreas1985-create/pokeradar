@@ -1,5 +1,35 @@
 [
  {
+  "datum": "2026-12-11T09:35:25Z",
+  "fake_risiko": false,
+  "haendler": "Kaufland",
+  "hype": 7,
+  "id": "347c4666e12263ca",
+  "kurz": "UPC-30-Jahre-Box für 199€ im Kaufland – Angebot mit Nachfrage",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://www.mydealz.de/deals/pokemon-upc-30-jahre-box-tag-nacht-ab-sofort-kaufland-neckarsulm-2893424?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-upc-30-jahre-box-tag-nacht-ab-sofort-kaufland-neckarsulm-2893424",
+  "markt": null,
+  "preis": 199.0,
+  "preis_eur": 199.0,
+  "produkt": "30 Jahre Pokémon UPC Box",
+  "pruefen": null,
+  "quelle": "mydealz",
+  "rabatt": null,
+  "rating": {
+   "gruende": [
+    "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen"
+   ],
+   "sterne": 2,
+   "urteil": "Abwarten"
+  },
+  "sprache": "de",
+  "status": "angebot",
+  "titel": "[Kaufland Neckarsulm] Pokémon UPC 30 Jahre Box Tag + Nacht ab sofort",
+  "typ": "upc",
+  "waehrung": "EUR"
+ },
+ {
   "datum": "2026-12-10T08:50:50Z",
   "fake_risiko": false,
   "haendler": "Pokemon",

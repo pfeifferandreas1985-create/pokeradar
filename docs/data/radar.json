@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "datum": "2026-12-11T09:35:25Z",
+   "fake_risiko": false,
+   "haendler": "Kaufland",
+   "hype": 7,
+   "id": "347c4666e12263ca",
+   "kurz": "UPC-30-Jahre-Box für 199€ im Kaufland – Angebot mit Nachfrage",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "link": "https://www.mydealz.de/deals/pokemon-upc-30-jahre-box-tag-nacht-ab-sofort-kaufland-neckarsulm-2893424?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-upc-30-jahre-box-tag-nacht-ab-sofort-kaufland-neckarsulm-2893424",
+   "markt": null,
+   "preis": 199.0,
+   "preis_eur": 199.0,
+   "produkt": "30 Jahre Pokémon UPC Box",
+   "pruefen": null,
+   "quelle": "mydealz",
+   "rabatt": null,
+   "rating": {
+    "gruende": [
+     "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen"
+    ],
+    "sterne": 2,
+    "urteil": "Abwarten"
+   },
+   "sprache": "de",
+   "status": "angebot",
+   "titel": "[Kaufland Neckarsulm] Pokémon UPC 30 Jahre Box Tag + Nacht ab sofort",
+   "typ": "upc",
+   "waehrung": "EUR"
+  },
+  {
    "datum": "2026-12-10T08:50:50Z",
    "fake_risiko": false,
    "haendler": "Pokemon",
@@ -1684,29 +1714,57 @@
    "titel": "The Pokémon TCG Chaos Rising Booster Display Box is back under $210 on Amazon",
    "trend": "faellt",
    "typ": "display"
-  },
-  {
-   "datum": "2026-11-10T22:00:00Z",
-   "id": "838dacbbbf8744a6",
-   "kurz": "Pokémon TCG’s Delta Reign Elite Trainer Box Is Already Down to Almost Market Price Across Walmart & Amazon",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLVZsTy1GUlA4Y1U2U2x4V3NLYkJHd2g0Q050ZjhRa3A5c09RNFpmMmZmamQ2TzNadkE0c09Scnk1aU5ReUxoVjFBTnI2M1RBQkZIMmtjNlpxbWttV0hmVmdJbTRUbmgzekhKSzBUeERYa2VPNTdZU3I0bjdZa3NCZTU0NUUxNEZMVXQ3NGpvZzJ3d0ZVLUE?oc=5",
-   "markt": {
-    "ch30": -19.8,
-    "ch7": -10.4,
-    "hoch": 102.27,
-    "id": 903955,
-    "low": 55,
-    "name": "Delta Reign Elite Trainer Box",
-    "trend": 80.99
-   },
-   "quelle": "IGN",
-   "sprache": "en",
-   "titel": "Pokémon TCG’s Delta Reign Elite Trainer Box Is Already Down to Almost Market Price Across Walmart & Amazon",
-   "trend": null,
-   "typ": "etb"
   }
  ],
  "produkte": [
+  {
+   "aktualisiert": "2026-12-11T09:57:23Z",
+   "erstmals": "2026-12-11T09:57:23Z",
+   "gruende": [
+    "Jubiläumsset",
+    "limitiert",
+    "großer Fanhype"
+   ],
+   "haendler": "Walmart",
+   "hype": 9,
+   "key": "flowing-fists-etb-en",
+   "kurz": "Flowing Fists-ETB-Vorverkauf bei Walmart startet – begehrt und knapp",
+   "markt": {
+    "ch30": null,
+    "ch7": -1.3,
+    "hoch": 99.93,
+    "id": 924662,
+    "low": 69.89,
+    "name": "Flowing Fists Elite Trainer Box",
+    "trend": 89.45
+   },
+   "name": "Flowing Fists Elite Trainer Box",
+   "quellen": [
+    {
+     "datum": "2026-12-11T09:57:23Z",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdnp6eW8zTmxTMXdSbzlVcjFkcTk4Z0hZdHZGSklYT3ZNMTJxMFRkaFFQcXluNW1iM3hCek1XWDJ1Rldqd1ZVWXBEUmo3SlViRzBncmk1d2RjeHdvLWM1RHZ0ZWlkUmN0enR3aV9DNDVxdzhkeDJDZVlKYktLZFF4Z0RYRzctVm0zRThndmRGSWc1aG84Z3pNeUw1REQ4MVkxQTYtZkQ1SVM1YktpVnBUdjFqRi1BWE4weGIzYkwzc1hIV0tVUUZqb2g4ZnVSV1pIbnhCa3JQSnVBMHFIVjV0VnZQZ2JiT0xyazlET1JMS00yM3BNMnZibFQxQzhvOGdHOXRFaw?oc=5",
+     "quelle": "Dailyhunt",
+     "status": "vorbestellbar",
+     "titel": "Preorders for Pokémon TCGs Flowing Fists Elite Trainer Boxes are already on sale at Walmart"
+    }
+   ],
+   "rating": {
+    "gruende": [
+     "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg",
+     "Jubiläumsset",
+     "limitiert",
+     "großer Fanhype"
+    ],
+    "sterne": 5,
+    "urteil": "Top-Chance"
+   },
+   "set": "Flowing Fists",
+   "sprache": "en",
+   "stage": "vorbestellbar",
+   "typ": "etb",
+   "variante": null,
+   "vorverkauf_ab": "2026-12-09"
+  },
   {
    "aktualisiert": "2026-12-10T10:25:39Z",
    "erscheint_am": "2026-12-10",
