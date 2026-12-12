@@ -390,6 +390,53 @@
   "variante": null,
   "vorverkauf_ab": "2026-12-04"
  },
+ "30th-celebration-etb-de": {
+  "aktualisiert": "2026-12-10T08:00:00Z",
+  "erstmals": "2026-12-10T08:00:00Z",
+  "gemeldet": [],
+  "gruende": [
+   "limitiert",
+   "schnell ausverkauft",
+   "nur kurz verfügbar"
+  ],
+  "haendler": "Kaufland",
+  "hype": 10,
+  "key": "30th-celebration-etb-de",
+  "kurz": "30-Jahre-ETB für 55 EUR – schnell ausverkauft, knapp",
+  "markt": {
+   "ch30": -10.5,
+   "ch7": 1.4,
+   "hoch": 135.27,
+   "id": 895551,
+   "low": 77.99,
+   "name": "30th Celebration Elite Trainer Box",
+   "trend": 107.49
+  },
+  "name": "30th Celebration Elite Trainer Box",
+  "quellen": [
+   {
+    "datum": "2026-12-10T08:00:00Z",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONHpsMFJpU3IzV3F3TVVYYmpvWkg5SlRQRWdPd3BKWTNFNlo1NG84b2dMOVBJNHZPZW5vclFGVFNfOWNORDRGRGVHbFZGc0N6UVloYnZOMC1TY1dFeHJCemxvcU1ZcmhFbmJKRUxOTlpzMDFiQU1ib2RIZDNPLWNEUnhXeklPNEdKYU9PVkMxc0d1c2FfbElmY3FrNlBRTllBWmFVLTdEdVN4V3ctRmRDREdBRmZFaW9OVG56OENpMGJFZDliYnRLbnppY3E?oc=5",
+    "quelle": "Giga",
+    "status": "ausverkauft",
+    "titel": "Pokémon-Karten: Kaufland verkauft ab heute 30-Jahre-Top-Trainer-Box für 55 Euro"
+   }
+  ],
+  "rating": {
+   "gruende": [
+    "limitiert",
+    "schnell ausverkauft",
+    "nur kurz verfügbar"
+   ],
+   "sterne": 5,
+   "urteil": "Top-Chance"
+  },
+  "set": "30th Celebration",
+  "sprache": "de",
+  "stage": "ausverkauft",
+  "typ": "etb",
+  "variante": null
+ },
  "30th-celebration-etb-de-pokemon-center": {
   "aktualisiert": "2026-12-10T10:25:39Z",
   "erscheint_am": "2026-12-10",
@@ -1935,6 +1982,59 @@
   "typ": "etb",
   "variante": null,
   "vorverkauf_ab": "2026-09-28"
+ },
+ "flowing-fists-etb-de": {
+  "aktualisiert": "2026-12-11T09:58:24Z",
+  "erstmals": "2026-12-11T09:58:24Z",
+  "gemeldet": [
+   "vorbestellbar"
+  ],
+  "gruende": [
+   "Jubiläums-Set",
+   "limitierte Auflage",
+   "hochbegehrt"
+  ],
+  "haendler": "Walmart",
+  "hype": 9,
+  "key": "flowing-fists-etb-de",
+  "kurz": "Flowing Fists-ETB vorbestellbar bei Walmart – knapp und begehrt",
+  "liefertermin": "2027-01-15",
+  "lieferwelle": 1,
+  "markt": {
+   "ch30": null,
+   "ch7": -1.5,
+   "hoch": 99.93,
+   "id": 924662,
+   "low": 69.89,
+   "name": "Flowing Fists Elite Trainer Box",
+   "trend": 88.15
+  },
+  "name": "Flowing Fists Elite Trainer Box",
+  "quellen": [
+   {
+    "datum": "2026-12-11T09:58:24Z",
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxObUdVOGU1OHVUbkE4XzdlU05IMWNQOEltQ29pZjhSN3BPQWpEY3hBQ3FtZkhBblJCSF9iVEUzUG9aRDFvWUkzcFljQ2RZbEVISWwtS0U1c0tIWjFsWTRzd2JmeXVkQ0twaVdIZ1hycGpOWWJrbmJiVklzMUhvZUhrYjZjRjNET19Yd1c4TlBPNDFhLTVFaUhEUWNWYmJFZWM0VUZiVmd5YkNCSldoa2xOM0FYRG52akZQMEwxcUlfekFQRkNtQXJKRVczR3NrOGRQalM1TkdWeGJlQmJFV2k2MUJNSF9oWVZpaU9GdWxQam5SYlVlVEJjaEJGVkpMRGxPeHNoMUV3?oc=5",
+    "quelle": "Dailyhunt",
+    "status": "vorbestellbar",
+    "titel": "Preorders for Pokémon TCGs Flowing Fists Elite Trainer Boxes are already on sale at Walmart"
+   }
+  ],
+  "rating": {
+   "gruende": [
+    "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg",
+    "Jubiläums-Set",
+    "limitierte Auflage",
+    "hochbegehrt"
+   ],
+   "sterne": 5,
+   "urteil": "Top-Chance"
+  },
+  "set": "Flowing Fists",
+  "sprache": "de",
+  "stage": "vorbestellbar",
+  "typ": "etb",
+  "variante": null,
+  "vorverkauf_ab": "2026-12-11"
  },
  "flowing-fists-etb-en": {
   "aktualisiert": "2026-12-11T09:57:23Z",

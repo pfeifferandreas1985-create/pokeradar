@@ -1,6 +1,45 @@
 {
  "deals": [
   {
+   "datum": "2026-12-11T06:38:09Z",
+   "fake_risiko": false,
+   "haendler": null,
+   "hype": 7,
+   "id": "67e82aa8d8b1e79a",
+   "kurz": "Chaos Rising Display Box unter 200 USD – günstig und begehrt",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeTd3dTd5bTdPZVRVSmptakRmNHpIdllyME9XVGdpc3ZNMVdEaXJPUlVRSm5HeVBtZkJKcFZIUkFPS1VtM0cyS0pXcWVwSnlLSmhyUmxzRlNHdkZ3R2V5MWZyYVQ5bGRjUHRncUxyY2dxUHFzV1puX29FcEM1V0VaM0MtN1hzRHlW?oc=5",
+   "markt": {
+    "ch30": -7.6,
+    "ch7": -0.6,
+    "hoch": 186.56,
+    "id": 877295,
+    "low": 130,
+    "name": "Chaos Rising Booster Box",
+    "trend": 167.08
+   },
+   "preis": 199.99,
+   "preis_eur": 184.83,
+   "produkt": "Chaos Rising Booster Box",
+   "pruefen": null,
+   "quelle": "Mashable",
+   "rabatt": -10.6,
+   "rating": {
+    "gruende": [
+     "Kein Vorteil: 184,83 € liegt über dem Cardmarket-Trend (167,08 €)",
+     "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
+    ],
+    "sterne": 1,
+    "urteil": "Eher nicht"
+   },
+   "sprache": "en",
+   "status": "angebot",
+   "titel": "Best Pokémon TCG deal: Chaos Rising Booster Display Box back below $200",
+   "typ": "display",
+   "waehrung": "USD"
+  },
+  {
    "datum": "2026-12-11T09:35:25Z",
    "fake_risiko": false,
    "haendler": "Kaufland",
@@ -1349,83 +1388,6 @@
    "waehrung": "EUR"
   },
   {
-   "datum": "2026-11-11T20:53:58Z",
-   "fake_risiko": false,
-   "haendler": "Netto",
-   "hype": 9,
-   "id": "dfa81810f8fce3cb",
-   "kurz": "30. Jubiläum-ETB bei Netto für 128,99€ nach Gutschein",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "link": "https://www.mydealz.de/deals/pokemon-30-jahre-etb-englisch-2869416",
-   "markt": {
-    "ch30": -7.9,
-    "ch7": -0.8,
-    "hoch": 135.27,
-    "id": 895551,
-    "low": 90,
-    "name": "30th Celebration Elite Trainer Box",
-    "trend": 120.16
-   },
-   "preis": 128.99,
-   "preis_eur": 128.99,
-   "produkt": "30th Celebration Elite Trainer Box",
-   "pruefen": null,
-   "quelle": "mydealz",
-   "rabatt": -7.3,
-   "rating": {
-    "gruende": [
-     "Kein Vorteil: 128,99 € liegt über dem Cardmarket-Trend (120,16 €)",
-     "Begehrtes Produkt (Hype 9/10)"
-    ],
-    "sterne": 1,
-    "urteil": "Eher nicht"
-   },
-   "sprache": "de",
-   "status": "angebot",
-   "titel": "Pokemon 30 Jahre ETB Englisch",
-   "typ": "etb",
-   "waehrung": "EUR"
-  },
-  {
-   "datum": "2026-11-11T14:11:04Z",
-   "fake_risiko": false,
-   "haendler": "Amazon",
-   "hype": 5,
-   "id": "6346e255ff717d05",
-   "kurz": "18er Booster-Display Karmesin & Purpur für 89,82€ – fairer Zugang via Einladung.",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "link": "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-boosterpack-display-karmesin-purpur-sturmische-funken-enthalt-18-boosterpacks-einladung-2869088",
-   "markt": {
-    "ch30": -3.3,
-    "ch7": 0.0,
-    "hoch": 152.34,
-    "id": 784951,
-    "low": 125,
-    "name": "Surging Sparks Booster Box (18 Boosters)",
-    "trend": 147.32
-   },
-   "preis": 89.82,
-   "preis_eur": 89.82,
-   "produkt": "Surging Sparks Booster Box (18 Boosters)",
-   "pruefen": null,
-   "quelle": "mydealz",
-   "rabatt": 39.0,
-   "rating": {
-    "gruende": [
-     "39 % unter Cardmarket-Trend (89,82 € statt 147,32 €)"
-    ],
-    "sterne": 5,
-    "urteil": "Top-Chance"
-   },
-   "sprache": "de",
-   "status": "angebot",
-   "titel": "Pokémon-Sammelkartenspiel: Boosterpack-Display Karmesin & Purpur – Stürmische Funken (enthält 18 Boosterpacks) (Einladung)",
-   "typ": "display",
-   "waehrung": "EUR"
-  },
-  {
    "datum": "2026-11-23T09:35:31Z",
    "fake_risiko": false,
    "haendler": "Amazon",
@@ -1718,6 +1680,56 @@
  ],
  "produkte": [
   {
+   "aktualisiert": "2026-12-11T09:58:24Z",
+   "erstmals": "2026-12-11T09:58:24Z",
+   "gruende": [
+    "Jubiläums-Set",
+    "limitierte Auflage",
+    "hochbegehrt"
+   ],
+   "haendler": "Walmart",
+   "hype": 9,
+   "key": "flowing-fists-etb-de",
+   "kurz": "Flowing Fists-ETB vorbestellbar bei Walmart – knapp und begehrt",
+   "liefertermin": "2027-01-15",
+   "lieferwelle": 1,
+   "markt": {
+    "ch30": null,
+    "ch7": -1.5,
+    "hoch": 99.93,
+    "id": 924662,
+    "low": 69.89,
+    "name": "Flowing Fists Elite Trainer Box",
+    "trend": 88.15
+   },
+   "name": "Flowing Fists Elite Trainer Box",
+   "quellen": [
+    {
+     "datum": "2026-12-11T09:58:24Z",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxObUdVOGU1OHVUbkE4XzdlU05IMWNQOEltQ29pZjhSN3BPQWpEY3hBQ3FtZkhBblJCSF9iVEUzUG9aRDFvWUkzcFljQ2RZbEVISWwtS0U1c0tIWjFsWTRzd2JmeXVkQ0twaVdIZ1hycGpOWWJrbmJiVklzMUhvZUhrYjZjRjNET19Yd1c4TlBPNDFhLTVFaUhEUWNWYmJFZWM0VUZiVmd5YkNCSldoa2xOM0FYRG52akZQMEwxcUlfekFQRkNtQXJKRVczR3NrOGRQalM1TkdWeGJlQmJFV2k2MUJNSF9oWVZpaU9GdWxQam5SYlVlVEJjaEJGVkpMRGxPeHNoMUV3?oc=5",
+     "quelle": "Dailyhunt",
+     "status": "vorbestellbar",
+     "titel": "Preorders for Pokémon TCGs Flowing Fists Elite Trainer Boxes are already on sale at Walmart"
+    }
+   ],
+   "rating": {
+    "gruende": [
+     "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg",
+     "Jubiläums-Set",
+     "limitierte Auflage",
+     "hochbegehrt"
+    ],
+    "sterne": 5,
+    "urteil": "Top-Chance"
+   },
+   "set": "Flowing Fists",
+   "sprache": "de",
+   "stage": "vorbestellbar",
+   "typ": "etb",
+   "variante": null,
+   "vorverkauf_ab": "2026-12-11"
+  },
+  {
    "aktualisiert": "2026-12-11T09:57:23Z",
    "erstmals": "2026-12-11T09:57:23Z",
    "gruende": [
@@ -1866,6 +1878,52 @@
    "typ": "etb",
    "variante": null,
    "vorverkauf_ab": "2026-10-03"
+  },
+  {
+   "aktualisiert": "2026-12-10T08:00:00Z",
+   "erstmals": "2026-12-10T08:00:00Z",
+   "gruende": [
+    "limitiert",
+    "schnell ausverkauft",
+    "nur kurz verfügbar"
+   ],
+   "haendler": "Kaufland",
+   "hype": 10,
+   "key": "30th-celebration-etb-de",
+   "kurz": "30-Jahre-ETB für 55 EUR – schnell ausverkauft, knapp",
+   "markt": {
+    "ch30": -10.5,
+    "ch7": 1.4,
+    "hoch": 135.27,
+    "id": 895551,
+    "low": 77.99,
+    "name": "30th Celebration Elite Trainer Box",
+    "trend": 107.49
+   },
+   "name": "30th Celebration Elite Trainer Box",
+   "quellen": [
+    {
+     "datum": "2026-12-10T08:00:00Z",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONHpsMFJpU3IzV3F3TVVYYmpvWkg5SlRQRWdPd3BKWTNFNlo1NG84b2dMOVBJNHZPZW5vclFGVFNfOWNORDRGRGVHbFZGc0N6UVloYnZOMC1TY1dFeHJCemxvcU1ZcmhFbmJKRUxOTlpzMDFiQU1ib2RIZDNPLWNEUnhXeklPNEdKYU9PVkMxc0d1c2FfbElmY3FrNlBRTllBWmFVLTdEdVN4V3ctRmRDREdBRmZFaW9OVG56OENpMGJFZDliYnRLbnppY3E?oc=5",
+     "quelle": "Giga",
+     "status": "ausverkauft",
+     "titel": "Pokémon-Karten: Kaufland verkauft ab heute 30-Jahre-Top-Trainer-Box für 55 Euro"
+    }
+   ],
+   "rating": {
+    "gruende": [
+     "limitiert",
+     "schnell ausverkauft",
+     "nur kurz verfügbar"
+    ],
+    "sterne": 5,
+    "urteil": "Top-Chance"
+   },
+   "set": "30th Celebration",
+   "sprache": "de",
+   "stage": "ausverkauft",
+   "typ": "etb",
+   "variante": null
   },
   {
    "aktualisiert": "2026-12-10T01:48:15Z",
