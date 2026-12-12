@@ -1,6 +1,37 @@
 {
  "deals": [
   {
+   "datum": "2026-12-12T08:21:42Z",
+   "fake_risiko": false,
+   "haendler": "Costco",
+   "hype": 4,
+   "id": "67113e008e4f8555",
+   "kurz": "SPC-Boxe im Costco-Geschäft für 65,98 GBP erhältlich",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "link": "https://www.hotukdeals.com/deals/pokemon-tcg-prismatic-evolutions-super-premium-collection-costco-gloucester-instore-5062799?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-tcg-prismatic-evolutions-super-premium-collection-costco-gloucester-instore-5062799",
+   "markt": null,
+   "preis": 65.98,
+   "preis_eur": 79.01,
+   "produkt": "Prismatic Evolutions Super Premium Collection",
+   "pruefen": null,
+   "quelle": "hotukdeals",
+   "rabatt": null,
+   "rating": {
+    "gruende": [
+     "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen",
+     "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
+    ],
+    "sterne": 1,
+    "urteil": "Eher nicht"
+   },
+   "sprache": "en",
+   "status": "angebot",
+   "titel": "Pokémon TCG - Prismatic Evolutions Super Premium Collection - Gloucester Instore",
+   "typ": "upc",
+   "waehrung": "GBP"
+  },
+  {
    "datum": "2026-12-11T06:38:09Z",
    "fake_risiko": false,
    "haendler": null,
@@ -1345,45 +1376,6 @@
    "sprache": "de",
    "status": "angebot",
    "titel": "Pokémon Sammelkartenspiel: Premium Kollektion 30 Jahre: Ditto (Amazon Einladung)",
-   "typ": "display",
-   "waehrung": "EUR"
-  },
-  {
-   "datum": "2026-11-12T16:00:42Z",
-   "fake_risiko": false,
-   "haendler": "Amazon.co.jp",
-   "hype": 9,
-   "id": "39b35462c1359c58",
-   "kurz": "30. Jubiläums-Deck-Set mit Nachtara und Psiana nur per Einladung bei Amazon JP.",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "link": "https://www.mydealz.de/deals/pokemon-30th-celebration-premium-deck-set-nachtara-psiana-amazon-jp-einladung-2870011",
-   "markt": {
-    "ch30": -11.4,
-    "ch7": -9.6,
-    "hoch": 165.74,
-    "id": 891464,
-    "low": 84.49,
-    "name": "30th Celebration JP Booster Box",
-    "trend": 140.22
-   },
-   "preis": 34.97,
-   "preis_eur": 34.97,
-   "produkt": "30th Celebration JP Booster Box",
-   "pruefen": "Prüfen, ob es genau diese Box ist (keine Neuauflage, kein leerer Karton)",
-   "quelle": "mydealz",
-   "rabatt": 75.1,
-   "rating": {
-    "gruende": [
-     "75 % unter Cardmarket-Trend (34,97 € statt 140,22 €)",
-     "Begehrtes Produkt (Hype 9/10)"
-    ],
-    "sterne": 5,
-    "urteil": "Top-Chance"
-   },
-   "sprache": "jp",
-   "status": "angebot",
-   "titel": "Pokemon 30th Celebration Premium Deck Set Nachtara Psiana (Amazon JP / Einladung)",
    "typ": "display",
    "waehrung": "EUR"
   },
