@@ -2045,23 +2045,31 @@
   "gruende": [
    "Jubiläumsset",
    "limitiert",
-   "großer Fanhype"
+   "großer Fanhype",
+   "neues Set"
   ],
   "haendler": "Walmart",
   "hype": 9,
   "key": "flowing-fists-etb-en",
-  "kurz": "Flowing Fists-ETB-Vorverkauf bei Walmart startet – begehrt und knapp",
+  "kurz": "Elite Trainer Box Flowing Fists vorbestellbar bei Walmart – hoher Hype",
   "markt": {
    "ch30": null,
-   "ch7": -1.3,
+   "ch7": -1.5,
    "hoch": 99.93,
    "id": 924662,
-   "low": 69.89,
+   "low": 69.29,
    "name": "Flowing Fists Elite Trainer Box",
-   "trend": 89.45
+   "trend": 88.15
   },
   "name": "Flowing Fists Elite Trainer Box",
   "quellen": [
+   {
+    "datum": "2026-12-11T08:58:55Z",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbFdPSHFReGRzNXlTNlhFSlQ2NHNSTmN2N3VpM3hvSk9sUUpMTVZ3WU9QcHhzdDlwaGMya0s2NE5VWm5GcjhGcTlhQzFLX1JKVjA3MWk4MnkyVkhaUHJEd19icUczUXJqUEdWUXl5NldTWWhOS1JTcEpzSTBEeUJwYlc2T2EtS2hmU29EcUowT3M?oc=5",
+    "quelle": "Yahoo",
+    "status": "vorbestellbar",
+    "titel": "Preorders for Pokémon TCG's Flowing Fists Elite Trainer Boxes are already on sale at Walmart"
+   },
    {
     "datum": "2026-12-11T09:57:23Z",
     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdnp6eW8zTmxTMXdSbzlVcjFkcTk4Z0hZdHZGSklYT3ZNMTJxMFRkaFFQcXluNW1iM3hCek1XWDJ1Rldqd1ZVWXBEUmo3SlViRzBncmk1d2RjeHdvLWM1RHZ0ZWlkUmN0enR3aV9DNDVxdzhkeDJDZVlKYktLZFF4Z0RYRzctVm0zRThndmRGSWc1aG84Z3pNeUw1REQ4MVkxQTYtZkQ1SVM1YktpVnBUdjFqRi1BWE4weGIzYkwzc1hIV0tVUUZqb2g4ZnVSV1pIbnhCa3JQSnVBMHFIVjV0VnZQZ2JiT0xyazlET1JMS00yM3BNMnZibFQxQzhvOGdHOXRFaw?oc=5",

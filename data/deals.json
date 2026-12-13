@@ -1,5 +1,35 @@
 [
  {
+  "datum": "2026-12-12T20:46:44Z",
+  "fake_risiko": false,
+  "haendler": "Amazon",
+  "hype": 7,
+  "id": "9d82adb32731de1e",
+  "kurz": "UPC 30 Jahre: Tag wieder verfügbar mit exklusiven Karten und Zubehör",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-ultra-premium-kollektion-30-jahre-tag-2-holografische-promokarten-30-boosterpacks-premiumzubehor-einladung-2894343?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-sammelkartenspiel-ultra-premium-kollektion-30-jahre-tag-2-holografische-promokarten-30-boosterpacks-premiumzubehor-einladung-2894343",
+  "markt": null,
+  "preis": 209.99,
+  "preis_eur": 209.99,
+  "produkt": "30 Years: Day Ultra-Premium-Kollektion",
+  "pruefen": null,
+  "quelle": "mydealz",
+  "rabatt": null,
+  "rating": {
+   "gruende": [
+    "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen"
+   ],
+   "sterne": 2,
+   "urteil": "Abwarten"
+  },
+  "sprache": "de",
+  "status": "angebot",
+  "titel": "Pokémon-Sammelkartenspiel: Ultra-Premium-Kollektion 30 Jahre: Tag | 2 holografische Promokarten, 30 Boosterpacks& PremiumZubehör | Einladung",
+  "typ": "upc",
+  "waehrung": "EUR"
+ },
+ {
   "datum": "2026-12-12T08:21:42Z",
   "fake_risiko": false,
   "haendler": "Costco",
