@@ -1,5 +1,43 @@
 [
  {
+  "datum": "2026-12-12T19:48:42Z",
+  "fake_risiko": false,
+  "haendler": "Diska",
+  "hype": 5,
+  "id": "aeb1e78f06c7666a",
+  "kurz": "[Diska] Pokémon Kartenspiel: Karmesin & Purpur - Maskerade im Zwielicht Top Trainer Box",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://www.mydealz.de/deals/diska-pokemon-tcg-karmesin-purpur-maskerade-im-zwielicht-top-trainer-box-2894321?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=diska-pokemon-tcg-karmesin-purpur-maskerade-im-zwielicht-top-trainer-box-2894321",
+  "markt": {
+   "ch30": 2.8,
+   "ch7": -1.7,
+   "hoch": 80.05,
+   "id": 761229,
+   "low": 46,
+   "name": "Twilight Masquerade Elite Trainer Box",
+   "trend": 76
+  },
+  "preis": 55.0,
+  "preis_eur": 55.0,
+  "produkt": "Twilight Masquerade Elite Trainer Box",
+  "pruefen": null,
+  "quelle": "mydealz",
+  "rabatt": 27.6,
+  "rating": {
+   "gruende": [
+    "28 % unter Cardmarket-Trend (55,00 € statt 76,00 €)"
+   ],
+   "sterne": 4,
+   "urteil": "Lohnt sich"
+  },
+  "sprache": "de",
+  "status": "angebot",
+  "titel": "[Diska] Pokémon Kartenspiel: Karmesin & Purpur - Maskerade im Zwielicht Top Trainer Box",
+  "typ": "etb",
+  "waehrung": "EUR"
+ },
+ {
   "datum": "2026-12-12T20:46:44Z",
   "fake_risiko": false,
   "haendler": "Amazon",
@@ -1336,76 +1374,6 @@
   "status": "angebot",
   "titel": "30 Jahre Pokémon: Ditto Premium-Kollektion für nur 49,99 Euro - anderswo doppelt so teuer",
   "typ": "upc",
-  "waehrung": "EUR"
- },
- {
-  "datum": "2026-11-13T13:07:23Z",
-  "fake_risiko": false,
-  "haendler": "Amazon",
-  "hype": 8,
-  "id": "30813cb541656ddd",
-  "kurz": "Ascended Heroes-ETB mit Tiefpreis – lohnt sich für Sammler.",
-  "liefertermin": null,
-  "lieferwelle": null,
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZThBMWp1RjJCWmt3am1ZcjcyT1JpUkxsdk8xZGVsLVZVT2prZFNUdkJRemtyQ0kzTGROV20tSjZJdHd6eDBjN0R0Rm5uN3pCcjVrSVQ2NnlJZHdRZmY4cWVPbzYwdnJrcGF3V3FVYi10RXNTZkNGa3BZYUJJQ0ZRS0JmUXZOZV9CN1VEbQ?oc=5",
-  "markt": {
-   "ch30": 0.2,
-   "ch7": 2.8,
-   "hoch": 132.06,
-   "id": 860574,
-   "low": 70,
-   "name": "Ascended Heroes Elite Trainer Box",
-   "trend": 126.21
-  },
-  "preis": 35.0,
-  "preis_eur": 31.67,
-  "produkt": "Ascended Heroes Elite Trainer Box",
-  "pruefen": "Prüfen, ob es genau diese Box ist (keine Neuauflage, kein leerer Karton)",
-  "quelle": "Yahoo",
-  "rabatt": 74.9,
-  "rating": {
-   "gruende": [
-    "75 % unter Cardmarket-Trend (31,67 € statt 126,21 €)",
-    "Begehrtes Produkt (Hype 8/10)",
-    "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
-   ],
-   "sterne": 4,
-   "urteil": "Lohnt sich"
-  },
-  "sprache": "en",
-  "status": "angebot",
-  "titel": "The Pokémon TCG Ascended Heroes Elite Trainer Box hits its lowest price in months — save $35",
-  "typ": "etb",
-  "waehrung": "USD"
- },
- {
-  "datum": "2026-11-13T15:00:33Z",
-  "fake_risiko": false,
-  "haendler": "Amazon",
-  "hype": 7,
-  "id": "668f87a1c9816c34",
-  "kurz": "Ditto-Booster-Box mit holografischen Karten auf Amazon",
-  "liefertermin": null,
-  "lieferwelle": null,
-  "link": "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-premium-kollektion-30-jahre-ditto-amazon-einladung-2870709",
-  "markt": null,
-  "preis": 49.99,
-  "preis_eur": 49.99,
-  "produkt": "30th Anniversary Booster-Box",
-  "pruefen": null,
-  "quelle": "mydealz",
-  "rabatt": null,
-  "rating": {
-   "gruende": [
-    "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen"
-   ],
-   "sterne": 2,
-   "urteil": "Abwarten"
-  },
-  "sprache": "de",
-  "status": "angebot",
-  "titel": "Pokémon Sammelkartenspiel: Premium Kollektion 30 Jahre: Ditto (Amazon Einladung)",
-  "typ": "display",
   "waehrung": "EUR"
  },
  {
