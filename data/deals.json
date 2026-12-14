@@ -1,5 +1,107 @@
 [
  {
+  "datum": "2026-12-14T10:00:00Z",
+  "fake_risiko": false,
+  "haendler": null,
+  "hype": 9,
+  "id": "e118fec20bcdb876",
+  "kurz": "Jubiläums-Display mit Tiefpreis von 4 Euro pro Booster",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUXpvUGVSTDY5U3drNFhnVDdLWEVlUlBKZThCYTRiM19ucF94RWJ4MXR0OEw4Z3JwN2JaYjdmQmtxOE9RLWVwaGtQM0hiNkZTakRCaWh3ak9UUnpwUUgxZnMxczdudnZDdlFPRXV6eTRVdS00OFFvMXFqeGxucUNnM09nNlJ3VlpfUW1CRU9aVmZROVppb2I5TGMwMXZTNWNxaUMxcUhGaUZJMW93dTdYVF9Sb3dKUWMyLS02cjM5YzdWdlpSb3dVNmVqRk1pdUowWVEwY3JPSGU1NGc?oc=5",
+  "markt": null,
+  "preis": 4.0,
+  "preis_eur": 4.0,
+  "produkt": "30 Years Pokémon Jubiläums-Display",
+  "pruefen": null,
+  "quelle": "PC Games Hardware",
+  "rabatt": null,
+  "rating": {
+   "gruende": [
+    "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen",
+    "Begehrtes Produkt (Hype 9/10)"
+   ],
+   "sterne": 3,
+   "urteil": "Interessant"
+  },
+  "sprache": "de",
+  "status": "angebot",
+  "titel": "30 Jahre Pokémon: Nicht mal 4 Euro pro Booster – Jubiläums-Display zum Tiefstpreis",
+  "typ": "display",
+  "waehrung": "EUR"
+ },
+ {
+  "datum": "2026-12-14T12:52:12Z",
+  "fake_risiko": false,
+  "haendler": "ROSSMANN",
+  "hype": 9,
+  "id": "e5ed8a8dc86a9358",
+  "kurz": "ETB-Box im Rossmann mit Nachschub, günstig und knapp.",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://www.mydealz.de/deals/lokal-oldenburgwardenburg-pokemon-sammelkartenspiel-30-jahre-jubilaum-top-trainer-box-2895320?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=lokal-oldenburgwardenburg-pokemon-sammelkartenspiel-30-jahre-jubilaum-top-trainer-box-2895320",
+  "markt": {
+   "ch30": -11.3,
+   "ch7": 0.7,
+   "hoch": 135.27,
+   "id": 895551,
+   "low": 78,
+   "name": "30th Celebration Elite Trainer Box",
+   "trend": 106.76
+  },
+  "preis": 55.0,
+  "preis_eur": 55.0,
+  "produkt": "30th Celebration Elite Trainer Box",
+  "pruefen": null,
+  "quelle": "mydealz",
+  "rabatt": 48.5,
+  "rating": {
+   "gruende": [
+    "48 % unter Cardmarket-Trend (55,00 € statt 106,76 €)",
+    "Begehrtes Produkt (Hype 9/10)"
+   ],
+   "sterne": 5,
+   "urteil": "Top-Chance"
+  },
+  "sprache": "de",
+  "status": "nachschub",
+  "titel": "(Lokal Oldenburg/Wardenburg) Pokemon Sammelkartenspiel 30 Jahre Jubiläum Top Trainer Box",
+  "typ": "etb",
+  "waehrung": "EUR"
+ },
+ {
+  "datum": "2026-12-14T12:55:01Z",
+  "fake_risiko": false,
+  "haendler": "Amazon",
+  "hype": 9,
+  "id": "09bb2ef667bb97a5",
+  "kurz": "30. Jubiläums-UPC mit Preisnachlass bei Amazon, knapp und begehrt.",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbmVfUFBQbFRJOUNLb0pkTHVhX3JydFBOaE5hYWZxTjRMcjYyRVpIUS1rZjNtWWpybzRyOUlxUER3Q1FPT1V0WDNrWmkzbGdaMGNuWnhpajhTRFMyOVRmRmV6QzB5YTZiekRkQWxULVd3NUJ1YklOVnhyMWtVNkVEQ2tCUWRMMzZwSkZ1RTdvdExsTy1Nanc?oc=5",
+  "markt": null,
+  "preis": 374.99,
+  "preis_eur": 346.57,
+  "produkt": "30th Celebration Ultra-Premium Collection",
+  "pruefen": null,
+  "quelle": "Mashable",
+  "rabatt": null,
+  "rating": {
+   "gruende": [
+    "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen",
+    "Begehrtes Produkt (Hype 9/10)",
+    "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
+   ],
+   "sterne": 2,
+   "urteil": "Abwarten"
+  },
+  "sprache": "en",
+  "status": "angebot",
+  "titel": "The Pokémon TCG 30th Celebration Ultra-Premium Collection gets a price cut at Amazon: Shop for $374.99",
+  "typ": "upc",
+  "waehrung": "USD"
+ },
+ {
   "datum": "2026-12-12T19:48:42Z",
   "fake_risiko": false,
   "haendler": "Diska",

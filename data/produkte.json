@@ -391,29 +391,40 @@
   "vorverkauf_ab": "2026-12-04"
  },
  "30th-celebration-etb-de": {
-  "aktualisiert": "2026-12-10T08:00:00Z",
+  "aktualisiert": "2026-12-14T12:52:12Z",
   "erstmals": "2026-12-10T08:00:00Z",
-  "gemeldet": [],
+  "gemeldet": [
+   "nachschub"
+  ],
   "gruende": [
    "limitiert",
    "schnell ausverkauft",
-   "nur kurz verfügbar"
+   "nur kurz verfügbar",
+   "nachschub im Laden"
   ],
-  "haendler": "Kaufland",
+  "haendler": "ROSSMANN",
   "hype": 10,
   "key": "30th-celebration-etb-de",
-  "kurz": "30-Jahre-ETB für 55 EUR – schnell ausverkauft, knapp",
+  "kurz": "ETB-Box im Rossmann mit Nachschub, günstig und knapp.",
   "markt": {
-   "ch30": -10.5,
-   "ch7": 1.4,
+   "ch30": -11.3,
+   "ch7": 0.7,
    "hoch": 135.27,
    "id": 895551,
-   "low": 77.99,
+   "low": 78,
    "name": "30th Celebration Elite Trainer Box",
-   "trend": 107.49
+   "trend": 106.76
   },
   "name": "30th Celebration Elite Trainer Box",
+  "preis_eur": 55.0,
   "quellen": [
+   {
+    "datum": "2026-12-14T12:52:12Z",
+    "link": "https://www.mydealz.de/deals/lokal-oldenburgwardenburg-pokemon-sammelkartenspiel-30-jahre-jubilaum-top-trainer-box-2895320?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=lokal-oldenburgwardenburg-pokemon-sammelkartenspiel-30-jahre-jubilaum-top-trainer-box-2895320",
+    "quelle": "mydealz",
+    "status": "nachschub",
+    "titel": "(Lokal Oldenburg/Wardenburg) Pokemon Sammelkartenspiel 30 Jahre Jubiläum Top Trainer Box"
+   },
    {
     "datum": "2026-12-10T08:00:00Z",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONHpsMFJpU3IzV3F3TVVYYmpvWkg5SlRQRWdPd3BKWTNFNlo1NG84b2dMOVBJNHZPZW5vclFGVFNfOWNORDRGRGVHbFZGc0N6UVloYnZOMC1TY1dFeHJCemxvcU1ZcmhFbmJKRUxOTlpzMDFiQU1ib2RIZDNPLWNEUnhXeklPNEdKYU9PVkMxc0d1c2FfbElmY3FrNlBRTllBWmFVLTdEdVN4V3ctRmRDREdBRmZFaW9OVG56OENpMGJFZDliYnRLbnppY3E?oc=5",
@@ -424,6 +435,7 @@
   ],
   "rating": {
    "gruende": [
+    "Nachschub – kurze Gelegenheit zum Originalpreis",
     "limitiert",
     "schnell ausverkauft",
     "nur kurz verfügbar"
@@ -433,7 +445,7 @@
   },
   "set": "30th Celebration",
   "sprache": "de",
-  "stage": "ausverkauft",
+  "stage": "nachschub",
   "typ": "etb",
   "variante": null
  },
