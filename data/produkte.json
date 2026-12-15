@@ -627,20 +627,28 @@
   "variante": "pokemon-center"
  },
  "30th-celebration-etb-jp": {
-  "aktualisiert": "2026-10-20T10:34:00Z",
+  "aktualisiert": "2026-12-15T09:07:03Z",
   "erstmals": "2026-10-20T10:34:00Z",
   "gemeldet": [],
   "gruende": [
    "30. Jubiläum",
    "Exklusiv",
-   "Vorverkauf via Draw"
+   "Vorverkauf via Draw",
+   "limitierte Wiederholung"
   ],
-  "haendler": "Amazon",
+  "haendler": "HoBi Station",
   "hype": 10,
   "key": "30th-celebration-etb-jp",
-  "kurz": "30. Jubiläums-ETB via Amazon-Draw, exklusiv",
+  "kurz": "30. Jubiläum-Box im Pokémon Center via Zufallswarteschlange, knapp und begehrt.",
   "name": "30th CELEBRATION Elite Trainer Box",
   "quellen": [
+   {
+    "datum": "2026-12-15T09:07:03Z",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3UGc3UHlidWlaaklBRHp2N2JfaG01NWZ5SHAyUjNWTW1pX1hZSzFGVjB6eURDbEpwMGlZ?oc=5",
+    "quelle": "Howl.Link",
+    "status": "vorbestellbar",
+    "titel": "【ポケカ】ホビーステーションで「30th CELEBRATION(再販)」抽選販売!12月17日23時59分締切・当選者は店頭で最大2BOX【応募条件まとめ】"
+   },
    {
     "datum": "2026-10-20T10:34:00Z",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mUUVSekJ2eVFhMlVsTDBwaGFWbUVfMG4tX25GTW1rVDNXLUtwSy1JSG94OTUzdmZESTJuZ1VObjlGNzdydHRwZmVjVXhkQXBEX2xmMTlDeFRHakR6MFpsdERSVUxaNlJOdXc?oc=5",
@@ -663,7 +671,8 @@
   "sprache": "jp",
   "stage": "vorbestellbar",
   "typ": "etb",
-  "variante": null
+  "variante": null,
+  "vorverkauf_ab": "2026-12-17"
  },
  "30th-celebration-etb-jp-pokemon-center": {
   "aktualisiert": "2026-12-04T23:15:03Z",
@@ -786,7 +795,7 @@
   "variante": null
  },
  "30th-celebration-upc-de": {
-  "aktualisiert": "2026-12-08T06:25:29Z",
+  "aktualisiert": "2026-12-15T06:07:19Z",
   "erstmals": "2026-11-16T10:05:25Z",
   "gemeldet": [
    "neu"
@@ -798,11 +807,18 @@
    "30-Jahres-Set, exklusiv, limitiert"
   ],
   "haendler": "Amazon",
-  "hype": 9,
+  "hype": 10,
   "key": "30th-celebration-upc-de",
-  "kurz": "30. Jubiläum-UPC angekündigt, lohnt sich für Sammler",
+  "kurz": "30. Jubiläum-UPC bei Amazon, große Nachfrage, knapp und begehrt.",
   "name": "30th Celebration Ultra-Premium-Kollektion",
   "quellen": [
+   {
+    "datum": "2026-12-15T06:07:19Z",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdkQ4c0FqQ2RTRTdvRmhLTzFBV3BWaDNPVE5YZTJKYWV2bDVIZ1lKNC03ZlBuRUV0NHN2TGlKQ1prajFTMjBUbGNHUXlHYkNibnpNVlYxRDIxeHA5RDFVa3lOSE9QMzRNSVNDRFVFU1JXMm5xbi1zT2dXSG50ZmwtS2RyOGlxWURYZjNGVW1HcVNpWEpFNklCdHZwajVMc0pFeExHWV9KdVpqYnFpUS1NOGZIa3NaQXo5c2hvTDJZMnVjd0N2TFlNZWJiQ21UdmtwUUtnVGhmcWE?oc=5",
+    "quelle": "Giga",
+    "status": "angekuendigt",
+    "titel": "Pokémon-Karten: Chance auf die 30-Jahre-Ultra-Premium-Kollektion Tag und Nacht bei Amazon"
+   },
    {
     "datum": "2026-12-08T06:25:29Z",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRGI5TjdheHhBUVU0T2FILWMxNWhmNUNrN3lXaVJIWXFZam1vNU5veXFrS21uNng2WDRGbUEteEtYSWtIcmZPUzhFSDc5WmpUQ2ltWU5MMlU4QVhVOTJzUDdMUEZtTkMxSjZzRWlSbmR2RXRqb0R3WEEtcGFEcmNYdVRiaWpsM3pVSUFaaHlKYXFOODdHRkZoQ25mRFcxTVR5OUNBS2dtNDNwQU01SGRYS3p5ZXpsM3pXZDFYMC1vbVBGS29Hcm9rclk3YzRpVkhNT24xT0ZQSzE?oc=5",
@@ -1995,6 +2011,61 @@
   "variante": null,
   "vorverkauf_ab": "2026-09-28"
  },
+ "flowing-fists-display-de": {
+  "aktualisiert": "2026-12-15T04:30:10Z",
+  "erscheint_am": "2027-02-01",
+  "erstmals": "2026-12-15T04:30:10Z",
+  "gemeldet": [
+   "vorbestellbar"
+  ],
+  "gruende": [
+   "neues Set",
+   "limitierte Vorbestellung",
+   "hochwertige Box"
+  ],
+  "haendler": "Pokémon Center",
+  "hype": 8,
+  "key": "flowing-fists-display-de",
+  "kurz": "Neues Set Flinke Fäuste vorbestellbar, Booster Bundle und Display mit Preis, knapp.",
+  "liefertermin": "2027-02-01",
+  "lieferwelle": 1,
+  "markt": {
+   "ch30": null,
+   "ch7": -0.2,
+   "hoch": 233.63,
+   "id": 924659,
+   "low": 192.5,
+   "name": "Flowing Fists Booster Box",
+   "trend": 232.93
+  },
+  "name": "Flowing Fists Booster Box",
+  "preis_eur": 27.99,
+  "quellen": [
+   {
+    "datum": "2026-12-15T04:30:10Z",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBERWg4bGM3NDhDMDFGR2RJX3d6cms5SldHQU5xTGU1UXVnN0V2aERUWUhXTDY5eU9mYjZsd1F2dnZ2RVZUcTQtX0xsSS1uMXU3RDRN?oc=5",
+    "quelle": "شبكة تواصل الإخبارية",
+    "status": "vorbestellbar",
+    "titel": "Flown Fists Release Date: Pokémon Center opens pre-orders for December 14"
+   }
+  ],
+  "rating": {
+   "gruende": [
+    "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg",
+    "neues Set",
+    "limitierte Vorbestellung",
+    "hochwertige Box"
+   ],
+   "sterne": 5,
+   "urteil": "Top-Chance"
+  },
+  "set": "Flowing Fists",
+  "sprache": "de",
+  "stage": "vorbestellbar",
+  "typ": "display",
+  "variante": null,
+  "vorverkauf_ab": "2026-12-14"
+ },
  "flowing-fists-etb-de": {
   "aktualisiert": "2026-12-11T09:58:24Z",
   "erstmals": "2026-12-11T09:58:24Z",
@@ -2106,6 +2177,55 @@
   "typ": "etb",
   "variante": null,
   "vorverkauf_ab": "2026-12-09"
+ },
+ "flowing-fists-etb-en-pokemon-center": {
+  "aktualisiert": "2026-12-14T17:36:09Z",
+  "erstmals": "2026-12-14T17:36:09Z",
+  "gemeldet": [
+   "vorbestellbar"
+  ],
+  "gruende": [
+   "Special-Set",
+   "12-Stunden-Warteschlange",
+   "hochbegehrt"
+  ],
+  "hype": 9,
+  "key": "flowing-fists-etb-en-pokemon-center",
+  "kurz": "Flowing Fists Vorverkauf auf Pokémon Center mit 12-Stunden-Warteschlange",
+  "liefertermin": "2027-01-15",
+  "lieferwelle": 1,
+  "markt": {
+   "id": 924661,
+   "low": 79.89,
+   "name": "Flowing Fists Pokémon Center Elite Trainer Box",
+   "trend": null
+  },
+  "name": "Flowing Fists Pokémon Center Elite Trainer Box",
+  "quellen": [
+   {
+    "datum": "2026-12-14T17:36:09Z",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOEItcVJDS2NIRy12N19OM1BYUHJYRHZkZTVsMTJZYXpDWlRjSXhSdVdHZ2NleFVOUTItVW11U1hQSHdJTzZ1X28yaWlKb2h1TWtHT3dQOGhfbkNQRWFCNkJEWVkwMU9VaGV2VVFoaGd1bVhsM1ZQd0VOUjJOaTdhRjdjSGRsSmU5QXN2VXNKSXVrUQ?oc=5",
+    "quelle": "Joseph Writer Anderson",
+    "status": "vorbestellbar",
+    "titel": "Flowing Fists Preorders Drop on Pokémon Center with 12-Hour Wait"
+   }
+  ],
+  "rating": {
+   "gruende": [
+    "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg",
+    "Special-Set",
+    "12-Stunden-Warteschlange",
+    "hochbegehrt"
+   ],
+   "sterne": 5,
+   "urteil": "Top-Chance"
+  },
+  "set": "Flowing Fists",
+  "sprache": "en",
+  "stage": "vorbestellbar",
+  "typ": "etb",
+  "variante": "pokemon-center",
+  "vorverkauf_ab": "2026-12-15"
  },
  "hadouki-kar-etb-jp-pokemon-center": {
   "aktualisiert": "2026-10-29T04:42:29Z",
@@ -2381,6 +2501,49 @@
   "typ": "display",
   "variante": null,
   "vorverkauf_ab": "2026-10-01"
+ },
+ "lucario-etb-en-pokemon-center": {
+  "aktualisiert": "2026-12-14T17:21:30Z",
+  "erstmals": "2026-12-14T17:21:30Z",
+  "gemeldet": [
+   "vorbestellbar"
+  ],
+  "gruende": [
+   "Jubiläums-Set",
+   "hochbegehrt",
+   "2027-Set"
+  ],
+  "hype": 10,
+  "key": "lucario-etb-en-pokemon-center",
+  "kurz": "Lucario-Set auf Pokémon Center vorbestellbar mit hohem Hype",
+  "liefertermin": "2027-01-15",
+  "lieferwelle": 1,
+  "name": "Lucario Pokémon Center-Box",
+  "quellen": [
+   {
+    "datum": "2026-12-14T17:21:30Z",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNjFxY3VMdE82VTJLNzlPQk5jbXE1VTZqbGNnaXhzeVhzQWZkMmFaalprREducXJ5MUhBeWxvXzc2S0xLVExwN2Vrajc4cG1sRlp3T1N6Q1gyMGNmUEVfOE12MDRmR2JUbE1HS29TV1JtREhXOEFOakZHd3F0YUNaTUw3MmUtazkwMnpacDlkLUpjX1U?oc=5",
+    "quelle": "Polygon.com",
+    "status": "vorbestellbar",
+    "titel": "Pokémon Center officially begins pre-orders for hyped 2027 Lucario TCG set"
+   }
+  ],
+  "rating": {
+   "gruende": [
+    "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg",
+    "Jubiläums-Set",
+    "hochbegehrt",
+    "2027-Set"
+   ],
+   "sterne": 5,
+   "urteil": "Top-Chance"
+  },
+  "set": "Lucario",
+  "sprache": "en",
+  "stage": "vorbestellbar",
+  "typ": "etb",
+  "variante": "pokemon-center",
+  "vorverkauf_ab": "2026-12-15"
  },
  "mega-dream-ex-etb-jp-pokemon-center": {
   "aktualisiert": "2026-10-14T15:48:54Z",
