@@ -1709,6 +1709,45 @@
  ],
  "produkte": [
   {
+   "aktualisiert": "2026-12-17T18:12:33Z",
+   "erstmals": "2026-12-17T18:12:33Z",
+   "gruende": [
+    "Lucario-Exklusiv",
+    "Pokémon Center-Box",
+    "limitiert"
+   ],
+   "hype": 9,
+   "key": "lucario-etb-de-pokemon-center",
+   "kurz": "Pokémon Center startet Vorbestellungen für Lucario-Box.",
+   "lieferwelle": 1,
+   "name": "Lucario Elite Trainer Box",
+   "quellen": [
+    {
+     "datum": "2026-12-17T18:12:33Z",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53eEpWSE10eXZfVmhBTjRGRkE1ek5XNmIwYjlLdVJrSHFFYnk1U3pSUXNEWnp6YTQtVGthdXFYaHJ1Sm40aDdDRHdmczdrN3BsNk5CQ0c2UzZXdDZjZmJTNHRoVlRaLXlJSW5BU3hTb1hCRUdxWXdQckNkdw?oc=5",
+     "quelle": "Smartphones 24",
+     "status": "vorbestellbar",
+     "titel": "Pokémon Center startet Vorbestellungen für Lucario-TCG 2027"
+    }
+   ],
+   "rating": {
+    "gruende": [
+     "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg",
+     "Lucario-Exklusiv",
+     "Pokémon Center-Box",
+     "limitiert"
+    ],
+    "sterne": 5,
+    "urteil": "Top-Chance"
+   },
+   "set": "Lucario",
+   "sprache": "de",
+   "stage": "vorbestellbar",
+   "typ": "etb",
+   "variante": "pokemon-center",
+   "vorverkauf_ab": "2026-12-17"
+  },
+  {
    "aktualisiert": "2026-12-15T09:07:03Z",
    "erstmals": "2026-10-20T10:34:00Z",
    "gruende": [
