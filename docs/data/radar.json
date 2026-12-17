@@ -1146,45 +1146,6 @@
    "waehrung": "EUR"
   },
   {
-   "datum": "2026-11-17T13:46:40Z",
-   "fake_risiko": false,
-   "haendler": "Amazon",
-   "hype": 7,
-   "id": "e4ad89754bd13493",
-   "kurz": "Delta Reign-Display-Box sinkt auf unter 215 USD bei Amazon.",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR0l5SW1kdGdGYW5QXzVIWWdLOUFsS29Belptbmc5emdYMGdNSExiTENIM2o1MUp1d2hQeUtxVDlRTWItMWt5MGl5MS1OVU4ydnJLWEFNNzQ1TWxCbzJvOFAtQURuYjhWUjFqRjFoVG14eTFkNEM2eFNBQk1MNDVfN3ZwRFlNbVVMMFF5c0xWT2JTZXhUSmpqOFA1XzJ0MGpVdFE?oc=5",
-   "markt": {
-    "ch30": -20.2,
-    "ch7": -9.6,
-    "hoch": 234.3,
-    "id": 903956,
-    "low": 130,
-    "name": "Delta Reign Booster Box",
-    "trend": 172.86
-   },
-   "preis": 215.0,
-   "preis_eur": 195.6,
-   "produkt": "Delta Reign Booster Box",
-   "pruefen": null,
-   "quelle": "Mashable",
-   "rabatt": -13.2,
-   "rating": {
-    "gruende": [
-     "Kein Vorteil: 195,60 € liegt über dem Cardmarket-Trend (172,86 €)",
-     "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
-    ],
-    "sterne": 1,
-    "urteil": "Eher nicht"
-   },
-   "sprache": "en",
-   "status": "angebot",
-   "titel": "Best Pokémon TCG deal: Delta Reign Booster Display Box quickly drops to below $215 on Amazon",
-   "typ": "display",
-   "waehrung": "USD"
-  },
-  {
    "datum": "2026-11-20T17:42:45Z",
    "fake_risiko": false,
    "haendler": "Cardcosmos",
@@ -1561,6 +1522,30 @@
   ]
  },
  "marktnews": [
+  {
+   "datum": "2026-12-17T04:10:00Z",
+   "id": "a9c6dcd034cf6323",
+   "kurz": "Neues Set: Preis stieg nach Veröffentlichung um 47,6%",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1JUzZUaTZrT0JnUjh3eEZ6OTNPdno2RFh1Um9mbFV2MUltandSX1ctNmRMNGJvbmI0bk1WQklOUVppN1BDVklWbUNNN2RjRzFRYWZvMTVySFphMjBQSUFiWjdjRzl0Q1dZdE9VWXlrS2VXQQ?oc=5",
+   "markt": null,
+   "quelle": "インサイド",
+   "sprache": "jp",
+   "titel": "【買取ホムラ調べ】新弾BOXの買取価格、発売1週間で最大47.6%変動 ― ワンピース「神の支配」・ポケカ「ハドウシーカー」など8弾を比較",
+   "trend": "steigt",
+   "typ": "display"
+  },
+  {
+   "datum": "2026-12-17T13:43:00Z",
+   "id": "53c84b9c2cb06682",
+   "kurz": "Chinesische 30-Jahre-Box mit Psiana und Nachtara wird stark vermarktet",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNd01uV3pKSXBPNlROTDNiUHkxTWRQY3BSOW4yaElaVElpV1Jkc1BOeURRMndMZFJQd1B3MFhyb0pkOHdMVDRzOWkyTkRQMlFiQ0c3QndPbDF0WlNaaVllS3pSemZSUDR2a0RDRkVYLS11Q3FadWNpa1pQNmpLT2VHNjk3djZLbWpCdl9rNUlTSFRfMXlONjZpTFlzdGhtemd5ZWFrdmNmUEZ0X3lTb2syYXduM0tZM2Z3Zk02d05XdjlLOUhVdGdQTWNoM0k1SFByVjA1dm1LNmdIZnBUYzIybDZObVY3RjlQaXJYWmdR?oc=5",
+   "markt": null,
+   "quelle": "Giga",
+   "sprache": "de",
+   "titel": "Pokémon-Karten: Netto verkauft chinesische 30-Jahre-Geschenkbox mit Psiana und Nachtara zum starken Preis",
+   "trend": "steigt",
+   "typ": "display"
+  },
   {
    "datum": "2026-12-06T08:00:00Z",
    "id": "9469e0d88ebc2f0d",
