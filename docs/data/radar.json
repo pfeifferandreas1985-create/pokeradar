@@ -1,6 +1,45 @@
 {
  "deals": [
   {
+   "datum": "2026-12-17T12:59:14Z",
+   "fake_risiko": false,
+   "haendler": "Walmart",
+   "hype": 7,
+   "id": "529dc0cd722a6673",
+   "kurz": "Delta Reign ETB bei Walmart unter Marktpreis, knapp und lohnt sich",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNGJQTmZ1S0ZJR3hjWlBMb0JiaFhsWnVReE9WS3dPQndCM01ubDMtNnQtTjdxZl9SaUVJejJvM1RGajgyRm14MnpLcG5Hc181cHJ4bkFPOTVtaW1hRjg5alBzMUhneUxldzFRZ056Z0ZMZUx3S1dFOUJScHpkMnFGTkZBeVN2aEVJbUVvWDh2YXBBUkpFQXR4TXJMREhfZVlpNG12eEJWd1NSaGI2QUVMSElLeFRtWldYMDhHZFdleV9yZ1dxTnBFZjk1czJaeDZkSHJrbi1YU2xXRjNiZ3Noa3Jrd0xpWnhoVTBGaFBwam90dTZPb1g1RE03NjNicVhvc1E?oc=5",
+   "markt": {
+    "ch30": -3.3,
+    "ch7": 0.2,
+    "hoch": 102.27,
+    "id": 903955,
+    "low": 46.1,
+    "name": "Delta Reign Elite Trainer Box",
+    "trend": 66.15
+   },
+   "preis": 75.0,
+   "preis_eur": 70.02,
+   "produkt": "Delta Reign Elite Trainer Box",
+   "pruefen": null,
+   "quelle": "Dailyhunt",
+   "rabatt": -5.9,
+   "rating": {
+    "gruende": [
+     "Kein Vorteil: 70,02 € liegt über dem Cardmarket-Trend (66,15 €)",
+     "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
+    ],
+    "sterne": 1,
+    "urteil": "Eher nicht"
+   },
+   "sprache": "en",
+   "status": "angebot",
+   "titel": "Pokémon TCGs Delta Reign Elite Trainer Box is under market price — save over $75 at Walmart",
+   "typ": "etb",
+   "waehrung": "USD"
+  },
+  {
    "datum": "2026-12-16T17:57:40Z",
    "fake_risiko": false,
    "haendler": "Amazon",
@@ -104,7 +143,7 @@
    "waehrung": "EUR"
   },
   {
-   "datum": "2026-12-14T12:52:12Z",
+   "datum": "2026-12-18T11:59:24Z",
    "fake_risiko": false,
    "haendler": "ROSSMANN",
    "hype": 9,
@@ -112,7 +151,7 @@
    "kurz": "ETB-Box im Rossmann mit Nachschub, günstig und knapp.",
    "liefertermin": null,
    "lieferwelle": null,
-   "link": "https://www.mydealz.de/deals/lokal-oldenburgwardenburg-pokemon-sammelkartenspiel-30-jahre-jubilaum-top-trainer-box-2895320?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=lokal-oldenburgwardenburg-pokemon-sammelkartenspiel-30-jahre-jubilaum-top-trainer-box-2895320",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ091WEtnSkFoS1RJdlhydmZMbFlxMGRuTVVtUVhXdE9VLXFSSXltOXdQUVQwMVZJdWlyVVdHNDBWc0lUUjhwaWluUHoxWWY0YkloZ2VraTdQRG5sWWZqR05ETm80RGpXeURFdkNNek4wQkxSVHh3bTJYUjlxUEJIa0g1cmd1WWdfVHNETA?oc=5",
    "markt": {
     "ch30": -11.3,
     "ch7": 0.7,
@@ -126,7 +165,7 @@
    "preis_eur": 55.0,
    "produkt": "30th Celebration Elite Trainer Box",
    "pruefen": null,
-   "quelle": "mydealz",
+   "quelle": "Mashable",
    "rabatt": 48.5,
    "rating": {
     "gruende": [
@@ -138,7 +177,7 @@
    },
    "sprache": "de",
    "status": "nachschub",
-   "titel": "(Lokal Oldenburg/Wardenburg) Pokemon Sammelkartenspiel 30 Jahre Jubiläum Top Trainer Box",
+   "titel": "Best Pokémon TCG deal: 30th Celebration ETB is almost $60 off at Walmart",
    "typ": "etb",
    "waehrung": "EUR"
   },
@@ -1353,44 +1392,6 @@
    "titel": "Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box for under $140 on Black Friday",
    "typ": "etb",
    "waehrung": "USD"
-  },
-  {
-   "datum": "2026-11-18T11:08:56Z",
-   "fake_risiko": false,
-   "haendler": "Kaufland",
-   "hype": 5,
-   "id": "ccc98286d7fe1044",
-   "kurz": "36er Display für 220,89 € – günstiger als Marktpreis",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "link": "https://www.mydealz.de/deals/kaufland-pokemon-karmesin-purpur-ewige-rivalen-36er-display-de-fur-22089-eur-inkl-versand-2874586",
-   "markt": {
-    "ch30": -4.3,
-    "ch7": -2.5,
-    "hoch": 305.82,
-    "id": 818574,
-    "low": 175,
-    "name": "Destined Rivals Booster Box",
-    "trend": 284.76
-   },
-   "preis": 220.89,
-   "preis_eur": 220.89,
-   "produkt": "Destined Rivals Booster Box",
-   "pruefen": null,
-   "quelle": "mydealz",
-   "rabatt": 22.4,
-   "rating": {
-    "gruende": [
-     "22 % unter Cardmarket-Trend (220,89 € statt 284,76 €)"
-    ],
-    "sterne": 3,
-    "urteil": "Interessant"
-   },
-   "sprache": "de",
-   "status": "angebot",
-   "titel": "[Kaufland] Pokémon Karmesin & Purpur – Ewige Rivalen 36er Display (DE) für 220,89 € inkl. Versand",
-   "typ": "display",
-   "waehrung": "EUR"
   },
   {
    "datum": "2026-11-23T09:35:31Z",
