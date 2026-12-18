@@ -1,5 +1,45 @@
 [
  {
+  "datum": "2026-12-17T12:13:18Z",
+  "id": "7fb0d38fda1bbe26",
+  "kurz": "Delta Reign-ETB unter Marktpreis bei Walmart, lohnt sich",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ24xNXN0bkdHcmo1QVJaNnRwOGlENzlRLXN4NV9xdGFDUmdVTld4NXFNRDZxRDdUM1ZiVTAzRWIwNURwY2RBUnFWRnpkcTdjeUpiYjBGMEVRUHBoYnRnSkR0VlBLMzMyOEVodU1pT1R1Tng5MUFBZzJVTS1ZU3lVMWJUeGV1eUxB?oc=5",
+  "markt": {
+   "ch30": -3.7,
+   "ch7": -0.3,
+   "hoch": 102.27,
+   "id": 903955,
+   "low": 49.5,
+   "name": "Delta Reign Elite Trainer Box",
+   "trend": 65.94
+  },
+  "quelle": "Yahoo",
+  "sprache": "en",
+  "titel": "Pokémon TCG's Delta Reign Elite Trainer Box is under market price — save over $75 at Walmart",
+  "trend": "steigt",
+  "typ": "etb"
+ },
+ {
+  "datum": "2026-12-18T12:00:57Z",
+  "id": "e3bc818c9249858b",
+  "kurz": "30. Jubiläums-ETB bei Walmart im Preis, knapp und begehrt",
+  "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPYTFaMXZCXzlLb1dQVGg0RVBUQlpZcHE0QktHRktzZWJQOG5aZEV0YUtIcXg0R042Y2pYTUg3WklUejZqTXcwY2NpOE5rQlNmTWVoYXRxZlloaVV5bm9iZ2htZi1IUmVENTYwQllvT1lUNFQxZjNXazJvdzlZZ1RlOTU1NkNEd0N0M3FySGhRQzFoN21rTlRrc0JmQ0thMTlYMzFWcVpLb2JhODVzcHBfN3BSQVk5aHBxUk1weE9xTWNwcDRHaTZiaThQWkFmc1VTem1aZGhhMGdBeHgwbnExWW9hUHNvaEt3dnlvSTloQ2pQRTd4X01TcEgxbHQxS291OFppeHVtSm9xLURRS3MtbjQ2dkw?oc=5",
+  "markt": {
+   "ch30": -10.7,
+   "ch7": -2.3,
+   "hoch": 135.27,
+   "id": 895551,
+   "low": 74.98,
+   "name": "30th Celebration Elite Trainer Box",
+   "trend": 104.99
+  },
+  "quelle": "Dailyhunt",
+  "sprache": "en",
+  "titel": "The Pokémon TCG 30th Celebration Elite Trainer Box is close to market price with Walmarts holiday deal",
+  "trend": "steigt",
+  "typ": "etb"
+ },
+ {
   "datum": "2026-12-17T04:10:00Z",
   "id": "a9c6dcd034cf6323",
   "kurz": "Neues Set: Preis stieg nach Veröffentlichung um 47,6%",
