@@ -1,9 +1,9 @@
 {
  "alarme": 0,
  "ki": true,
- "lauf": "2026-12-18T13:28:21Z",
- "markt_stand": "2026-12-17",
- "markt_tage": 60,
+ "lauf": "2026-12-18T15:16:41Z",
+ "markt_stand": "2026-12-18",
+ "markt_tage": 61,
  "modell": "Qwen lokal · qwen3-4b-instruct",
  "neu": 7,
  "quellen": {
