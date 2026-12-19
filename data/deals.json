@@ -1,5 +1,44 @@
 [
  {
+  "datum": "2026-12-14T14:33:18Z",
+  "fake_risiko": false,
+  "haendler": "Amazon",
+  "hype": 5,
+  "id": "1654acb3e2d86fc7",
+  "kurz": "Delta Reign Booster-Box unter $190 auf Amazon verfügbar",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcUYwMV8yNVZPSldGWFU0NWNFT1I2WW9IUjEyVVViRDdSMWlQcjFPVnM0NkVTZmwwMEl3Q1VVSmhGbjRaUjhyZTBzQkZ3empldUJUamZPS3FYRXJPZmFjdV84cDVoYTBSdl9uOHZWdzd1TXFWMzhESnNZclUxN3Q4SXlGUy00T2ky?oc=5",
+  "markt": {
+   "ch30": -5.2,
+   "ch7": -0.0,
+   "hoch": 234.3,
+   "id": 903956,
+   "low": 85,
+   "name": "Delta Reign Booster Box",
+   "trend": 163.89
+  },
+  "preis": 189.0,
+  "preis_eur": 176.57,
+  "produkt": "Delta Reign Booster Box",
+  "pruefen": null,
+  "quelle": "Mashable",
+  "rabatt": -7.7,
+  "rating": {
+   "gruende": [
+    "Kein Vorteil: 176,57 € liegt über dem Cardmarket-Trend (163,89 €)",
+    "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
+   ],
+   "sterne": 1,
+   "urteil": "Eher nicht"
+  },
+  "sprache": "en",
+  "status": "angebot",
+  "titel": "The Pokémon TCG Delta Reign Booster Display Box is under $190 at Amazon",
+  "typ": "display",
+  "waehrung": "USD"
+ },
+ {
   "datum": "2026-12-18T15:41:05Z",
   "fake_risiko": false,
   "haendler": "Walmart",
@@ -1363,38 +1402,6 @@
   "waehrung": "EUR"
  },
  {
-  "datum": "2026-11-19T17:40:37Z",
-  "fake_risiko": false,
-  "haendler": "Walmart",
-  "hype": 9,
-  "id": "cd83ee865377e28f",
-  "kurz": "30. Jubiläums-Display-Box bei Walmart für 69 USD, knapp und begehrt",
-  "liefertermin": null,
-  "lieferwelle": null,
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ1I4VFZhbFhoODlZeW1KNzFqT05vM1pCQ2dKWE1JZkxzNVlsMDhWSHhscGJtcUdGTlpnb3dDRkdISTM0YjY2bFFpSW5GRHh6azg3eXVhaFFmcW9vdFMwbmZfc0RuemZ2ZHFTSndudXFlTmJZMDdMYkY1cmJLZEhBY3hmcw?oc=5",
-  "markt": null,
-  "preis": 69.0,
-  "preis_eur": 62.77,
-  "produkt": "30th Celebration Booster-Box",
-  "pruefen": null,
-  "quelle": "IGN",
-  "rabatt": null,
-  "rating": {
-   "gruende": [
-    "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen",
-    "Begehrtes Produkt (Hype 9/10)",
-    "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
-   ],
-   "sterne": 2,
-   "urteil": "Abwarten"
-  },
-  "sprache": "en",
-  "status": "angebot",
-  "titel": "Walmart just dropped this Pokémon TCG 30th Celebration box to a record-low $69 — nearly matching market price",
-  "typ": "display",
-  "waehrung": "USD"
- },
- {
   "datum": "2026-12-04T11:59:55Z",
   "fake_risiko": false,
   "haendler": "EDEKA",
@@ -1423,45 +1430,6 @@
   "titel": "[sb LÜNING] Pokémon - Ultra Premium Kollektion Tag oder Nacht / Ordner Kollention (30 Jahre)",
   "typ": "upc",
   "waehrung": "EUR"
- },
- {
-  "datum": "2026-11-19T14:43:43Z",
-  "fake_risiko": false,
-  "haendler": "Black Friday (nicht genannt)",
-  "hype": 7,
-  "id": "c91ecea3042af6e5",
-  "kurz": "Elite Trainer Box 'Prismatic Evolutions' für unter 140 USD bei Black Friday",
-  "liefertermin": null,
-  "lieferwelle": null,
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb2lfVktqa0JuQWlxYXhBS0VvNTZtbklaR254am5oSkJVeFc3Q2VSUV9Zc3FOUUs0VFZNdlZfV3RfcG9XTGJ2ZjFVSzVtc1AyUGZaZE04UC1LN3NESzRyR183V2tZMGpOd1FSSm5HdVZ5NGpwaGJ0dkJpR2VWaDEzRDY0b1RoUy14M3c?oc=5",
-  "markt": {
-   "ch30": -4.5,
-   "ch7": -4.2,
-   "hoch": 152.44,
-   "id": 798930,
-   "low": 84,
-   "name": "Prismatic Evolutions Elite Trainer Box",
-   "trend": 143.04
-  },
-  "preis": 140.0,
-  "preis_eur": 127.64,
-  "produkt": "Prismatic Evolutions Elite Trainer Box",
-  "pruefen": null,
-  "quelle": "Mashable",
-  "rabatt": 10.8,
-  "rating": {
-   "gruende": [
-    "11 % unter Cardmarket-Trend (127,64 € statt 143,04 €)",
-    "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
-   ],
-   "sterne": 1,
-   "urteil": "Eher nicht"
-  },
-  "sprache": "en",
-  "status": "angebot",
-  "titel": "Best Pokémon TCG Deal: Prismatic Evolutions Elite Trainer Box for under $140 on Black Friday",
-  "typ": "etb",
-  "waehrung": "USD"
  },
  {
   "datum": "2026-11-23T09:35:31Z",
