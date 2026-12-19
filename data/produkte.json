@@ -636,12 +636,26 @@
    "Vorverkauf via Draw",
    "limitierte Wiederholung"
   ],
-  "haendler": "HoBi Station",
+  "haendler": "Rakuten",
   "hype": 10,
   "key": "30th-celebration-etb-jp",
-  "kurz": "30. Jubiläum-Box im Pokémon Center via Zufallswarteschlange, knapp und begehrt.",
+  "kurz": "Rakuten beendet 30. Jubiläum-Box-Pre-Order – knapp",
   "name": "30th CELEBRATION Elite Trainer Box",
   "quellen": [
+   {
+    "datum": "2026-12-13T11:45:17Z",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qc2liWTdDQWY2M3BUUTFjMEhidENZUE5keUVadVFQX3ptaXNId1cxVWNiWmlOM1FHLWNLWG4xTUhLNjNGbE1fTHlGd01tQjJmaWJtdmV5NXNNaFM2eDRNVnhyQkRCX3FwYWc?oc=5",
+    "quelle": "ファミ通",
+    "status": "vorbestellbar",
+    "titel": "画像ページ (3/7) 【ポケカ】楽天の抽選販売は明日（12/14）9時59分終了。30周年パックやハドウシーカー、スペシャルデッキセットMEGA、ストームエメラルダなど"
+   },
+   {
+    "datum": "2026-12-14T00:56:02Z",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhMlo4VlVoZ0JTaTdzVEtvSnAtd29ENHR5MHZLRkxLVUUwanY5dUdqVkRpOTY4VWNMZjRyTXBOa0NPODRGNjBzYXdkVkxWandXa3p4MElJZ3V2S2Rm?oc=5",
+    "quelle": "キャラグー",
+    "status": "vorbestellbar",
+    "titel": "TSUTAYAのポケカ抽選のやり方｜渋谷の予約販売の応募と受け取り"
+   },
    {
     "datum": "2026-12-15T09:07:03Z",
     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA3UGc3UHlidWlaaklBRHp2N2JfaG01NWZ5SHAyUjNWTW1pX1hZSzFGVjB6eURDbEpwMGlZ?oc=5",
@@ -672,10 +686,10 @@
   "stage": "vorbestellbar",
   "typ": "etb",
   "variante": null,
-  "vorverkauf_ab": "2026-12-17"
+  "vorverkauf_ab": "2026-12-14"
  },
  "30th-celebration-etb-jp-pokemon-center": {
-  "aktualisiert": "2026-12-04T23:15:03Z",
+  "aktualisiert": "2026-12-18T20:42:10Z",
   "erstmals": "2026-09-30T05:02:42Z",
   "gemeldet": [],
   "gruende": [
@@ -687,11 +701,18 @@
   "haendler": "Pokémon Center Online",
   "hype": 10,
   "key": "30th-celebration-etb-jp-pokemon-center",
-  "kurz": "30. Jubiläum-Box via Pokémon Center Online im Ziehungsverfahren",
+  "kurz": "Pokémon Center 30. Jubiläum vorbestellbar – exklusiv und begehrt",
   "liefertermin": "2026-11-15",
   "lieferwelle": 1,
   "name": "Pokémon Center 30th Celebration",
   "quellen": [
+   {
+    "datum": "2026-12-18T20:42:10Z",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wR1Nka05LWEk1YlB3aldBT0w4WDhWaHY3U1ZNT2VOaDRqQlJMZWduQnNkeFVOVkEwb295S2pXcW91R1BfTXJLYnVaWENxd2xzRl9UV2RFYmp6cEVGR1Nycg?oc=5",
+    "quelle": "キャラグー",
+    "status": "vorbestellbar",
+    "titel": "ポケカ30周年の予約・抽選情報｜ポケセンなど店舗別の応募方法と締切"
+   },
    {
     "datum": "2026-12-04T23:15:03Z",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Fc1hjWjhLaEg5X1RQdDhvaTdma1BITEJlTkp0Rm9WQlBra0EtSEVuM3dPMEQwd25sakl0bzNuZ0dMa21FcXl2anRoVTB5Q3dLall0cHdiTDU2VUdPa0xnTVFtTE5PU0FwS250czR0LTNSZWVHdnNCaWFSekVZbXM?oc=5",
@@ -750,7 +771,7 @@
   "stage": "vorbestellbar",
   "typ": "etb",
   "variante": "pokemon-center",
-  "vorverkauf_ab": "2026-12-04"
+  "vorverkauf_ab": "2026-12-14"
  },
  "30th-celebration-m6a-display-de": {
   "aktualisiert": "2026-10-26T09:58:56Z",
