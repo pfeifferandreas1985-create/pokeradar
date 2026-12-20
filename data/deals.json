@@ -1294,45 +1294,6 @@
   "waehrung": "EUR"
  },
  {
-  "datum": "2026-11-20T17:42:45Z",
-  "fake_risiko": false,
-  "haendler": "Cardcosmos",
-  "hype": 6,
-  "id": "5df23178530ab055",
-  "kurz": "Chinesische 30. Jubiläums-Box im Black Friday-Deal für 79,90 EUR",
-  "liefertermin": null,
-  "lieferwelle": null,
-  "link": "https://www.mydealz.de/deals/pokemon-tcg-30th-anniversary-celebration-booster-display-chn-2877425",
-  "markt": {
-   "ch30": -29.8,
-   "ch7": -16.2,
-   "hoch": 165.74,
-   "id": 891464,
-   "low": 78.3,
-   "name": "30th Celebration JP Booster Box",
-   "trend": 114.04
-  },
-  "preis": 79.9,
-  "preis_eur": 79.9,
-  "produkt": "30th Celebration JP Booster Box",
-  "pruefen": null,
-  "quelle": "mydealz",
-  "rabatt": 29.9,
-  "rating": {
-   "gruende": [
-    "30 % unter Cardmarket-Trend (79,90 € statt 114,04 €)",
-    "Marktpreis fällt gerade (−16 % in 7 Tagen)"
-   ],
-   "sterne": 3,
-   "urteil": "Interessant"
-  },
-  "sprache": "jp",
-  "status": "angebot",
-  "titel": "Pokémon TCG Sammelkartenspiel - 30th Anniversary Celebration Booster Display - 20 Booster - CHN",
-  "typ": "display",
-  "waehrung": "EUR"
- },
- {
   "datum": "2026-12-04T11:59:55Z",
   "fake_risiko": false,
   "haendler": "EDEKA",

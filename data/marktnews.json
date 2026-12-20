@@ -202,25 +202,5 @@
   "titel": "30 Jahre Pokémon: Ultra-Premium-Kollektionen Tag und Nacht zur UVP – anderswo über 400 Euro",
   "trend": "steigt",
   "typ": "upc"
- },
- {
-  "datum": "2026-11-20T17:22:03Z",
-  "id": "c62fdf5155894579",
-  "kurz": "Chaos Rising-Box wieder unter 210 USD auf Amazon",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb25nd3FYZGNkOWYzWmFpcXJPNk9Yek1KSEZ1OVRvSmZBcV9OWVJzVHBpbXB6dXNCNElWWExxaUtmTTFrZEZtZXdHWFl6S0Z6bzRtbG9DdEVZdjdkWV8wakhyYTBFcHY3V2JuZjN4R194NDhPUHpMOHVaNUVSYkEtY3lydnhIVmpYOHc?oc=5",
-  "markt": {
-   "ch30": -1.7,
-   "ch7": -1.6,
-   "hoch": 186.56,
-   "id": 877295,
-   "low": 120,
-   "name": "Chaos Rising Booster Box",
-   "trend": 177.58
-  },
-  "quelle": "Mashable",
-  "sprache": "de",
-  "titel": "The Pokémon TCG Chaos Rising Booster Display Box is back under $210 on Amazon",
-  "trend": "faellt",
-  "typ": "display"
  }
 ]
