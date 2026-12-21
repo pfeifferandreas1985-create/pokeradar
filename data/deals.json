@@ -1,5 +1,43 @@
 [
  {
+  "datum": "2026-12-21T19:31:11Z",
+  "fake_risiko": false,
+  "haendler": "cardcosmos",
+  "hype": 7,
+  "id": "48cdf860832012f9",
+  "kurz": "30. Jubiläum Promo-Set mit 27 Karten, OVP, günstig im Handel",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://www.mydealz.de/deals/pokemon-30th-celebration-starter-promo-komplettset-mit-27-karten-japanisch-neu-ovp-2899760?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-30th-celebration-starter-promo-komplettset-mit-27-karten-japanisch-neu-ovp-2899760",
+  "markt": {
+   "ch30": -9.6,
+   "ch7": -1.2,
+   "hoch": 165.74,
+   "id": 891464,
+   "low": 72.99,
+   "name": "30th Celebration JP Booster Box",
+   "trend": 103.08
+  },
+  "preis": 39.89,
+  "preis_eur": 39.89,
+  "produkt": "30th Celebration JP Booster Box",
+  "pruefen": null,
+  "quelle": "mydealz",
+  "rabatt": 61.3,
+  "rating": {
+   "gruende": [
+    "61 % unter Cardmarket-Trend (39,89 € statt 103,08 €)"
+   ],
+   "sterne": 5,
+   "urteil": "Top-Chance"
+  },
+  "sprache": "jp",
+  "status": "angebot",
+  "titel": "Pokémon 30th Celebration Starter Promo Komplettset mit 27 Karten Japanisch Neu & OVP",
+  "typ": "display",
+  "waehrung": "EUR"
+ },
+ {
   "datum": "2026-12-14T14:33:18Z",
   "fake_risiko": false,
   "haendler": "Amazon",

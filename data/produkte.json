@@ -288,7 +288,7 @@
   "vorverkauf_ab": "2026-10-01"
  },
  "30th-celebration-display-jp-18er": {
-  "aktualisiert": "2026-12-13T11:45:17Z",
+  "aktualisiert": "2026-12-21T10:51:45Z",
   "erscheint_am": null,
   "erstmals": "2026-09-28T10:45:03Z",
   "gemeldet": [],
@@ -298,24 +298,31 @@
    "Ziehungsverkauf",
    "limitiert"
   ],
-  "haendler": "Rakuten",
+  "haendler": "小倉店",
   "hype": 10,
   "key": "30th-celebration-display-jp-18er",
-  "kurz": "Ziehewarteschlange für 30. Jubiläumspack endet",
+  "kurz": "30. Jubiläum Set via Ziehverkauf wieder verfügbar, sehr begehrt",
   "liefertermin": null,
   "lieferwelle": null,
   "markt": {
-   "ch30": -8.1,
-   "ch7": -1.9,
+   "ch30": -9.6,
+   "ch7": -1.2,
    "hoch": 165.74,
    "id": 891464,
-   "low": 70,
+   "low": 72.99,
    "name": "30th Celebration JP Booster Box",
-   "trend": 104.75
+   "trend": 103.08
   },
   "name": "30th Celebration JP Booster Box",
   "preis_eur": 125.02,
   "quellen": [
+   {
+    "datum": "2026-12-21T10:51:45Z",
+    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fQVFJU1R0VU1qbGFkYVJfM3BNYWYyVGh3SjNpOVZfZG8yZE1Zc1ZocnVlY1ZPVFJwV2twbGV2a2lheXJnX1NneTlB?oc=5",
+    "quelle": "カードラボ",
+    "status": "vorbestellbar",
+    "titel": "【ポケモンカードゲーム】『30thセレブレーション』再販抽選販売のお知らせ / 小倉店の店舗ブログ"
+   },
    {
     "datum": "2026-12-13T11:45:17Z",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96TFkteTFzY2lEemFuYkQzeVB3UWlMZW5ZZUNTQ1Npc2NSZFRoa2NwZFpDVnlBdjZpbGktRndwd25oYVNYc1BhYUpDN1dBakdBd2F4Z25ONnVITUFrVDk0Um50cXBhV1J3Rmc?oc=5",
@@ -364,13 +371,6 @@
     "quelle": "SNKRDUNK",
     "status": "vorbestellbar",
     "titel": "【ポケカ】30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキーの収録カード・再販抽選情報まとめ"
-   },
-   {
-    "datum": "2026-11-13T00:00:00Z",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJWlBMVG1adlVTWk5KY3plaTdKeWI1aXhLbC0xajgzbldxZi1fQjVHaExUWkE3RlNUNDdzOEkzWV9POWd6aUo0elA2dXVFRjdxYVJjMkR1bw?oc=5",
-    "quelle": "ファミ通",
-    "status": "vorbestellbar",
-    "titel": "【ポケカ】楽天で抽選販売。ハドウシーカーやスペシャルデッキセットMEGA、30周年パックなど。応募期間は11月18日まで"
    }
   ],
   "rating": {
