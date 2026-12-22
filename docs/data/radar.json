@@ -1,6 +1,44 @@
 {
  "deals": [
   {
+   "datum": "2026-12-22T15:30:22Z",
+   "fake_risiko": true,
+   "haendler": "TCGViert",
+   "hype": 6,
+   "id": "25d8e6e2565d02f2",
+   "kurz": "36er Display für Flinke Fäuste vorbestellbar ab 154,99€",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "link": "https://www.mydealz.de/deals/pokemon-tcg-36er-display-flinke-fauste-vorbestellung-2900245?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-tcg-36er-display-flinke-fauste-vorbestellung-2900245",
+   "markt": {
+    "ch30": -6.2,
+    "ch7": -2.5,
+    "hoch": 4253.08,
+    "id": 293332,
+    "low": 3050,
+    "name": "Evolutions Booster Box",
+    "trend": 3818.98
+   },
+   "preis": 154.99,
+   "preis_eur": 154.99,
+   "produkt": "Evolutions Booster Box",
+   "pruefen": "Unbekannter Shop – Fake-Shop-Risiko: Impressum, Bewertungen und Zahlart prüfen",
+   "quelle": "mydealz",
+   "rabatt": 95.9,
+   "rating": {
+    "gruende": [
+     "96 % unter Cardmarket-Trend (154,99 € statt 3.818,98 €)"
+    ],
+    "sterne": 5,
+    "urteil": "Top-Chance"
+   },
+   "sprache": "de",
+   "status": "vorbestellbar",
+   "titel": "Pokémon TCG: 36er Display Flinke Fäuste - Vorbestellung",
+   "typ": "display",
+   "waehrung": "EUR"
+  },
+  {
    "datum": "2026-12-21T19:31:11Z",
    "fake_risiko": false,
    "haendler": "cardcosmos",
@@ -1718,6 +1756,55 @@
   }
  ],
  "produkte": [
+  {
+   "aktualisiert": "2026-12-22T15:30:22Z",
+   "erscheint_am": "2027-02-06",
+   "erstmals": "2026-12-22T15:30:22Z",
+   "gruende": [
+    "Limitiert, knapp bei Vorbestellung",
+    "Neues Set, aktuell im Vorverkauf",
+    "Deutsche Ausgabe"
+   ],
+   "haendler": "TCGViert",
+   "hype": 6,
+   "key": "evolutions-display-de",
+   "kurz": "36er Display für Flinke Fäuste vorbestellbar ab 154,99€",
+   "markt": {
+    "ch30": -6.2,
+    "ch7": -2.5,
+    "hoch": 4253.08,
+    "id": 293332,
+    "low": 3050,
+    "name": "Evolutions Booster Box",
+    "trend": 3818.98
+   },
+   "name": "Evolutions Booster Box",
+   "preis_eur": 154.99,
+   "quellen": [
+    {
+     "datum": "2026-12-22T15:30:22Z",
+     "link": "https://www.mydealz.de/deals/pokemon-tcg-36er-display-flinke-fauste-vorbestellung-2900245?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-tcg-36er-display-flinke-fauste-vorbestellung-2900245",
+     "quelle": "mydealz",
+     "status": "vorbestellbar",
+     "titel": "Pokémon TCG: 36er Display Flinke Fäuste - Vorbestellung"
+    }
+   ],
+   "rating": {
+    "gruende": [
+     "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg",
+     "Limitiert, knapp bei Vorbestellung",
+     "Neues Set, aktuell im Vorverkauf",
+     "Deutsche Ausgabe"
+    ],
+    "sterne": 4,
+    "urteil": "Lohnt sich"
+   },
+   "set": "Evolutions",
+   "sprache": "de",
+   "stage": "vorbestellbar",
+   "typ": "display",
+   "variante": null
+  },
   {
    "aktualisiert": "2026-12-21T10:51:45Z",
    "erscheint_am": null,
