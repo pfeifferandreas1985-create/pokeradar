@@ -1,6 +1,44 @@
 {
  "deals": [
   {
+   "datum": "2026-12-23T11:56:36Z",
+   "fake_risiko": false,
+   "haendler": "Kaufland",
+   "hype": 5,
+   "id": "967a1ceb4cbd504e",
+   "kurz": "Delta-Herrschaft-Box für 48 € mit Kupon bei Kaufland",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "link": "https://www.mydealz.de/deals/kaufland-pokemon-delta-herrschaft-box-fur-effektiv-48-eur-mit-kaufland-card-7-eur-coupon-ab-60-eur-mbw-2900668?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=kaufland-pokemon-delta-herrschaft-box-fur-effektiv-48-eur-mit-kaufland-card-7-eur-coupon-ab-60-eur-mbw-2900668",
+   "markt": {
+    "ch30": 2.0,
+    "ch7": 0.3,
+    "hoch": 102.27,
+    "id": 903955,
+    "low": 46.1,
+    "name": "Delta Reign Elite Trainer Box",
+    "trend": 66.63
+   },
+   "preis": 48.0,
+   "preis_eur": 48.0,
+   "produkt": "Delta Reign Elite Trainer Box",
+   "pruefen": null,
+   "quelle": "mydealz",
+   "rabatt": 28.0,
+   "rating": {
+    "gruende": [
+     "28 % unter Cardmarket-Trend (48,00 € statt 66,63 €)"
+    ],
+    "sterne": 4,
+    "urteil": "Lohnt sich"
+   },
+   "sprache": "de",
+   "status": "angebot",
+   "titel": "[Kaufland] Pokémon Delta-Herrschaft Top Trainer Box für effektiv 48 € mit Kaufland Card (7 € Coupon ab 60 € MBW)",
+   "typ": "etb",
+   "waehrung": "EUR"
+  },
+  {
    "datum": "2026-12-22T15:30:22Z",
    "fake_risiko": true,
    "haendler": "TCGViert",
@@ -1493,6 +1531,23 @@
  },
  "marktnews": [
   {
+   "datum": "2026-12-23T12:18:03Z",
+   "id": "add104dde7abb2a1",
+   "kurz": "Sealed-Boxen des Dragons Exalted kosten 20.000 USD, stark begehrt",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd0ZnbnF2bGM2cGxubUs5ZHZwWnhhb1Fmbk05QW9FdzVJZ291dWJ1YmF0XzlObFlvR3I2R3VTQUFpc1RvNGMtcHhDRE9GVnBxUUpmQXN2VEIwV1ZuT09ZaFZXcW5NTzRiWTlCMkdNNlVHdXk5b18zLXZXR3luY2plUW9aVG03dw?oc=5",
+   "markt": {
+    "id": 271893,
+    "low": null,
+    "name": "Dragons Exalted Booster Box",
+    "trend": 346.43
+   },
+   "quelle": "Wargamer",
+   "sprache": "en",
+   "titel": "Pokemon's Dragons Exalted set skyrockets in price, with sealed boxes selling for $20k",
+   "trend": "steigt",
+   "typ": "display"
+  },
+  {
    "datum": "2026-12-17T04:10:01Z",
    "id": "83ada81924bfc945",
    "kurz": "Starke Preisanstiege bei neuen Pokémon-Boxen im ersten Wochenende",
@@ -1629,18 +1684,6 @@
    "quelle": "Giga",
    "sprache": "de",
    "titel": "Pokémon-Karten: Hier habt ihr die nächste Chance auf die 30-Jahre-Ultra-Premium-Kollektion",
-   "trend": "steigt",
-   "typ": "upc"
-  },
-  {
-   "datum": "2026-11-23T11:44:28Z",
-   "id": "629f47113d69856a",
-   "kurz": "Ultra-Premium-Kollektion bei Black Friday zu marktnahem Preis erhältlich",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb3I1RktLei1tdFAxMlN5M3RHV2c4RWtyQ1dZdzBHV1lpMkNYczVNajVreEFNdzBSRUkxdThBeGdVcnhxbXFhdURoTFc1Y2dlbVd2N0owUzZHR1FsY2pZVk5kOFJQcmtPY2JRNWpCb016YVlydjh0ZWlrcDVLbVhOdXp0dmowemlaN18tb0RR?oc=5",
-   "markt": null,
-   "quelle": "Yahoo",
-   "sprache": "en",
-   "titel": "Pokémon TCG 30th Anniversary Ultra-Premium Collections are live for Black Friday: Shop for close to market price",
    "trend": "steigt",
    "typ": "upc"
   },
