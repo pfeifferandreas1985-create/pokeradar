@@ -1,6 +1,36 @@
 {
  "deals": [
   {
+   "datum": "2026-12-24T15:02:53Z",
+   "fake_risiko": false,
+   "haendler": "Netto",
+   "hype": 7,
+   "id": "f617c51799c9b140",
+   "kurz": "Englische Jubiläumstin mit 5 Boostern für 54,99€ im Angebot",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "link": "https://www.mydealz.de/deals/pokemon-tcg-30th-celebration-special-tin-englisch-5x-booster-promo-karte-netto-online-2901272?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-tcg-30th-celebration-special-tin-englisch-5x-booster-promo-karte-netto-online-2901272",
+   "markt": null,
+   "preis": 54.99,
+   "preis_eur": 54.99,
+   "produkt": "30th Celebration Special Tin",
+   "pruefen": null,
+   "quelle": "mydealz",
+   "rabatt": null,
+   "rating": {
+    "gruende": [
+     "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen"
+    ],
+    "sterne": 2,
+    "urteil": "Abwarten"
+   },
+   "sprache": "en",
+   "status": "angebot",
+   "titel": "Pokémon TCG - 30th CELEBRATION Special Tin Englisch (5x Booster + Promo Karte) [Netto Online]",
+   "typ": "display",
+   "waehrung": "EUR"
+  },
+  {
    "datum": "2026-12-17T15:23:05Z",
    "fake_risiko": false,
    "haendler": "Netto Marken-Discount",
@@ -1740,26 +1770,6 @@
    "titel": "Best Pokémon TCG deal: 30th Celebration ETB close to market price at Walmart",
    "trend": "steigt",
    "typ": "etb"
-  },
-  {
-   "datum": "2026-11-24T10:44:22Z",
-   "id": "f0013cda1b39c2b7",
-   "kurz": "Booster-Set Delta Herrschaft ab 30. Nov. im Markt zu 4,44€",
-   "link": "https://www.mydealz.de/deals/hit-pokemon-booster-aus-dem-aktuellen-set-delta-herrschaft-im-markt-an-der-kasse-ab-30-november-2880428",
-   "markt": {
-    "ch30": -19.5,
-    "ch7": -5.3,
-    "hoch": 234.3,
-    "id": 903956,
-    "low": 130,
-    "name": "Delta Reign Booster Box",
-    "trend": 173.13
-   },
-   "quelle": "mydealz",
-   "sprache": "de",
-   "titel": "[HIT] Pokemon Booster aus dem aktuellen Set \"Delta Herrschaft\" | im Markt an der Kasse ab 30. November",
-   "trend": "steigt",
-   "typ": "display"
   }
  ],
  "produkte": [
