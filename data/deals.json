@@ -1,5 +1,45 @@
 [
  {
+  "datum": "2026-12-17T15:23:05Z",
+  "fake_risiko": false,
+  "haendler": "Netto Marken-Discount",
+  "hype": 8,
+  "id": "1bc631b31ce217e1",
+  "kurz": "Englisches Elite-Set im Vorverkauf mit Tiefpreis für Sammler",
+  "liefertermin": "2027-01-15",
+  "lieferwelle": 1,
+  "link": "https://www.mydealz.de/deals/erhabene-helden-pokemon-ttb-englisch-2897215?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=erhabene-helden-pokemon-ttb-englisch-2897215",
+  "markt": {
+   "ch30": -6.5,
+   "ch7": -0.9,
+   "hoch": 132.06,
+   "id": 860574,
+   "low": 72,
+   "name": "Ascended Heroes Elite Trainer Box",
+   "trend": 114.17
+  },
+  "preis": 134.99,
+  "preis_eur": 134.99,
+  "produkt": "Ascended Heroes Elite Trainer Box",
+  "pruefen": null,
+  "quelle": "mydealz",
+  "rabatt": -18.2,
+  "rating": {
+   "gruende": [
+    "Kein Vorteil: 134,99 € liegt über dem Cardmarket-Trend (114,17 €)",
+    "Begehrtes Produkt (Hype 8/10)",
+    "Lieferwelle 1 – Lieferung zum Release (2027-01-15)"
+   ],
+   "sterne": 1,
+   "urteil": "Eher nicht"
+  },
+  "sprache": "en",
+  "status": "vorbestellbar",
+  "titel": "Erhabene Helden Pokemon TTB Englisch",
+  "typ": "etb",
+  "waehrung": "EUR"
+ },
+ {
   "datum": "2026-12-23T11:56:36Z",
   "fake_risiko": false,
   "haendler": "Kaufland",
@@ -1435,44 +1475,6 @@
   "status": "angebot",
   "titel": "[sb LÜNING] Pokémon - Ultra Premium Kollektion Tag oder Nacht / Ordner Kollention (30 Jahre)",
   "typ": "upc",
-  "waehrung": "EUR"
- },
- {
-  "datum": "2026-11-23T22:21:31Z",
-  "fake_risiko": false,
-  "haendler": "Amazon",
-  "hype": 4,
-  "id": "4f76a7e4f672f08a",
-  "kurz": "Neues Booster-Bundle für Delta Herrschaft ab 29,94€ bei Amazon verfügbar",
-  "liefertermin": null,
-  "lieferwelle": null,
-  "link": "https://www.mydealz.de/deals/mac-geiz-pokemon-tcg-30-jahre-boosterbundle-2999eur-delta-herrschaft-booster-und-top-trainer-box-55eur-2880060",
-  "markt": {
-   "ch30": -9.3,
-   "ch7": -1.9,
-   "hoch": 234.3,
-   "id": 903956,
-   "low": 177.97,
-   "name": "Delta Reign Booster Box",
-   "trend": 207.76
-  },
-  "preis": 29.94,
-  "preis_eur": 29.94,
-  "produkt": "Delta Reign Booster Box",
-  "pruefen": "Prüfen, ob es genau diese Box ist (keine Neuauflage, kein leerer Karton)",
-  "quelle": "mydealz",
-  "rabatt": 85.6,
-  "rating": {
-   "gruende": [
-    "86 % unter Cardmarket-Trend (29,94 € statt 207,76 €)"
-   ],
-   "sterne": 5,
-   "urteil": "Top-Chance"
-  },
-  "sprache": "de",
-  "status": "angebot",
-  "titel": "[Mäc Geiz] Pokémon TCG: 30 Jahre Boosterbundle (29,99€) / Delta Herrschaft Booster und Top Trainer Box (55€)",
-  "typ": "display",
   "waehrung": "EUR"
  },
  {

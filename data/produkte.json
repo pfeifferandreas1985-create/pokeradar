@@ -1178,6 +1178,59 @@
   "variante": "pokemon-center",
   "vorverkauf_ab": "2026-10-08"
  },
+ "ascended-heroes-etb-en": {
+  "aktualisiert": "2026-12-17T15:23:05Z",
+  "erscheint_am": "2026-12-24",
+  "erstmals": "2026-12-17T15:23:05Z",
+  "gemeldet": [],
+  "gruende": [
+   "Englisch-Set",
+   "limitiert",
+   "hohe Nachfrage"
+  ],
+  "haendler": "Netto Marken-Discount",
+  "hype": 8,
+  "key": "ascended-heroes-etb-en",
+  "kurz": "Englisches Elite-Set im Vorverkauf mit Tiefpreis für Sammler",
+  "liefertermin": "2027-01-15",
+  "lieferwelle": 1,
+  "markt": {
+   "ch30": -6.5,
+   "ch7": -0.9,
+   "hoch": 132.06,
+   "id": 860574,
+   "low": 72,
+   "name": "Ascended Heroes Elite Trainer Box",
+   "trend": 114.17
+  },
+  "name": "Ascended Heroes Elite Trainer Box",
+  "preis_eur": 134.99,
+  "quellen": [
+   {
+    "datum": "2026-12-17T15:23:05Z",
+    "link": "https://www.mydealz.de/deals/erhabene-helden-pokemon-ttb-englisch-2897215?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=erhabene-helden-pokemon-ttb-englisch-2897215",
+    "quelle": "mydealz",
+    "status": "vorbestellbar",
+    "titel": "Erhabene Helden Pokemon TTB Englisch"
+   }
+  ],
+  "rating": {
+   "gruende": [
+    "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg",
+    "Englisch-Set",
+    "limitiert",
+    "hohe Nachfrage"
+   ],
+   "sterne": 4,
+   "urteil": "Lohnt sich"
+  },
+  "set": "Ascended Heroes",
+  "sprache": "en",
+  "stage": "vorbestellbar",
+  "typ": "etb",
+  "variante": null,
+  "vorverkauf_ab": "2026-12-17"
+ },
  "ascended-heroes-etb-en-pokemon-center": {
   "aktualisiert": "2026-10-07T12:30:00Z",
   "erstmals": "2026-10-07T12:30:00Z",
