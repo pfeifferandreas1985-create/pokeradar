@@ -1,6 +1,44 @@
 {
  "deals": [
   {
+   "datum": "2026-12-25T14:09:35Z",
+   "fake_risiko": true,
+   "haendler": "slapauction",
+   "hype": 5,
+   "id": "e25b2b19b06958b1",
+   "kurz": "Chinesische Jumbo-Box für 42,29€ auf eBay mit Code",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "link": "https://www.mydealz.de/deals/pokemon-chasing-glory-together-jumbo-booster-display-fur-4229eur-slim-booster-display-fur-2279eur-2901616?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-chasing-glory-together-jumbo-booster-display-fur-4229eur-slim-booster-display-fur-2279eur-2901616",
+   "markt": {
+    "ch30": -1.5,
+    "ch7": 3.5,
+    "hoch": 192.54,
+    "id": 805579,
+    "low": 130,
+    "name": "Journey Together Booster Box",
+    "trend": 184.13
+   },
+   "preis": 42.29,
+   "preis_eur": 42.29,
+   "produkt": "Journey Together Booster Box",
+   "pruefen": "Unbekannter Shop – Fake-Shop-Risiko: Impressum, Bewertungen und Zahlart prüfen",
+   "quelle": "mydealz",
+   "rabatt": 77.0,
+   "rating": {
+    "gruende": [
+     "77 % unter Cardmarket-Trend (42,29 € statt 184,13 €)"
+    ],
+    "sterne": 5,
+    "urteil": "Top-Chance"
+   },
+   "sprache": "de",
+   "status": "angebot",
+   "titel": "Pokémon Chasing Glory Together Jumbo Booster Display für 42,29€ | Slim Booster Display für 22,79€",
+   "typ": "display",
+   "waehrung": "EUR"
+  },
+  {
    "datum": "2026-12-24T15:02:53Z",
    "fake_risiko": false,
    "haendler": "Netto",
@@ -1262,75 +1300,6 @@
    "waehrung": "USD"
   },
   {
-   "datum": "2026-11-25T11:44:38Z",
-   "fake_risiko": false,
-   "haendler": "Walmart",
-   "hype": 7,
-   "id": "ffaeb8433ad8381f",
-   "kurz": "30. Jubiläum-UPC für unter 310 USD bei Walmart – lohnend im Rahmen von Black Friday.",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY0RlVzN2emRMV0lXaUpOanB1cDZwUDU0SWNNLUNrN3J2dWFBWTlaVW9XZEJnYk5ZODlDMEQ4SFJiRUppZXFydkFFSmJ3VHpTb1RtcnU0cVliNnBVR3ZsM3YwRURxYk9MNVc3NFVKek9NaVlxNnFaU3NQQzZGRzhlNmY4eTNNbUtoTWZB?oc=5",
-   "markt": null,
-   "preis": 310.0,
-   "preis_eur": 282.77,
-   "produkt": "30th Celebration Ultra-Premium-Kollektion",
-   "pruefen": null,
-   "quelle": "Mashable",
-   "rabatt": null,
-   "rating": {
-    "gruende": [
-     "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen",
-     "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
-    ],
-    "sterne": 1,
-    "urteil": "Eher nicht"
-   },
-   "sprache": "en",
-   "status": "angebot",
-   "titel": "Best Pokémon TCG Black Friday Deal: Grab a 30th Celebration Ultra-Premium Collection for under $310 at Walmart",
-   "typ": "upc",
-   "waehrung": "USD"
-  },
-  {
-   "datum": "2026-11-25T14:26:31Z",
-   "fake_risiko": false,
-   "haendler": "eBay",
-   "hype": 4,
-   "id": "4508844b101219f1",
-   "kurz": "eBay verkaufst Delta Reign Display zu 179,99€ – günstiger als Vergleichspreis",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "link": "https://www.mydealz.de/deals/ebay-plus-pokemon-delta-reign-display-en-2881568",
-   "markt": {
-    "ch30": -21.9,
-    "ch7": -6.5,
-    "hoch": 234.3,
-    "id": 903956,
-    "low": 104.99,
-    "name": "Delta Reign Booster Box",
-    "trend": 165.39
-   },
-   "preis": 179.99,
-   "preis_eur": 179.99,
-   "produkt": "Delta Reign Booster Box",
-   "pruefen": null,
-   "quelle": "mydealz",
-   "rabatt": -8.8,
-   "rating": {
-    "gruende": [
-     "Kein Vorteil: 179,99 € liegt über dem Cardmarket-Trend (165,39 €)"
-    ],
-    "sterne": 1,
-    "urteil": "Eher nicht"
-   },
-   "sprache": "en",
-   "status": "angebot",
-   "titel": "eBay Plus - Pokemon Delta Reign Display EN",
-   "typ": "display",
-   "waehrung": "EUR"
-  },
-  {
    "datum": "2026-11-25T17:30:10Z",
    "fake_risiko": false,
    "haendler": null,
@@ -1693,29 +1662,45 @@
    "titel": "【ポケカ】FUTURISTIC BOXの買取・相場価格と値段推移｜30th CELEBRATION",
    "trend": "steigt",
    "typ": "display"
-  },
-  {
-   "datum": "2026-11-25T16:40:59Z",
-   "id": "ca733ef8785fa233",
-   "kurz": "30. Jubiläum-ETB bei Walmart nahe am Marktpreis – hohe Nachfrage",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT1JUZ1psS2JOcUhhdjNPZ1BMVVZPYUdKZERfZWJUOElWTUNidUFzdkNfbkE5YnM3WE5nT0ZhSVFhTUNXMW9rWlJiMzdiVGJvTHBvd0tvUmQ5UENVWWlEaGNYZHQ4Mlp5b2hRVG5XdEF3WDZLVmlMUGYwc3RqeVgyMDNrSWtOckl2NkdhWHhmc1lKNG5TNXBaTjJpVXNKZw?oc=5",
-   "markt": {
-    "ch30": -14.2,
-    "ch7": -4.7,
-    "hoch": 135.27,
-    "id": 895551,
-    "low": 88,
-    "name": "30th Celebration Elite Trainer Box",
-    "trend": 112.12
-   },
-   "quelle": "Mashable",
-   "sprache": "en",
-   "titel": "Best Pokémon TCG deal: 30th Celebration ETB close to market price at Walmart",
-   "trend": "steigt",
-   "typ": "etb"
   }
  ],
  "produkte": [
+  {
+   "aktualisiert": "2026-12-23T15:45:14Z",
+   "erstmals": "2026-12-23T15:45:14Z",
+   "gruende": [
+    "Pikachu P-Exklusiv",
+    "Pokemon-Center-Region",
+    "Regionsspezifische Limitierung"
+   ],
+   "hype": 9,
+   "key": "fukuoka-s-pikachu-p-etb-jp-pokemon-center",
+   "kurz": "Spezielle Pikachu-P-Box aus Fukuoka im Pokémon-Center",
+   "name": "Fukuoka's Pikachu P Special Box",
+   "quellen": [
+    {
+     "datum": "2026-12-23T15:45:14Z",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdUhjeF9rd280WFhEVUpxVUlfSmtkSUpOc1dTWDVob1c5dXZabV9RMzZJVGxsZGNGLWp1MEo3TzJrb3YyZElaelFsMEF5VlFqNFNicHdZSVRjNFNFZXY5dmYxSDhwc2MwVEhhX29GLTJJWnhmaGM3dlRfby1NVHBHYk92RmY?oc=5",
+     "quelle": "SNKRDUNK",
+     "status": "angekuendigt",
+     "titel": "[PSA 10]Fukuoka's Pikachu P [SV-P 289](Special Box \"Pokemon Center Fukuoka\")"
+    }
+   ],
+   "rating": {
+    "gruende": [
+     "Pikachu P-Exklusiv",
+     "Pokemon-Center-Region",
+     "Regionsspezifische Limitierung"
+    ],
+    "sterne": 5,
+    "urteil": "Top-Chance"
+   },
+   "set": "Fukuoka's Pikachu P",
+   "sprache": "jp",
+   "stage": "angekuendigt",
+   "typ": "etb",
+   "variante": "pokemon-center"
+  },
   {
    "aktualisiert": "2026-12-22T15:30:22Z",
    "erscheint_am": "2027-02-06",

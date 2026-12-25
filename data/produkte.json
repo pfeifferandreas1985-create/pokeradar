@@ -2353,6 +2353,43 @@
   "variante": "pokemon-center",
   "vorverkauf_ab": "2026-12-15"
  },
+ "fukuoka-s-pikachu-p-etb-jp-pokemon-center": {
+  "aktualisiert": "2026-12-23T15:45:14Z",
+  "erstmals": "2026-12-23T15:45:14Z",
+  "gemeldet": [],
+  "gruende": [
+   "Pikachu P-Exklusiv",
+   "Pokemon-Center-Region",
+   "Regionsspezifische Limitierung"
+  ],
+  "hype": 9,
+  "key": "fukuoka-s-pikachu-p-etb-jp-pokemon-center",
+  "kurz": "Spezielle Pikachu-P-Box aus Fukuoka im Pokémon-Center",
+  "name": "Fukuoka's Pikachu P Special Box",
+  "quellen": [
+   {
+    "datum": "2026-12-23T15:45:14Z",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdUhjeF9rd280WFhEVUpxVUlfSmtkSUpOc1dTWDVob1c5dXZabV9RMzZJVGxsZGNGLWp1MEo3TzJrb3YyZElaelFsMEF5VlFqNFNicHdZSVRjNFNFZXY5dmYxSDhwc2MwVEhhX29GLTJJWnhmaGM3dlRfby1NVHBHYk92RmY?oc=5",
+    "quelle": "SNKRDUNK",
+    "status": "angekuendigt",
+    "titel": "[PSA 10]Fukuoka's Pikachu P [SV-P 289](Special Box \"Pokemon Center Fukuoka\")"
+   }
+  ],
+  "rating": {
+   "gruende": [
+    "Pikachu P-Exklusiv",
+    "Pokemon-Center-Region",
+    "Regionsspezifische Limitierung"
+   ],
+   "sterne": 5,
+   "urteil": "Top-Chance"
+  },
+  "set": "Fukuoka's Pikachu P",
+  "sprache": "jp",
+  "stage": "angekuendigt",
+  "typ": "etb",
+  "variante": "pokemon-center"
+ },
  "hadouki-kar-etb-jp-pokemon-center": {
   "aktualisiert": "2026-10-29T04:42:29Z",
   "erstmals": "2026-10-29T04:42:29Z",
