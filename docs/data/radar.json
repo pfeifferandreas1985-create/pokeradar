@@ -1,6 +1,44 @@
 {
  "deals": [
   {
+   "datum": "2026-12-26T09:36:39Z",
+   "fake_risiko": false,
+   "haendler": "Netto Marken-Discount",
+   "hype": 7,
+   "id": "acd6741938f867e5",
+   "kurz": "Englische Elite-Box für 149,99€ – knapp und begehrt",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "link": "https://www.mydealz.de/deals/pokemon-tcg-scarlet-violet-prismatic-evolutions-elite-trainer-box-englische-edition-2901951?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-tcg-scarlet-violet-prismatic-evolutions-elite-trainer-box-englische-edition-2901951",
+   "markt": {
+    "ch30": 5.8,
+    "ch7": -1.8,
+    "hoch": 152.44,
+    "id": 798930,
+    "low": 87,
+    "name": "Prismatic Evolutions Elite Trainer Box",
+    "trend": 141.81
+   },
+   "preis": 149.99,
+   "preis_eur": 149.99,
+   "produkt": "Prismatic Evolutions Elite Trainer Box",
+   "pruefen": null,
+   "quelle": "mydealz",
+   "rabatt": -5.8,
+   "rating": {
+    "gruende": [
+     "Kein Vorteil: 149,99 € liegt über dem Cardmarket-Trend (141,81 €)"
+    ],
+    "sterne": 1,
+    "urteil": "Eher nicht"
+   },
+   "sprache": "en",
+   "status": "angebot",
+   "titel": "Pokémon TCG „Scarlet & Violet - Prismatic Evolutions Elite Trainer Box“ - Englische Edition",
+   "typ": "etb",
+   "waehrung": "EUR"
+  },
+  {
    "datum": "2026-12-25T14:09:35Z",
    "fake_risiko": true,
    "haendler": "slapauction",
