@@ -1188,46 +1188,6 @@
   "waehrung": "USD"
  },
  {
-  "datum": "2026-11-27T14:03:10Z",
-  "fake_risiko": false,
-  "haendler": "Amazon",
-  "hype": 9,
-  "id": "3f65bb5da25d3a47",
-  "kurz": "30. Jubiläum-ETB auf Amazon für 164,99 USD, günstigere Angebote bei Walmart",
-  "liefertermin": null,
-  "lieferwelle": null,
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMDFVRnFGNl92cEEwWWZ4Y2lPaVJHQ3hDTFBScmt3TnB0SU9QTjk1ZUFYVW9TTGs5Q2FXNTFGRFE1eUFjdjkzTmlySmtKd1BoMGdqY1JoOWQwNTg4LThkbU1LWUdCMl9ObGZES2tYemNabFl4cjNTSWY0Y0poMG50VU5GUk13TlVlWjZoY3pWV0RiZVRRVW9tSl9tNTJwUEJ4SC1KRWM3b2pPU2ZGbVczTENjSjNDQm5TeHh2SmhyNnpQMEhKTndldm9wMXE?oc=5",
-  "markt": {
-   "ch30": -13.6,
-   "ch7": -3.7,
-   "hoch": 135.27,
-   "id": 895551,
-   "low": 85,
-   "name": "30th Celebration Elite Trainer Box",
-   "trend": 111.38
-  },
-  "preis": 164.99,
-  "preis_eur": 150.33,
-  "produkt": "30th Celebration Elite Trainer Box",
-  "pruefen": null,
-  "quelle": "SSBCrack",
-  "rabatt": -35.0,
-  "rating": {
-   "gruende": [
-    "Kein Vorteil: 150,33 € liegt über dem Cardmarket-Trend (111,38 €)",
-    "Begehrtes Produkt (Hype 9/10)",
-    "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
-   ],
-   "sterne": 1,
-   "urteil": "Eher nicht"
-  },
-  "sprache": "en",
-  "status": "angebot",
-  "titel": "Pokémon TCG 30th Celebration Elite Trainer Box Returns to Amazon for $164.99, With Cheaper Walmart Listings",
-  "typ": "etb",
-  "waehrung": "USD"
- },
- {
   "datum": "2026-12-07T12:22:08Z",
   "fake_risiko": false,
   "haendler": "Walmart",
@@ -1266,44 +1226,6 @@
   "titel": "The Pokémon TCGs 30th Celebration Elite Trainer Box is $120 under market price at Walmart",
   "typ": "etb",
   "waehrung": "USD"
- },
- {
-  "datum": "2026-11-27T11:46:07Z",
-  "fake_risiko": false,
-  "haendler": "Kofuku",
-  "hype": 4,
-  "id": "049228c20aad2d65",
-  "kurz": "Delta-Herrschaft Display für 145,48€ bei Kofuku verfügbar",
-  "liefertermin": null,
-  "lieferwelle": null,
-  "link": "https://www.mydealz.de/deals/kofuku-delta-herrschaft-display-2883707",
-  "markt": {
-   "ch30": -23.1,
-   "ch7": -5.9,
-   "hoch": 234.3,
-   "id": 903956,
-   "low": 95,
-   "name": "Delta Reign Booster Box",
-   "trend": 162.59
-  },
-  "preis": 145.48,
-  "preis_eur": 145.48,
-  "produkt": "Delta Reign Booster Box",
-  "pruefen": null,
-  "quelle": "mydealz",
-  "rabatt": 10.5,
-  "rating": {
-   "gruende": [
-    "10 % unter Cardmarket-Trend (145,48 € statt 162,59 €)"
-   ],
-   "sterne": 2,
-   "urteil": "Abwarten"
-  },
-  "sprache": "de",
-  "status": "angebot",
-  "titel": "[Kofuku] Pokemon Delta-Herrschaft Display (Sammelkartenspiel)",
-  "typ": "display",
-  "waehrung": "EUR"
  },
  {
   "datum": "2026-12-08T09:00:00Z",

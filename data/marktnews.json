@@ -179,25 +179,5 @@
   "titel": "Walmart Cuts Pokemon Elite Trainer Box Price to $115.96",
   "trend": "faellt",
   "typ": "etb"
- },
- {
-  "datum": "2026-11-27T13:10:02Z",
-  "id": "60b599a7df95de36",
-  "kurz": "Markt für FUTURISTIC BOX im 30. Jubiläum steigt",
-  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FZm9HUWVMRGJhZkY1Wl9ycmZfMDlzU2MzQ0ZySUd4WWlZMm0wb3EwbDNSdC1aekhmdlowRTZiVXVqT28za3lWbmZjSVI?oc=5",
-  "markt": {
-   "ch30": -34.7,
-   "ch7": -5.1,
-   "hoch": 165.74,
-   "id": 891464,
-   "low": 75,
-   "name": "30th Celebration JP Booster Box",
-   "trend": 108.19
-  },
-  "quelle": "SNKRDUNK",
-  "sprache": "jp",
-  "titel": "【ポケカ】FUTURISTIC BOXの買取・相場価格と値段推移｜30th CELEBRATION",
-  "trend": "steigt",
-  "typ": "display"
  }
 ]
