@@ -984,7 +984,7 @@
   "vorverkauf_ab": "2026-12-08"
  },
  "30th-upc-upc-en": {
-  "aktualisiert": "2026-12-24T08:00:00Z",
+  "aktualisiert": "2026-12-24T11:24:08Z",
   "erscheint_am": "2026-11-30",
   "erstmals": "2026-10-14T00:41:32Z",
   "gemeldet": [
@@ -1001,12 +1001,19 @@
   "haendler": "Amazon",
   "hype": 10,
   "key": "30th-upc-upc-en",
-  "kurz": "30. Jubiläums-UPC enthüllt mit 30 Packs und MSRP.",
+  "kurz": "Pikachu ex Promo in Ultra-Premium-Kollektion 30. Jubiläum erschienen",
   "liefertermin": null,
   "lieferwelle": null,
   "name": "30th UPC Ultra Premium Collection",
   "preis_eur": 418.19,
   "quellen": [
+   {
+    "datum": "2026-12-24T11:24:08Z",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMHVjanlEak1WS1BxSmpGaXlXcUZmejg3VVVrZnJoV0xtUXpzdmE1YlZsRFljQnRaUXZHbnpfOVRjLThDVFZGUTVhbTM3S2p0Y3dxb0x2aDVPOEFUdUh0OV95dDlHMnNYX2k3NHZaTGM0OGZJTHhmNXQxLTJqNkR2dDJIcmE?oc=5",
+    "quelle": "SNKRDUNK",
+    "status": "angekuendigt",
+    "titel": "[A]Pikachu ex PROMO :Opened [MEP EN 107][EN](Ultra-Premium Collection \"30th Celebration Day\")"
+   },
    {
     "datum": "2026-12-24T08:00:00Z",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rN0N4TGxQN1pGZ2dBOEt4MUQtendzdTMzWFJZaUl1aDI1T2xZQ2s5U25XUDJhejI1UHZHeGtuUFZJN2FablBfVzgydEVzX2VCOTZ6X3lJa3RhMmlSZmhYMmN2WS1NQ2lCazNrZTFSd2dHTVV1d2dZaDMxTy1xdw?oc=5",
@@ -1055,13 +1062,6 @@
     "quelle": "Mashable",
     "status": "nachschub",
     "titel": "Best Pokémon TCG deal: 30th Celebration Ultra Premium Collection back in stock and under market price"
-   },
-   {
-    "datum": "2026-11-29T23:14:42Z",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9QOFhjYUg5RUlpbjFyWDJ6dXVBZ3RjWGR6eGl2ODVyY2FhYkhuZFJBNWV6bGhEUWpPVXdj?oc=5",
-    "quelle": "Howl.Link",
-    "status": "angekuendigt",
-    "titel": "Pokémon TCG: 30th Celebration Ultra-Premium Collection-Day and Night - Receive 1 at Random!"
    }
   ],
   "rating": {
