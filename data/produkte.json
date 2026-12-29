@@ -2192,6 +2192,47 @@
   "variante": null,
   "vorverkauf_ab": "2026-12-14"
  },
+ "flowing-fists-display-en": {
+  "aktualisiert": "2026-12-28T23:08:36Z",
+  "erstmals": "2026-12-28T23:08:36Z",
+  "gemeldet": [
+   "vorbestellbar"
+  ],
+  "hype": 5,
+  "key": "flowing-fists-display-en",
+  "kurz": "Pokémon Flowing Fists Booster Box Preorders Drop Near MSRP on TCGplayer",
+  "markt": {
+   "ch30": -16.2,
+   "ch7": -11.3,
+   "hoch": 233.63,
+   "id": 924659,
+   "low": 174.99,
+   "name": "Flowing Fists Booster Box",
+   "trend": 188.54
+  },
+  "name": "Flowing Fists Booster Box",
+  "quellen": [
+   {
+    "datum": "2026-12-28T23:08:36Z",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUnR3MUtaWER2emFLeThqRlR3bEpRREhKUEtWQkZRT1pRSXR4ZXRjajZFUXVGVjQxTEhYR1ctcXlRX3pjYUJXUWxOOEs1R0g1b0ZES21WNUVSY2hPUVl1a2VaOXI1d3IyQU1BdkpZQ3ZwZHRLUVllYWVNSTJiblJsTGRfclctbHZxUFVaS1AzLW5yT2M4WWtnNDhhVjVyc0lYYThOY042OHowcVRSTG9XMFpCVQ?oc=5",
+    "quelle": "Joseph Writer Anderson",
+    "status": "vorbestellbar",
+    "titel": "Pokémon Flowing Fists Booster Box Preorders Drop Near MSRP on TCGplayer"
+   }
+  ],
+  "rating": {
+   "gruende": [
+    "Vorbestellung ist offen – bei begehrten Boxen oft in Stunden weg"
+   ],
+   "sterne": 2,
+   "urteil": "Abwarten"
+  },
+  "set": "Flowing Fists",
+  "sprache": "en",
+  "stage": "vorbestellbar",
+  "typ": "display",
+  "variante": null
+ },
  "flowing-fists-etb-de": {
   "aktualisiert": "2026-12-11T09:58:24Z",
   "erstmals": "2026-12-11T09:58:24Z",
