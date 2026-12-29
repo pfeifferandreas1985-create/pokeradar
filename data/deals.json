@@ -1,5 +1,35 @@
 [
  {
+  "datum": "2026-12-29T13:42:48Z",
+  "fake_risiko": false,
+  "haendler": "Netto",
+  "hype": 7,
+  "id": "23fc2b56f52e570d",
+  "kurz": "3 japanische Pokécenter-Boxen für 99,99€ bei Netto – knapp und günstig",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://www.mydealz.de/deals/pkemon-tcg-hiroshima-tohoku-fukuoka-pokecenter-boxen-netto-online-2903499?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pkemon-tcg-hiroshima-tohoku-fukuoka-pokecenter-boxen-netto-online-2903499",
+  "markt": null,
+  "preis": 99.99,
+  "preis_eur": 99.99,
+  "produkt": "Pokémon Center Box",
+  "pruefen": null,
+  "quelle": "mydealz",
+  "rabatt": null,
+  "rating": {
+   "gruende": [
+    "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen"
+   ],
+   "sterne": 2,
+   "urteil": "Abwarten"
+  },
+  "sprache": "jp",
+  "status": "angebot",
+  "titel": "Pokémon TCG Hiroshima, Tohoku, Fukuoka Pokécenter Boxen rechnerisch 269,97€!!",
+  "typ": "display",
+  "waehrung": "EUR"
+ },
+ {
   "datum": "2026-12-26T09:36:39Z",
   "fake_risiko": false,
   "haendler": "Netto Marken-Discount",
@@ -1254,43 +1284,5 @@
   "titel": "[sb LÜNING] Pokémon - Ultra Premium Kollektion Tag oder Nacht / Ordner Kollention (30 Jahre)",
   "typ": "upc",
   "waehrung": "EUR"
- },
- {
-  "datum": "2026-11-29T18:44:37Z",
-  "haendler": "Amazon",
-  "hype": 10,
-  "id": "a13d95c2a26ff0f3",
-  "kurz": "30. Jubiläum-ETB für 59,99 USD im Angebot – knapp und begehrt",
-  "liefertermin": null,
-  "lieferwelle": null,
-  "link": "https://www.hotukdeals.com/deals/pokemon-tcg-30th-celebration-elite-trainer-box-5051827",
-  "markt": {
-   "ch30": null,
-   "ch7": -0.1,
-   "hoch": 135.27,
-   "id": 895551,
-   "low": 94.89,
-   "name": "30th Celebration Elite Trainer Box",
-   "trend": 131.43
-  },
-  "preis": 59.99,
-  "preis_eur": 53.4,
-  "produkt": "30th Celebration Elite Trainer Box",
-  "quelle": "hotukdeals",
-  "rabatt": 59.4,
-  "rating": {
-   "gruende": [
-    "59 % unter Cardmarket-Trend (53,40 € statt 131,43 €)",
-    "Begehrtes Produkt (Hype 10/10)",
-    "Händler außerhalb der EU – Versand/Zoll nicht eingerechnet"
-   ],
-   "sterne": 4,
-   "urteil": "Lohnt sich"
-  },
-  "sprache": "en",
-  "status": "angebot",
-  "titel": "Pokémon TCG: 30th Celebration Elite Trainer Box",
-  "typ": "etb",
-  "waehrung": "USD"
  }
 ]
