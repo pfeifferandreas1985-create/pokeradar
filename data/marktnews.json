@@ -1,5 +1,25 @@
 [
  {
+  "datum": "2026-12-25T08:00:00Z",
+  "id": "5dda7e7ea7a3f76e",
+  "kurz": "Japanische Marktbericht über Pokémon 30. Jubiläum-Boxen mit Preisen und Gewinnchancen",
+  "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ucWpSOW4zT25ORzEyS1Ezamo3YWVoaC03ODJ1SkVjMDlhbnlpNHpyb2QxbVdHdE1WVm1XTGIzRGNvaTZHNk92WGF4NGM?oc=5",
+  "markt": {
+   "ch30": 1.9,
+   "ch7": 4.4,
+   "hoch": 165.74,
+   "id": 891464,
+   "low": 74.9,
+   "name": "30th Celebration JP Booster Box",
+   "trend": 109.12
+  },
+  "quelle": "SNKRDUNK",
+  "sprache": "jp",
+  "titel": "【ポケカ30周年】30th CELEBRATION(30th セレブレーション)の当たりランキング/買取相場/封入率/予約抽選/値段まとめ",
+  "trend": "steigt",
+  "typ": "display"
+ },
+ {
   "datum": "2026-12-24T19:48:00Z",
   "id": "4f81e085549ad05a",
   "kurz": "Pokémon Center LEGO Pokémon Bundles: Prices, Bundle Math and the Phantasmal Flames Display Box",

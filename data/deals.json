@@ -1,5 +1,43 @@
 [
  {
+  "datum": "2026-12-30T15:31:15Z",
+  "fake_risiko": false,
+  "haendler": "LottiCards",
+  "hype": 5,
+  "id": "d7d7d918cd24c07e",
+  "kurz": "36er Display mit Mega Entwicklung Delta für 159,99€ – günstig im Hype-Phase",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://www.mydealz.de/deals/pokemon-tcg-mega-entwicklung-delta-herrschaft-display-36x-booster-deutsch-2904103?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-tcg-mega-entwicklung-delta-herrschaft-display-36x-booster-deutsch-2904103",
+  "markt": {
+   "ch30": 5.5,
+   "ch7": 2.1,
+   "hoch": 234.3,
+   "id": 903956,
+   "low": 85,
+   "name": "Delta Reign Booster Box",
+   "trend": 168.67
+  },
+  "preis": 159.99,
+  "preis_eur": 159.99,
+  "produkt": "Delta Reign Booster Box",
+  "pruefen": null,
+  "quelle": "mydealz",
+  "rabatt": 5.1,
+  "rating": {
+   "gruende": [
+    "5 % unter Cardmarket-Trend (159,99 € statt 168,67 €)"
+   ],
+   "sterne": 2,
+   "urteil": "Abwarten"
+  },
+  "sprache": "de",
+  "status": "angebot",
+  "titel": "[Pokémon TCG] Mega Entwicklung Delta Herrschaft - Display 36x Booster (Deutsch)",
+  "typ": "display",
+  "waehrung": "EUR"
+ },
+ {
   "datum": "2026-12-29T13:42:48Z",
   "fake_risiko": false,
   "haendler": "Netto",
@@ -252,7 +290,7 @@
   "waehrung": "EUR"
  },
  {
-  "datum": "2026-12-21T19:31:11Z",
+  "datum": "2026-12-30T09:42:45Z",
   "fake_risiko": false,
   "haendler": "cardcosmos",
   "hype": 7,
@@ -260,7 +298,7 @@
   "kurz": "30. Jubiläum Promo-Set mit 27 Karten, OVP, günstig im Handel",
   "liefertermin": null,
   "lieferwelle": null,
-  "link": "https://www.mydealz.de/deals/pokemon-30th-celebration-starter-promo-komplettset-mit-27-karten-japanisch-neu-ovp-2899760?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-30th-celebration-starter-promo-komplettset-mit-27-karten-japanisch-neu-ovp-2899760",
+  "link": "https://www.mydealz.de/deals/pokemon-30th-anniversary-first-partner-komplettset-27-promokarten-japanisch-pokemon-center-special-box-set-hiroshima-jp-pre-or-9299eur-2903924?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-30th-anniversary-first-partner-komplettset-27-promokarten-japanisch-pokemon-center-special-box-set-hiroshima-jp-pre-or-9299eur-2903924",
   "markt": {
    "ch30": -9.6,
    "ch7": -1.2,
@@ -285,7 +323,7 @@
   },
   "sprache": "jp",
   "status": "angebot",
-  "titel": "Pokémon 30th Celebration Starter Promo Komplettset mit 27 Karten Japanisch Neu & OVP",
+  "titel": "Pokémon 30th Anniversary First Partner Komplettset 27 Promokarten Japanisch / Pokemon Center Special Box Set Hiroshima (JP) - Pre Or. 92,99€",
   "typ": "display",
   "waehrung": "EUR"
  },
@@ -1139,7 +1177,7 @@
   "waehrung": "EUR"
  },
  {
-  "datum": "2026-12-01T14:06:05Z",
+  "datum": "2026-12-30T14:00:46Z",
   "fake_risiko": false,
   "haendler": "Amazon",
   "hype": 5,
@@ -1147,7 +1185,7 @@
   "kurz": "Boosterbundle für Prismatische Entwicklungen ab 29,94€ bei Amazon erhältlich",
   "liefertermin": null,
   "lieferwelle": null,
-  "link": "https://www.mydealz.de/deals/pokemon-prismatische-entwickungen-boosterbundle-2886989",
+  "link": "https://www.mydealz.de/deals/pokemon-stellar-crystal-csv9c-slim-display-mit-15-boostern-chinesisch-cardcosmos-2904054?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-stellar-crystal-csv9c-slim-display-mit-15-boostern-chinesisch-cardcosmos-2904054",
   "markt": {
    "ch30": 64.8,
    "ch7": 2.1,
@@ -1173,7 +1211,7 @@
   },
   "sprache": "de",
   "status": "angebot",
-  "titel": "Pokemon Prismatische Entwickungen Boosterbundle (Prime, Einladung)",
+  "titel": "Pokemon Stellar Crystal (CSV9C) Slim Display mit 15 Boostern (Chinesisch) | Cardcosmos",
   "typ": "display",
   "waehrung": "EUR"
  },

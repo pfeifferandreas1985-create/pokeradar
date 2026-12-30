@@ -1,6 +1,44 @@
 {
  "deals": [
   {
+   "datum": "2026-12-30T15:31:15Z",
+   "fake_risiko": false,
+   "haendler": "LottiCards",
+   "hype": 5,
+   "id": "d7d7d918cd24c07e",
+   "kurz": "36er Display mit Mega Entwicklung Delta für 159,99€ – günstig im Hype-Phase",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "link": "https://www.mydealz.de/deals/pokemon-tcg-mega-entwicklung-delta-herrschaft-display-36x-booster-deutsch-2904103?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-tcg-mega-entwicklung-delta-herrschaft-display-36x-booster-deutsch-2904103",
+   "markt": {
+    "ch30": 5.5,
+    "ch7": 2.1,
+    "hoch": 234.3,
+    "id": 903956,
+    "low": 85,
+    "name": "Delta Reign Booster Box",
+    "trend": 168.67
+   },
+   "preis": 159.99,
+   "preis_eur": 159.99,
+   "produkt": "Delta Reign Booster Box",
+   "pruefen": null,
+   "quelle": "mydealz",
+   "rabatt": 5.1,
+   "rating": {
+    "gruende": [
+     "5 % unter Cardmarket-Trend (159,99 € statt 168,67 €)"
+    ],
+    "sterne": 2,
+    "urteil": "Abwarten"
+   },
+   "sprache": "de",
+   "status": "angebot",
+   "titel": "[Pokémon TCG] Mega Entwicklung Delta Herrschaft - Display 36x Booster (Deutsch)",
+   "typ": "display",
+   "waehrung": "EUR"
+  },
+  {
    "datum": "2026-12-29T13:42:48Z",
    "fake_risiko": false,
    "haendler": "Netto",
@@ -253,7 +291,7 @@
    "waehrung": "EUR"
   },
   {
-   "datum": "2026-12-21T19:31:11Z",
+   "datum": "2026-12-30T09:42:45Z",
    "fake_risiko": false,
    "haendler": "cardcosmos",
    "hype": 7,
@@ -261,7 +299,7 @@
    "kurz": "30. Jubiläum Promo-Set mit 27 Karten, OVP, günstig im Handel",
    "liefertermin": null,
    "lieferwelle": null,
-   "link": "https://www.mydealz.de/deals/pokemon-30th-celebration-starter-promo-komplettset-mit-27-karten-japanisch-neu-ovp-2899760?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-30th-celebration-starter-promo-komplettset-mit-27-karten-japanisch-neu-ovp-2899760",
+   "link": "https://www.mydealz.de/deals/pokemon-30th-anniversary-first-partner-komplettset-27-promokarten-japanisch-pokemon-center-special-box-set-hiroshima-jp-pre-or-9299eur-2903924?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-30th-anniversary-first-partner-komplettset-27-promokarten-japanisch-pokemon-center-special-box-set-hiroshima-jp-pre-or-9299eur-2903924",
    "markt": {
     "ch30": -9.6,
     "ch7": -1.2,
@@ -286,7 +324,7 @@
    },
    "sprache": "jp",
    "status": "angebot",
-   "titel": "Pokémon 30th Celebration Starter Promo Komplettset mit 27 Karten Japanisch Neu & OVP",
+   "titel": "Pokémon 30th Anniversary First Partner Komplettset 27 Promokarten Japanisch / Pokemon Center Special Box Set Hiroshima (JP) - Pre Or. 92,99€",
    "typ": "display",
    "waehrung": "EUR"
   },
@@ -1140,7 +1178,7 @@
    "waehrung": "EUR"
   },
   {
-   "datum": "2026-12-01T14:06:05Z",
+   "datum": "2026-12-30T14:00:46Z",
    "fake_risiko": false,
    "haendler": "Amazon",
    "hype": 5,
@@ -1148,7 +1186,7 @@
    "kurz": "Boosterbundle für Prismatische Entwicklungen ab 29,94€ bei Amazon erhältlich",
    "liefertermin": null,
    "lieferwelle": null,
-   "link": "https://www.mydealz.de/deals/pokemon-prismatische-entwickungen-boosterbundle-2886989",
+   "link": "https://www.mydealz.de/deals/pokemon-stellar-crystal-csv9c-slim-display-mit-15-boostern-chinesisch-cardcosmos-2904054?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-stellar-crystal-csv9c-slim-display-mit-15-boostern-chinesisch-cardcosmos-2904054",
    "markt": {
     "ch30": 64.8,
     "ch7": 2.1,
@@ -1174,7 +1212,7 @@
    },
    "sprache": "de",
    "status": "angebot",
-   "titel": "Pokemon Prismatische Entwickungen Boosterbundle (Prime, Einladung)",
+   "titel": "Pokemon Stellar Crystal (CSV9C) Slim Display mit 15 Boostern (Chinesisch) | Cardcosmos",
    "typ": "display",
    "waehrung": "EUR"
   },
@@ -1302,6 +1340,26 @@
   ]
  },
  "marktnews": [
+  {
+   "datum": "2026-12-25T08:00:00Z",
+   "id": "5dda7e7ea7a3f76e",
+   "kurz": "Japanische Marktbericht über Pokémon 30. Jubiläum-Boxen mit Preisen und Gewinnchancen",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ucWpSOW4zT25ORzEyS1Ezamo3YWVoaC03ODJ1SkVjMDlhbnlpNHpyb2QxbVdHdE1WVm1XTGIzRGNvaTZHNk92WGF4NGM?oc=5",
+   "markt": {
+    "ch30": 1.9,
+    "ch7": 4.4,
+    "hoch": 165.74,
+    "id": 891464,
+    "low": 74.9,
+    "name": "30th Celebration JP Booster Box",
+    "trend": 109.12
+   },
+   "quelle": "SNKRDUNK",
+   "sprache": "jp",
+   "titel": "【ポケカ30周年】30th CELEBRATION(30th セレブレーション)の当たりランキング/買取相場/封入率/予約抽選/値段まとめ",
+   "trend": "steigt",
+   "typ": "display"
+  },
   {
    "datum": "2026-12-24T19:48:00Z",
    "id": "4f81e085549ad05a",
@@ -1473,6 +1531,108 @@
   }
  ],
  "produkte": [
+  {
+   "aktualisiert": "2026-12-30T09:42:45Z",
+   "erscheint_am": null,
+   "erstmals": "2026-09-28T10:45:03Z",
+   "gruende": [
+    "30. Jubiläum",
+    "1BOX-Only",
+    "Ziehungsverkauf",
+    "limitiert"
+   ],
+   "haendler": "mydealz",
+   "hype": 10,
+   "key": "30th-celebration-display-jp-18er",
+   "kurz": "Japanisches Pokémon 30. Jubiläum-Set im Pre-Order für 38,98€ inkl. Versand",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "markt": {
+    "ch30": 1.9,
+    "ch7": 4.4,
+    "hoch": 165.74,
+    "id": 891464,
+    "low": 74.9,
+    "name": "30th Celebration JP Booster Box",
+    "trend": 109.12
+   },
+   "name": "30th Celebration JP Booster Box",
+   "preis_eur": 38.98,
+   "quellen": [
+    {
+     "datum": "2026-12-30T09:42:45Z",
+     "link": "https://www.mydealz.de/deals/pokemon-30th-anniversary-first-partner-komplettset-27-promokarten-japanisch-pokemon-center-special-box-set-hiroshima-jp-pre-or-9299eur-2903924?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-30th-anniversary-first-partner-komplettset-27-promokarten-japanisch-pokemon-center-special-box-set-hiroshima-jp-pre-or-9299eur-2903924",
+     "quelle": "mydealz",
+     "status": "vorbestellbar",
+     "titel": "Pokémon 30th Anniversary First Partner Komplettset 27 Promokarten Japanisch / Pokemon Center Special Box Set Hiroshima (JP) - Pre Or. 92,99€"
+    },
+    {
+     "datum": "2026-12-21T10:51:45Z",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fQVFJU1R0VU1qbGFkYVJfM3BNYWYyVGh3SjNpOVZfZG8yZE1Zc1ZocnVlY1ZPVFJwV2twbGV2a2lheXJnX1NneTlB?oc=5",
+     "quelle": "カードラボ",
+     "status": "vorbestellbar",
+     "titel": "【ポケモンカードゲーム】『30thセレブレーション』再販抽選販売のお知らせ / 小倉店の店舗ブログ"
+    },
+    {
+     "datum": "2026-12-13T11:45:17Z",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96TFkteTFzY2lEemFuYkQzeVB3UWlMZW5ZZUNTQ1Npc2NSZFRoa2NwZFpDVnlBdjZpbGktRndwd25oYVNYc1BhYUpDN1dBakdBd2F4Z25ONnVITUFrVDk0Um50cXBhV1J3Rmc?oc=5",
+     "quelle": "ファミ通",
+     "status": "ausverkauft",
+     "titel": "画像ページ (2/7) 【ポケカ】楽天の抽選販売は明日（12/14）9時59分終了。30周年パックやハドウシーカー、スペシャルデッキセットMEGA、ストームエメラルダなど"
+    },
+    {
+     "datum": "2026-12-12T03:01:00Z",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYWWtkajZ3bUhKN21SdXh5b0d0aUFYSHk5bW5YTFBWdFprelFKc1dlR3k2blo2WC1EQjUyVFZEcTc3a2RzallwbW9JTURmaTJEVXR2Tkp5ckViY3pZaDdWOXY0QkVORnRnMWc?oc=5",
+     "quelle": "ファミ通",
+     "status": "vorbestellbar",
+     "titel": "画像ページ (6/7) 【ポケカ】楽天の抽選販売は明日（12/14）9時59分終了。30周年パックやハドウシーカー、スペシャルデッキセットMEGA、ストームエメラルダなど"
+    },
+    {
+     "datum": "2026-12-04T12:30:03Z",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SdnRrRUpieGM4QjZ3cVJuaDdVY1ZRcWM0SlJiY0lQakRWa2h1VmRxM3BWZVNaMU5ZUFljT3M0WUw1eVdoN1hlOHRBQW9YUkFGcG5sMXpQUHh4SXJCSkx0QjZFVUd3SmNxdWF2cmplbFdYckRKNGQzY1VJbWlZU0U?oc=5",
+     "quelle": "Yahoo!ニュース",
+     "status": "vorbestellbar",
+     "titel": "激レアな『ポケカ』30周年記念パックや「ストームエメラルダ」などを収録！エディオンで「福袋セット」2種が抽選販売中（インサイド）"
+    },
+    {
+     "datum": "2026-12-02T01:43:36Z",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vdGxjdm4tdUdvWW5pVUhtS3dEa0ZhbV91d0FKaU50V1NYNU5iSUNDQjJvb05XOWNadmw2eERvYjlWYUpXMnFMZ3BwSVd5eUlkOG1tZ2trVjZVSnVPTHg4M2R2QWRFOWF1QS1aVWlwOWJXWkNxNVZxVlVKZ0REZ3c?oc=5",
+     "quelle": "Yahoo!ニュース",
+     "status": "vorbestellbar",
+     "titel": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで（リアルサウンド）"
+    },
+    {
+     "datum": "2026-11-27T08:55:59Z",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5STFKSWNJZ2wwOE1yblA5eVhmaXB2bXYwYi1BRVRnR3B0MFlBVnROclMyVklSdF9UQUtBNV9lTG1jTm1xVEpzakJrVUhyMlRRcGI1Z0hUN2dBNG51V1BVWQ?oc=5",
+     "quelle": "Excite エキサイト",
+     "status": "vorbestellbar",
+     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで抽選販売！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象"
+    },
+    {
+     "datum": "2026-11-27T07:40:02Z",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRUE8xbHFSYVFfQlFJcE4yblBSWjF4TnFhUkFueEEzSk40WnkydjV2OUI3NXFnUjRwZTJnUllqUzBtRFVtemNHZjBST3F3dTdOazE2aWJFREkzTEpUbVFTNjBKakVhZlo3bkk4RnQwR2Q0aEc4UWxSNG90bEl6MGs?oc=5",
+     "quelle": "Yahoo!ニュース",
+     "status": "vorbestellbar",
+     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで抽選販売！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象（インサイド）"
+    }
+   ],
+   "rating": {
+    "gruende": [
+     "Nachschub – kurze Gelegenheit zum Originalpreis",
+     "30. Jubiläum",
+     "1BOX-Only",
+     "Ziehungsverkauf"
+    ],
+    "sterne": 5,
+    "urteil": "Top-Chance"
+   },
+   "set": "30th Celebration",
+   "sprache": "jp",
+   "stage": "nachschub",
+   "typ": "display",
+   "variante": null,
+   "vorverkauf_ab": "2026-12-14"
+  },
   {
    "aktualisiert": "2026-12-28T23:08:36Z",
    "erstmals": "2026-12-28T23:08:36Z",
@@ -1688,108 +1848,6 @@
    "stage": "vorbestellbar",
    "typ": "display",
    "variante": null
-  },
-  {
-   "aktualisiert": "2026-12-21T10:51:45Z",
-   "erscheint_am": null,
-   "erstmals": "2026-09-28T10:45:03Z",
-   "gruende": [
-    "30. Jubiläum",
-    "1BOX-Only",
-    "Ziehungsverkauf",
-    "limitiert"
-   ],
-   "haendler": "小倉店",
-   "hype": 10,
-   "key": "30th-celebration-display-jp-18er",
-   "kurz": "30. Jubiläum Set via Ziehverkauf wieder verfügbar, sehr begehrt",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "markt": {
-    "ch30": -9.6,
-    "ch7": -1.2,
-    "hoch": 165.74,
-    "id": 891464,
-    "low": 72.99,
-    "name": "30th Celebration JP Booster Box",
-    "trend": 103.08
-   },
-   "name": "30th Celebration JP Booster Box",
-   "preis_eur": 125.02,
-   "quellen": [
-    {
-     "datum": "2026-12-21T10:51:45Z",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fQVFJU1R0VU1qbGFkYVJfM3BNYWYyVGh3SjNpOVZfZG8yZE1Zc1ZocnVlY1ZPVFJwV2twbGV2a2lheXJnX1NneTlB?oc=5",
-     "quelle": "カードラボ",
-     "status": "vorbestellbar",
-     "titel": "【ポケモンカードゲーム】『30thセレブレーション』再販抽選販売のお知らせ / 小倉店の店舗ブログ"
-    },
-    {
-     "datum": "2026-12-13T11:45:17Z",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96TFkteTFzY2lEemFuYkQzeVB3UWlMZW5ZZUNTQ1Npc2NSZFRoa2NwZFpDVnlBdjZpbGktRndwd25oYVNYc1BhYUpDN1dBakdBd2F4Z25ONnVITUFrVDk0Um50cXBhV1J3Rmc?oc=5",
-     "quelle": "ファミ通",
-     "status": "ausverkauft",
-     "titel": "画像ページ (2/7) 【ポケカ】楽天の抽選販売は明日（12/14）9時59分終了。30周年パックやハドウシーカー、スペシャルデッキセットMEGA、ストームエメラルダなど"
-    },
-    {
-     "datum": "2026-12-12T03:01:00Z",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYWWtkajZ3bUhKN21SdXh5b0d0aUFYSHk5bW5YTFBWdFprelFKc1dlR3k2blo2WC1EQjUyVFZEcTc3a2RzallwbW9JTURmaTJEVXR2Tkp5ckViY3pZaDdWOXY0QkVORnRnMWc?oc=5",
-     "quelle": "ファミ通",
-     "status": "vorbestellbar",
-     "titel": "画像ページ (6/7) 【ポケカ】楽天の抽選販売は明日（12/14）9時59分終了。30周年パックやハドウシーカー、スペシャルデッキセットMEGA、ストームエメラルダなど"
-    },
-    {
-     "datum": "2026-12-04T12:30:03Z",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SdnRrRUpieGM4QjZ3cVJuaDdVY1ZRcWM0SlJiY0lQakRWa2h1VmRxM3BWZVNaMU5ZUFljT3M0WUw1eVdoN1hlOHRBQW9YUkFGcG5sMXpQUHh4SXJCSkx0QjZFVUd3SmNxdWF2cmplbFdYckRKNGQzY1VJbWlZU0U?oc=5",
-     "quelle": "Yahoo!ニュース",
-     "status": "vorbestellbar",
-     "titel": "激レアな『ポケカ』30周年記念パックや「ストームエメラルダ」などを収録！エディオンで「福袋セット」2種が抽選販売中（インサイド）"
-    },
-    {
-     "datum": "2026-12-02T01:43:36Z",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vdGxjdm4tdUdvWW5pVUhtS3dEa0ZhbV91d0FKaU50V1NYNU5iSUNDQjJvb05XOWNadmw2eERvYjlWYUpXMnFMZ3BwSVd5eUlkOG1tZ2trVjZVSnVPTHg4M2R2QWRFOWF1QS1aVWlwOWJXWkNxNVZxVlVKZ0REZ3c?oc=5",
-     "quelle": "Yahoo!ニュース",
-     "status": "vorbestellbar",
-     "titel": "『ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION』追加抽選販売の受付開始 12月7日まで（リアルサウンド）"
-    },
-    {
-     "datum": "2026-11-27T08:55:59Z",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5STFKSWNJZ2wwOE1yblA5eVhmaXB2bXYwYi1BRVRnR3B0MFlBVnROclMyVklSdF9UQUtBNV9lTG1jTm1xVEpzakJrVUhyMlRRcGI1Z0hUN2dBNG51V1BVWQ?oc=5",
-     "quelle": "Excite エキサイト",
-     "status": "vorbestellbar",
-     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで抽選販売！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象"
-    },
-    {
-     "datum": "2026-11-27T07:40:02Z",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRUE8xbHFSYVFfQlFJcE4yblBSWjF4TnFhUkFueEEzSk40WnkydjV2OUI3NXFnUjRwZTJnUllqUzBtRFVtemNHZjBST3F3dTdOazE2aWJFREkzTEpUbVFTNjBKakVhZlo3bkk4RnQwR2Q0aEc4UWxSNG90bEl6MGs?oc=5",
-     "quelle": "Yahoo!ニュース",
-     "status": "vorbestellbar",
-     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで抽選販売！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象（インサイド）"
-    },
-    {
-     "datum": "2026-11-14T09:35:35Z",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hMW53cGE2X2J5UDNaLWRXTkIwaGV0UzZNaC1wYUVSZVNtTWZqenpFMWUyYUpuZDZsZFlkXzFNOXpnMnd3VXB2RElJQU0?oc=5",
-     "quelle": "SNKRDUNK",
-     "status": "vorbestellbar",
-     "titel": "【ポケカ】30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキーの収録カード・再販抽選情報まとめ"
-    }
-   ],
-   "rating": {
-    "gruende": [
-     "Nachschub – kurze Gelegenheit zum Originalpreis",
-     "30. Jubiläum",
-     "1BOX-Only",
-     "Ziehungsverkauf"
-    ],
-    "sterne": 5,
-    "urteil": "Top-Chance"
-   },
-   "set": "30th Celebration",
-   "sprache": "jp",
-   "stage": "nachschub",
-   "typ": "display",
-   "variante": null,
-   "vorverkauf_ab": "2026-12-14"
   },
   {
    "aktualisiert": "2026-12-19T06:00:08Z",

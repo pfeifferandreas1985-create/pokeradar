@@ -288,7 +288,7 @@
   "vorverkauf_ab": "2026-10-01"
  },
  "30th-celebration-display-jp-18er": {
-  "aktualisiert": "2026-12-21T10:51:45Z",
+  "aktualisiert": "2026-12-30T09:42:45Z",
   "erscheint_am": null,
   "erstmals": "2026-09-28T10:45:03Z",
   "gemeldet": [],
@@ -298,24 +298,31 @@
    "Ziehungsverkauf",
    "limitiert"
   ],
-  "haendler": "小倉店",
+  "haendler": "mydealz",
   "hype": 10,
   "key": "30th-celebration-display-jp-18er",
-  "kurz": "30. Jubiläum Set via Ziehverkauf wieder verfügbar, sehr begehrt",
+  "kurz": "Japanisches Pokémon 30. Jubiläum-Set im Pre-Order für 38,98€ inkl. Versand",
   "liefertermin": null,
   "lieferwelle": null,
   "markt": {
-   "ch30": -9.6,
-   "ch7": -1.2,
+   "ch30": 1.9,
+   "ch7": 4.4,
    "hoch": 165.74,
    "id": 891464,
-   "low": 72.99,
+   "low": 74.9,
    "name": "30th Celebration JP Booster Box",
-   "trend": 103.08
+   "trend": 109.12
   },
   "name": "30th Celebration JP Booster Box",
-  "preis_eur": 125.02,
+  "preis_eur": 38.98,
   "quellen": [
+   {
+    "datum": "2026-12-30T09:42:45Z",
+    "link": "https://www.mydealz.de/deals/pokemon-30th-anniversary-first-partner-komplettset-27-promokarten-japanisch-pokemon-center-special-box-set-hiroshima-jp-pre-or-9299eur-2903924?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-30th-anniversary-first-partner-komplettset-27-promokarten-japanisch-pokemon-center-special-box-set-hiroshima-jp-pre-or-9299eur-2903924",
+    "quelle": "mydealz",
+    "status": "vorbestellbar",
+    "titel": "Pokémon 30th Anniversary First Partner Komplettset 27 Promokarten Japanisch / Pokemon Center Special Box Set Hiroshima (JP) - Pre Or. 92,99€"
+   },
    {
     "datum": "2026-12-21T10:51:45Z",
     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fQVFJU1R0VU1qbGFkYVJfM3BNYWYyVGh3SjNpOVZfZG8yZE1Zc1ZocnVlY1ZPVFJwV2twbGV2a2lheXJnX1NneTlB?oc=5",
@@ -364,13 +371,6 @@
     "quelle": "Yahoo!ニュース",
     "status": "vorbestellbar",
     "titel": "『ポケカ』30周年記念商品がポケセンオンラインで抽選販売！拡張パック「30th CELEBRATION」や「エーフィ・ブラッキーセット」が対象（インサイド）"
-   },
-   {
-    "datum": "2026-11-14T09:35:35Z",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hMW53cGE2X2J5UDNaLWRXTkIwaGV0UzZNaC1wYUVSZVNtTWZqenpFMWUyYUpuZDZsZFlkXzFNOXpnMnd3VXB2RElJQU0?oc=5",
-    "quelle": "SNKRDUNK",
-    "status": "vorbestellbar",
-    "titel": "【ポケカ】30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキーの収録カード・再販抽選情報まとめ"
    }
   ],
   "rating": {
