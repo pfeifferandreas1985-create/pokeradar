@@ -1,5 +1,44 @@
 [
  {
+  "datum": "2027-01-01T11:36:32Z",
+  "fake_risiko": false,
+  "haendler": "mydealz",
+  "hype": 8,
+  "id": "5e67bde1eab5c42a",
+  "kurz": "Günstiges Angebot für 10x Jubiläums-Display-Box mit Mengenrabatt",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://www.mydealz.de/deals/pre-order-pokemon-30th-celebration-box-display-anniversary-s-ch-versand-ab-81-2904939?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pre-order-pokemon-30th-celebration-box-display-anniversary-s-ch-versand-ab-81-2904939",
+  "markt": {
+   "ch30": 7.4,
+   "ch7": 6.4,
+   "hoch": 165.74,
+   "id": 891464,
+   "low": 79.99,
+   "name": "30th Celebration JP Booster Box",
+   "trend": 112.32
+  },
+  "preis": 626.9,
+  "preis_eur": 626.9,
+  "produkt": "30th Celebration JP Booster Box",
+  "pruefen": null,
+  "quelle": "mydealz",
+  "rabatt": -458.1,
+  "rating": {
+   "gruende": [
+    "Kein Vorteil: 626,90 € liegt über dem Cardmarket-Trend (112,32 €)",
+    "Begehrtes Produkt (Hype 8/10)"
+   ],
+   "sterne": 1,
+   "urteil": "Eher nicht"
+  },
+  "sprache": "jp",
+  "status": "angebot",
+  "titel": "10x Pre Order Pokémon 30th Celebration Box Display Anniversary (S-CH) (Versand ab 8.1)",
+  "typ": "display",
+  "waehrung": "EUR"
+ },
+ {
   "datum": "2026-12-30T15:31:15Z",
   "fake_risiko": false,
   "haendler": "LottiCards",
