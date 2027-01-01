@@ -1,6 +1,37 @@
 {
  "deals": [
   {
+   "datum": "2027-01-01T13:50:45Z",
+   "fake_risiko": false,
+   "haendler": "Netto",
+   "hype": 8,
+   "id": "11be781c7777457f",
+   "kurz": "Scarlet & Violet-ETB im Netto ab 119€ – Vorverkauf startet 09.01.27",
+   "liefertermin": null,
+   "lieferwelle": null,
+   "link": "https://www.mydealz.de/deals/lokal-netto-md-pokemon-mini-tin-box-2905095?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=lokal-netto-md-pokemon-mini-tin-box-2905095",
+   "markt": null,
+   "preis": 119.0,
+   "preis_eur": 119.0,
+   "produkt": "Scarlet & Violet Elite Trainer Box",
+   "pruefen": null,
+   "quelle": "mydealz",
+   "rabatt": null,
+   "rating": {
+    "gruende": [
+     "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen",
+     "Begehrtes Produkt (Hype 8/10)"
+    ],
+    "sterne": 3,
+    "urteil": "Interessant"
+   },
+   "sprache": "de",
+   "status": "angebot",
+   "titel": "*lokal Netto MD* Pokemon Mini-Tin Box",
+   "typ": "etb",
+   "waehrung": "EUR"
+  },
+  {
    "datum": "2027-01-01T11:36:32Z",
    "fake_risiko": false,
    "haendler": "mydealz",
@@ -1185,36 +1216,6 @@
    "titel": "The Pokémon TCG Destined Rivals Elite Trainer Box is significantly under market price at Walmart — save almost $15",
    "typ": "etb",
    "waehrung": "USD"
-  },
-  {
-   "datum": "2026-12-02T18:54:23Z",
-   "fake_risiko": false,
-   "haendler": "Amazon",
-   "hype": 5,
-   "id": "94076fc89cb816c1",
-   "kurz": "Ditto-Display mit 8 Boosterpacks für 49,99€ auf Amazon",
-   "liefertermin": null,
-   "lieferwelle": null,
-   "link": "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-premium-kollektion-30-jahre-ditto-1-holografische-promokarte-1-kartendisplay-8-boosterpacks-einladung-2887926",
-   "markt": null,
-   "preis": 49.99,
-   "preis_eur": 49.99,
-   "produkt": "30 Years Ditto-Display mit 8 Boosterpacks",
-   "pruefen": null,
-   "quelle": "mydealz",
-   "rabatt": null,
-   "rating": {
-    "gruende": [
-     "Kein Cardmarket-Vergleich gefunden – Preis bitte selbst prüfen"
-    ],
-    "sterne": 2,
-    "urteil": "Abwarten"
-   },
-   "sprache": "de",
-   "status": "angebot",
-   "titel": "Pokémon-Sammelkartenspiel: Premium-Kollektion 30 Jahre: Ditto (1 holografische Promokarte, 1 Kartendisplay & 8 Boosterpacks) (Einladung)",
-   "typ": "display",
-   "waehrung": "EUR"
   },
   {
    "datum": "2026-12-30T14:00:46Z",
