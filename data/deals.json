@@ -1,5 +1,43 @@
 [
  {
+  "datum": "2027-01-01T23:05:05Z",
+  "fake_risiko": false,
+  "haendler": "Netto Online",
+  "hype": 7,
+  "id": "030690040dc1f48b",
+  "kurz": "Englische ETB Destined Rivals für 120,94 € bei Netto, günstiger als andere Händler",
+  "liefertermin": null,
+  "lieferwelle": null,
+  "link": "https://www.mydealz.de/deals/pokemon-tcg-destined-rivals-elite-trainer-box-etb-englisch-netto-online-2905417?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-tcg-destined-rivals-elite-trainer-box-etb-englisch-netto-online-2905417",
+  "markt": {
+   "ch30": -0.1,
+   "ch7": -1.7,
+   "hoch": 127.98,
+   "id": 818585,
+   "low": 97.49,
+   "name": "Destined Rivals Elite Trainer Box",
+   "trend": 106.68
+  },
+  "preis": 120.94,
+  "preis_eur": 120.94,
+  "produkt": "Destined Rivals Elite Trainer Box",
+  "pruefen": null,
+  "quelle": "mydealz",
+  "rabatt": -13.4,
+  "rating": {
+   "gruende": [
+    "Kein Vorteil: 120,94 € liegt über dem Cardmarket-Trend (106,68 €)"
+   ],
+   "sterne": 1,
+   "urteil": "Eher nicht"
+  },
+  "sprache": "en",
+  "status": "angebot",
+  "titel": "Pokémon TCG – Destined Rivals Elite Trainer Box (ETB / Englisch) | Netto Online",
+  "typ": "etb",
+  "waehrung": "EUR"
+ },
+ {
   "datum": "2027-01-01T13:50:45Z",
   "fake_risiko": false,
   "haendler": "Netto",
